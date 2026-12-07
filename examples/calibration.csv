@@ -1,0 +1,4 @@
+role,true_energy_eV,displayed_energy_eV
+training,500,512
+training,1500,1524
+holdout,1000,1018.4

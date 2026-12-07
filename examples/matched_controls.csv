@@ -1,0 +1,7 @@
+measurement,normalized_line_response,standard_u,context
+C reference film,0.0400,0.0100,Matched low-carbon reference film
+"C suspect, first low-dose scan",0.6053,0.0100,"Fresh region, before treatment"
+"C suspect, later repeat",0.6120,0.0100,Same region after the stated short repeat series
+"C suspect, after treatment",0.1264,0.0100,"Matched region/reference, as modeled on this floor"
+O reference film,0.230,0.020,Oxygen-bearing surface background/reference
+O suspect film,0.240,0.020,Same O response normalization as O reference

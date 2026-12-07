@@ -1,10 +1,10 @@
 # Vivian Hall After Hours: quantitative AES reasoning through a seven-floor investigation
 
 **USC MASC 534 — Fall 2026**  
-**Science edition v4.0.0**  
-**Team:** TO COMPLETE — full names, GitHub usernames and individual contributions.  
-**Repository:** TO COMPLETE — `USC-MASC534-FA26-VivianHallAES` or your chosen project suffix.  
-**Walkthrough video and final commit:** TO COMPLETE.
+**Course-aligned edition v4.9.0**  
+**Identified member:** Andrew Kim (@andrwkim). The author will complete the team roster and individual contributions.  
+**Repository:** https://github.com/andrwkim/USC-MASC534-FA26-VivianHallAES  
+**Walkthrough video:** Author will add the recording and link. The final commit identifier is captured after the last push.
 
 **Current objective:** identify the contamination class and surface defect on copper
 film VH–Cu–17. The first five AES lessons are retained. Floors 2–1 now solve a matched-
@@ -39,8 +39,8 @@ chemical identification. The synthetic follow-up uses the same tracked region
 and matched references.
 
 Modern AES is valuable when elemental surface information must be associated with
-small features. A recent primary conference contribution demonstrates multimodal
-AES/EDS/FIB investigations and reports a 20 kV, 5 nA solder-map example [R7]. This
+small features. A recent primary conference contribution and author application account demonstrate multimodal
+AES/EDS/FIB investigations and reports a 20 kV, 5 nA solder-map example [R7,R15]. This
 motivates the comparison floor; those figures and data are not reproduced or
 fitted here. Manufacturer documentation provides examples of <8 nm AES and <10 µm
 lab-XPS capabilities [R5]. The game's 8 nm and 10 µm values are transparent scenario
@@ -352,7 +352,7 @@ future extensions, not silently assumed capabilities of the present product.
 
 ## V. References
 
-See [REFERENCES.md](REFERENCES.md). In-game identifiers R1–R13 match that list.
+See [REFERENCES.md](REFERENCES.md). In-game identifiers R1–R15 match that list.
 The bibliography combines primary transport research and contemporary application
 examples with primary instrument documentation and formal metrology guidance.
 No published numerical transport data are represented as measured game inputs.
@@ -370,8 +370,19 @@ The submitting team must independently understand and verify the physics, units,
 algorithms, references and outputs, and describe each human member's contribution.
 This package does not certify that the team has performed those checks.
 
-The package is not a completed course submission by itself. Team identification,
-repository creation/access, proposal materials, a recorded 10-minute walkthrough
-and submission of the repository URL/final commit remain the team's tasks. Use
+The author has supplied a repository URL. Contributions, any additional team
+identification, access checks, a recorded 10-minute walkthrough and submission
+of the final repository URL/commit remain author actions. Use
 [SUBMISSION_CHECKLIST.md](SUBMISSION_CHECKLIST.md) and
 [VIDEO_WALKTHROUGH.md](VIDEO_WALKTHROUGH.md).
+
+
+## Course-alignment update
+
+The repository README now presents the six required scientific sections directly.
+The in-game Scope & science desk includes Quantitative checks & worked example,
+with the patchy/uniform model comparison and all 23 mathematical checks.
+Examples are in examples/, and tools/run_validation.py reproduces the checks.
+Contributions and the final recorded-video link are reserved for the author.
+
+[Reproducibility guide](REPRODUCIBILITY.md)

@@ -10,3 +10,7 @@
 Thumbs.db
 *.tmp
 *.bak
+
+# Python verification and figure-generation caches
+__pycache__/
+*.py[cod]

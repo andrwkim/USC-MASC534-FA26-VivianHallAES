@@ -1,4 +1,6 @@
-# User guide — science edition 4.8.1
+# User guide — course edition 4.9.0
+
+Course update 4.9.0 adds Quantitative checks & worked example under Scope & science. It displays the synthetic patchy/uniform comparison, units and all 23 independent mathematical checks. The README supplies the course scientific documentation.
 
 OPEN THIS COMPLETE PROJECT — VERSION 4.8.1
 

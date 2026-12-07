@@ -92,6 +92,19 @@ func run() -> void:
 		game._read_science_floor(f)
 		await process_frame
 		check(game.dialog_body.get_child_count()>2,"ungated Science content F%d"%f)
+	game._quantitative_checks()
+	await process_frame
+	await process_frame
+	check(game.dialog_title.text=="Quantitative analysis and validation","course quantitative view opens")
+	var report=JSON.parse_string(FileAccess.get_file_as_string("res://data/validation_summary.json"))
+	check(report.passed==23 and report.rows.size()==23,"all independent comparisons included")
+	var report_text=""
+	for item in game.dialog_body.find_children("*","Label",true,false): report_text+=item.text+" "
+	for item in game.dialog_body.find_children("*","RichTextLabel",true,false): report_text+=item.text+" "
+	for fragment in ["2.40 nm","percentage points","normalized current-times-dwell","synthetic inputs"]:
+		check(report_text.contains(fragment),"quantitative view defines "+fragment)
+	var model_charts=game.dialog_body.find_children("*","Control",true,false).filter(func(node):return node.get_script()==load("res://scripts/chart.gd"))
+	check(model_charts.size()==1 and model_charts[0].parameters.has("uniform_thickness"),"comparison chart contains uniform competitor")
 	check(JSON.stringify(game.state.merged({"challenge": {}}, true))==original_state,"Science exploration never changes case progress")
 	game.close_dialog()
 	game.queue_free()

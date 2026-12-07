@@ -73,6 +73,15 @@ func _draw() -> void:
 				y -= peak[1]*z*exp((1.0-z*z)/2.0)
 		points.append(Vector2(r.position.x+(x-xmin)/(xmax-xmin)*r.size.x,r.end.y-(y-ymin)/(ymax-ymin)*r.size.y))
 	draw_polyline(points,Color("b7df82"),2.0,true)
+	if kind=="model" and parameters.has("uniform_thickness"):
+		var uniform_points = PackedVector2Array()
+		for i in range(301):
+			var angle = 60.0*float(i)/300.0
+			var ratio = Rules.atten(parameters.uniform_thickness,parameters.length,angle)
+			uniform_points.append(Vector2(r.position.x+angle/60.0*r.size.x,r.end.y-ratio/1.05*r.size.y))
+		draw_polyline(uniform_points,Color("8dcbff"),2.0,true)
+		draw_string(font,r.position+Vector2(12,18),"Patchy model",HORIZONTAL_ALIGNMENT_LEFT,-1,13,Color("b7df82"))
+		draw_string(font,r.position+Vector2(12,35),"Baseline-fitted uniform model",HORIZONTAL_ALIGNMENT_LEFT,-1,13,Color("8dcbff"))
 	if kind=="escape":
 		var cumulative=PackedVector2Array()
 		for i in range(501):

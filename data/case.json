@@ -1813,7 +1813,7 @@
     {
       "id": "R3",
       "citation": "A. Jablonski and C. J. Powell, “Effective attenuation lengths for quantitative determination of surface composition by Auger-electron spectroscopy and X-ray photoelectron spectroscopy,” J. Electron Spectrosc. Relat. Phenom. 218, 1–12 (2017), doi:10.1016/j.elspec.2017.04.008.",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5729791/",
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=922002",
       "role": "Primary calculations; application-specific EALs. No published data values from this paper are claimed as the game EALs."
     },
     {
@@ -1881,6 +1881,12 @@
       "citation": "Physical Electronics, “TOF-SIMS,” manufacturer technique description, accessed November 24, 2026.",
       "url": "https://www.phi.com/techniques/tof-sims.html",
       "role": "Secondary-ion and molecular-fragment information as a complementary residue-analysis method; no manufacturer performance figure is used as a new game constraint."
+    },
+    {
+      "id": "R15",
+      "citation": "J. Mann, “Advancing Nanoscale Characterization: State-of-the-Art Applications of Auger Electron Spectroscopy,” Physical Electronics, June 18, 2025. Primary author application account.",
+      "url": "https://www.phi.com/news-and-articles/aes-nanoscale-spotlight.html",
+      "role": "Contemporary author-reported AES, EDS and FIB examples. Reported instrument settings supply literature context. All game specimen inputs remain synthetic."
     }
   ],
   "theory": {

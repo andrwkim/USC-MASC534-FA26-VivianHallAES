@@ -1,23 +1,15 @@
-# MASC 534 submission checklist
+# Final submission checklist
 
-This package supports the assignment but does not create the team's submission.
-The supplied assignment is the authority if course instructions change.
+The current requirement-by-requirement map and checklist are maintained in
+COURSE_ALIGNMENT.md.
 
-- [ ] Team independently verifies equations, scientific interpretations and cited literature.
-- [ ] Fill actual team names, GitHub usernames and contribution statement in README/report.
-- [ ] Refine project title and create repository `USC-MASC534-FA26-ProjectName`.
-- [ ] Commit source, setup instructions, synthetic examples, report/wiki, references and validation outputs; exclude Godot cache and personal saves.
-- [ ] Provide instructor access as directed in the assignment (GitHub `ys755`; `yutsunsh@usc.edu`). Check the document's current sharing instructions.
-- [ ] Prepare proposal for November 30, 2026, covering problem, physics, implementation and plan.
-- [ ] Record and submit the team's approximately ten-minute physics/results video; outline is provided separately.
-- [ ] Ensure scientific documentation has abstract, background/derived equations, methods, quantitative validation, discussion/alternatives and primary references.
-- [ ] Clearly label all synthetic data, illustrative parameters, assumptions and limitations; distinguish numerical verification from experimental validation.
-- [ ] Include transparent AI-use acknowledgment and actual individual contributions.
-- [ ] Test the extracted project on the presentation Windows computer, including live mouse capture, text, figures and full playthrough.
-- [ ] Submit repository/video/documentation by December 14, 2026; supplied instructions state 20% per day late penalty.
+[Open the course alignment checklist](COURSE_ALIGNMENT.md)
 
-Assessment emphasis in the supplied document: physics 35%, quantitative validation
-20%, video 20%, documentation 15%, functionality 10%. Prioritize scientific
-explanation and independently checked results over extra room decoration.
+The author will complete individual contributions and the ten-minute video link.
+Record the final commit identifier after pushing the final changes. If the
+repository is private, confirm instructor access through GitHub username ys755.
+The supplied assignment gives December 14, 2026 as the final deadline.
 
-No repository was published, invitation sent or video recorded by this redesign.
+The independent mathematical checks and native Godot tests document the supplied
+implementation. The submitting team remains responsible for scientific review
+and the actual course submission.

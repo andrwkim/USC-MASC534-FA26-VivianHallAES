@@ -1,3 +1,34 @@
+# Course scientific workspace — 4.9.0
+
+Verified with Godot 4.7.2 headless checks and Python 3.12.16.
+
+The new quantitative view opens without floor completion. It presents the fixed
+synthetic model, coverage/thickness units, a patchy/uniform comparison and all
+23 mathematical comparisons with their expected values, numerical values,
+errors, tolerances and units. Tests check its contents and confirm that opening
+it does not grant investigation progress.
+
+The three Python verification programs pass 23 independent mathematical
+comparisons. The package includes a runner, refreshed report and synthetic CSV
+examples. New documentation links and all preload paths were checked.
+
+| Native regression suite | Checks |
+|---|---:|
+| test_science | 158 |
+| test_scope | 158 |
+| test_teaching_format | 395 |
+| test_question_clues | 556 |
+| test_pi_challenge | 34 |
+| test_calculator_math | 229 |
+| test_calculator_ui | 360 |
+| test_text_visibility | 933 |
+| run_tests | 509 |
+| Total | 3332 |
+
+All listed checks passed. These headless tests inspect numerical behavior,
+native controls and layout. A rendered Windows presentation-machine playtest
+remains an author task. No new experimental material dataset was validated.
+
 # Complete-project packaging check — 4.8.1
 
 The reported error was a missing res://scripts/diagnosis_rules.gd. The source

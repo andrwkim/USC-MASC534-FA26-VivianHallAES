@@ -1,6 +1,6 @@
 # References and source-to-model map
 
-R1–R14 match the in-game scientific reference desk. All specimen data remain synthetic.
+R1–R15 match the in-game scientific reference desk. All specimen data remain synthetic.
 
 ## R1
 
@@ -22,7 +22,7 @@ Used for: Primary transport research: distinguishes IMFP/EAL/MED and elastic-sca
 
 A. Jablonski and C. J. Powell, “Effective attenuation lengths for quantitative determination of surface composition by Auger-electron spectroscopy and X-ray photoelectron spectroscopy,” J. Electron Spectrosc. Relat. Phenom. 218, 1–12 (2017), doi:10.1016/j.elspec.2017.04.008.
 
-[Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC5729791/)
+[Source](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=922002)
 
 Used for: Primary calculations; application-specific EALs. No published data values from this paper are claimed as the game EALs.
 
@@ -113,3 +113,15 @@ Physical Electronics, “TOF-SIMS,” manufacturer technique description, access
 [Source](https://www.phi.com/techniques/tof-sims.html)
 
 Used for: secondary-ion/molecular-fragment information as a complementary residue analysis. No manufacturer performance figure becomes a new game constraint.
+
+
+## R15
+
+J. Mann, “Advancing Nanoscale Characterization: State-of-the-Art Applications of Auger Electron Spectroscopy,” Physical Electronics, June 18, 2025. Primary author application account.
+
+[Source](https://www.phi.com/news-and-articles/aes-nanoscale-spotlight.html)
+
+Used for contemporary examples of surface AES mapping combined with EDS and FIB.
+The author describes 20 kV, 5 nA solder mapping. These are literature conditions.
+The game's 3 and 3.5 keV beam settings remain synthetic inputs for its own exercise.
+The article's instrument performance statements are configuration-specific.

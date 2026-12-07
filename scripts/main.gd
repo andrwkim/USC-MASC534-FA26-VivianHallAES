@@ -1443,6 +1443,7 @@ func _science_library() -> void:
 	if overlay.visible: return
 	open_dialog("Topic scope and scientific reference desk")
 	_button(dialog_body,"View the five topic areas across all seven floors",_scope_overview)
+	_button(dialog_body,"Quantitative checks & worked example",_quantitative_checks)
 	_record_card(dialog_body,"One case, seven physical questions",data.case_goal.question+"\n\nAll specimen signals are synthetic. Floors 7–3 build the AES evidence; floor 2 audits matched controls, dose and uncertainty; floor 1 diagnoses the contamination defect and selects confirmation. Read docs/CONTAMINATION_CASE.md and SCIENTIFIC_REPORT.md for the case logic, assumptions and validation.","MASC 534 / SCIENTIFIC GUIDE")
 	for f in range(7,0,-1):
 		var number=f
@@ -1608,3 +1609,38 @@ func _refresh_question_feedback(number: int) -> void:
 	controls.clue.visible = revealed
 	if revealed:
 		controls.clue.text = "CLUE UNLOCKED AFTER 3 INCORRECT CHECKS\n\n"+data.question_help[key][number-1].clue
+
+func _quantitative_checks() -> void:
+	open_dialog("Quantitative analysis and validation")
+	_record_card(dialog_body,"Research question","How can calibrated AES signals and angle-dependent attenuation identify carbon-rich surface patches and estimate their coverage and thickness?\n\nOpen the floor 3 parameter lab from Scope & science to vary coverage, thickness, angle and EAL. The example below uses the fixed synthetic case.","USC MASC 534 / QUANTITATIVE PRODUCT")
+	_section(dialog_body,"Worked surface reconstruction","All angles are measured from the surface normal. EAL is the supplied overlayer-thickness effective attenuation length.")
+	var pre = 100.0*Rules.ratio(0.7,2.4,1.6,60.0)
+	var uniform = 100.0*Rules.atten(Rules.uniform_d(),1.6,60.0)
+	_table(dialog_body,["Quantity","Value","Meaning"],[
+		["Mapped coverage","0.70","Covered surface-area fraction"],
+		["Patch thickness","2.40 nm","Thickness on covered regions"],
+		["Normal Cu signal","%.2f%%" % (100.0*Rules.baseline()),"Matched clean-reference signal"],
+		["Cu signal at 60 degrees","%.2f%%" % pre,"Patchy model at EAL 1.60 nm"],
+		["Uniform-film prediction at 60 degrees","%.2f%%" % uniform,"Same normal-emission baseline"],
+		["Observed-minus-uniform gap","%.2f percentage points" % (pre-uniform),"Comparison of the two tested models"]
+	])
+	var model_chart = ChartScript.new()
+	model_chart.kind = "model"
+	model_chart.parameters = {"f":0.7,"t":2.4,"length":1.6,"uniform_thickness":Rules.uniform_d()}
+	model_chart.scans = [{"length":1.6,"angle":60.0,"ratio":pre/100.0}]
+	dialog_body.add_child(model_chart)
+	_record_card(dialog_body,"Interpret the result","The map supplies coverage independently of the attenuation fit. The high-angle signal is larger than the baseline-fitted uniform-film prediction because uncovered copper contributes directly. This supports the patchy interpretation over that tested uniform competitor under the supplied model. Exact patch shape, residue molecule and an electrical cause need further evidence.","MODEL ASSUMPTIONS")
+	var report = JSON.parse_string(FileAccess.get_file_as_string("res://data/validation_summary.json"))
+	if not report is Dictionary or not report.get("rows") is Array:
+		_rich(dialog_body,"The quantitative report is missing or unreadable. Restore data/validation_summary.json from the complete project, or regenerate it with tools/run_validation.py.")
+		return
+	_section(dialog_body,"Independent mathematical checks","%d of %d comparisons passed in the packaged report. Reproduce them with Python: tools/run_validation.py." % [report.passed,report.comparisons])
+	var rows = []
+	for row in report.rows:
+		rows.append([row.test+"\n("+row.unit+")",row.expected_display,row.independent_display,row.error_display+" ("+row.tolerance_display+")"])
+	_table(dialog_body,["Check and units","Expected","Independent","Abs. error (tolerance)"],rows)
+	_record_card(dialog_body,"What has been checked","The independent Python programs use ODE integration, quadrature, probability sums, finite differences and explicit area averaging. The Godot regression suite compares the application with these reference calculations.\n\nThese are mathematical checks using synthetic inputs. Real-material EAL calibration, measured spectra, charging, roughness and elastic-scattering effects require additional physical validation. Supplied tolerances are numerical acceptance limits.","VALIDATION DOMAIN")
+	_record_card(dialog_body,"Counting and map units","Map counts are divided by a supplied normalized current-times-dwell exposure factor. The separate counting exercise supplies rates in counts per second. Keep those conventions distinct. Coverage describes surface area, while carbon line response is separately normalized.","UNITS")
+	_button(dialog_body,"Back to scientific reference desk",func():
+		close_dialog()
+		_science_library())

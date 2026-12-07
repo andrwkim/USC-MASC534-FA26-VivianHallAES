@@ -1,14 +1,20 @@
-VIVIAN HALL AFTER HOURS — GITHUB PROJECT PACKAGE
+VIVIAN HALL AFTER HOURS — USC MASC 534 FALL 2026
+Course-aligned project version 4.9.0
 
-Repository suggestion: vivian-hall-aes
-Game version: 4.8.1
+Open project.godot from this folder in Godot standard, wait for importing to
+finish, and press F5. The checked engine is Godot 4.7.2.
+Keep scripts, scenes, data and assets beside project.godot.
 
-For the complete Windows upload instructions, open docs/GITHUB_SETUP.md.
-The suggested workflow creates a new repository in GitHub Desktop, copies this
-folder's contents into it, commits the files and publishes the repository.
+For the scientific product, open Scope & science.
+Choose Quantitative checks & worked example to inspect the new model comparison
+and the 23 independent mathematical checks.
+The existing two-hour challenge and per-question clues remain available.
 
-To play, import this folder's project.godot in Godot and press F5.
-Keep project.godot beside scripts, scenes, data and assets.
-The package includes scripts/diagnosis_rules.gd.
+The README follows the course's six scientific documentation sections.
+docs/COURSE_ALIGNMENT.md maps every requirement.
+docs/REPRODUCIBILITY.md explains how to repeat calculations.
+docs/VIDEO_WALKTHROUGH.md provides a timed ten-minute recording script.
+examples/ contains synthetic sample tables and model sweeps.
 
-The repository README explains the game and its controls.
+The author will complete contributions and the recorded video/link later.
+Use docs/GITHUB_SETUP.md to commit and push this update to the existing repository.
