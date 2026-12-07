@@ -6,7 +6,7 @@
 
 | Project information | Entry |
 |---|---|
-| Identified team member | Andrew Kim, @andrwkim |
+| Identified team member | Andrew Kim (@andrwkim), Alysa Phattanaphibul (@alysaphtt23) |
 | Individual contributions | Author to complete before submission |
 | Walkthrough video | Author to record and add a link before submission |
 | Repository | https://github.com/andrwkim/USC-MASC534-FA26-VivianHallAES |
