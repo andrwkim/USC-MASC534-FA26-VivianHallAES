@@ -1,23 +1,46 @@
-# Update the existing course repository
+# Update the floor questions in the existing repository
 
-The target repository is USC-MASC534-FA26-VivianHallAES under andrwkim.
-This package is based on the version 4.8.1 files supplied in the conversation.
+The target repository is andrwkim/USC-MASC534-FA26-VivianHallAES.
+This complete project implements the question set in Worked Answers.pdf.
+The update was prepared from the supplied version 4.9.0 project.
 
-1. Extract the update ZIP into a temporary folder.
+## Commit and push with GitHub Desktop
+
+1. Close the running game and extract the downloaded update ZIP.
 2. In GitHub Desktop, select USC-MASC534-FA26-VivianHallAES.
-3. Use Repository > Show in Explorer to locate the local repository.
-4. Copy the contents of this package's USC-MASC534-FA26-VivianHallAES folder
-   into that local repository, merging folders and replacing the updated files.
-5. Review the Changes list. CHANGED_FILES.txt in the outer update package
-   identifies files changed from the supplied baseline.
-6. Enter Align project with MASC 534 instructions as the commit summary.
-7. Commit the changes and choose Push origin.
+3. Choose Repository > Show in Explorer to open that repository's local folder.
+4. Open the extracted USC-MASC534-FA26-VivianHallAES folder. Select all its
+   contents and copy them into the local repository folder. Merge the folders
+   and replace the updated files. Keep project.godot beside scripts, scenes,
+   data and assets.
+5. Return to GitHub Desktop. The Changes tab shows the updated files.
+6. In Summary (required), type Match floor questions to worked-answer guide.
+7. Click Commit to main, then click Push origin.
+8. Use Repository > View on GitHub to confirm that README.md shows version
+   4.10.0 and docs/QUESTION_SET.md contains the new questions.
 
-The project root should contain project.godot beside scripts, scenes, data and
-assets. Open that project.godot in Godot to use this working copy.
+The outer CHANGED_FILES.txt lists the changes from the supplied 4.9.0 package.
+GitHub Desktop lets you review differences alongside any of your own local edits.
 
-Contributions and the walkthrough-video link remain marked for the author in the
-README. Complete those entries before the final course submission. The supplied
-repository name already follows the assignment's naming pattern.
+## Play the current questions
 
-No GitHub commit or push was performed by this editing environment.
+Import project.godot from the local repository folder in Godot and press F5.
+Existing progress loads through the same save location. Completed floors retain
+their completed status. The existing Restart command, with its confirmation,
+starts a new run of all 35 current questions and the two-hour countdown.
+
+## Where to edit a future question
+
+| Change | File |
+|---|---|
+| Question wording, group membership and targeted clue | data/question_help.json |
+| Answer-field labels, dropdown choices and case inputs | data/case.json |
+| Scientific answer checks | scripts/case_rules.gd, scope_rules.gd and diagnosis_rules.gd |
+| Expected regression answers | tests/answers.json |
+| Readable question list and answer guide | docs/QUESTION_SET.md and docs/ANSWER_KEY.md |
+
+Changing wording does not update a numerical answer check automatically. Update
+the appropriate check and fixture when changing the physical question or dataset.
+
+This environment has no authenticated GitHub account. Publishing the prepared
+update requires the commit and push steps above from your computer.

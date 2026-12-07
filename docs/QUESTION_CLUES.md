@@ -1,6 +1,6 @@
-# Question clues — 4.8.0
+# Question clues — 4.10.0
 
-Every floor has five question groups matching the worked-answer workbook.
+Every floor has five question groups matching the supplied Worked Answers.pdf.
 Each group has a Check question button, its own incorrect-check counter and a
 targeted clue. A group may contain multiple answer fields, such as the two
 companion energies plus the element selections in floor 5 question 2.

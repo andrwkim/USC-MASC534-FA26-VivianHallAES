@@ -259,7 +259,7 @@
     "equations": [
       "rate"
     ],
-    "guide": "Exposure is the supplied current/dwell normalization. A tile passes only if the normalized Cu ratio is BELOW its limit AND the C rate is ABOVE its limit. Apply to every tile before adding areas.",
+    "guide": "For this synthetic map, beam current is held constant. Divide counts by dwell time in seconds to obtain counts/s. A tile passes only when the Cu/reference ratio is below 0.40 AND carbon exceeds 25 counts/s.",
     "fields": [
       {
         "key": "cu",
@@ -273,12 +273,12 @@
       },
       {
         "key": "exposure",
-        "label": "Normalized exposure",
+        "label": "Dwell time (s)",
         "default": ""
       },
       {
         "key": "reference",
-        "label": "Clean Cu reference rate",
+        "label": "Clean Cu reference rate (counts/s)",
         "default": "1000"
       },
       {
@@ -288,7 +288,7 @@
       },
       {
         "key": "c_limit",
-        "label": "Carbon rate must be above",
+        "label": "Carbon rate must be above (counts/s)",
         "default": "25"
       }
     ]

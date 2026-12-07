@@ -1,7 +1,7 @@
 # Vivian Hall After Hours: quantitative AES reasoning through a seven-floor investigation
 
 **USC MASC 534 — Fall 2026**  
-**Course-aligned edition v4.9.0**  
+**Course-aligned edition v4.10.0**  
 **Identified member:** Andrew Kim (@andrwkim). The author will complete the team roster and individual contributions.  
 **Repository:** https://github.com/andrwkim/USC-MASC534-FA26-VivianHallAES  
 **Walkthrough video:** Author will add the recording and link. The final commit identifier is captured after the last push.
@@ -126,7 +126,7 @@ The assessment accepts any available probe whose center response is ≥0.90. Bot
 is assumed. Real spatial resolution can also depend on scattering, geometry,
 drift and the selected analytical signal. Once the stripe check passes, the
 exercise assumes the map tiles are resolved and boundary mixing is negligible.
-Raw Cu/C counts must be divided by their exposure (current × dwell). Six covered
+For the map, beam current is held constant and raw Cu/C counts are divided by their dwell time in seconds. Six covered
 tiles total 14 of 20 µm²: f=0.70, not 6/10. Classification rules are supplied toy
 rules, not an absolute chemical threshold or molecular identification.
 

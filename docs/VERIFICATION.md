@@ -1,3 +1,40 @@
+# Uploaded question-set alignment — 4.10.0
+
+The 35 floor questions now display the wording from Worked Answers.pdf.
+Floor 6 question 1 restores the absent first angle as 0 degrees, following its
+answer. Map counts use dwell time in seconds at constant beam current.
+
+Current grading adds the full qualifying-probe selection, the three individual
+uncertainty comparisons and a uniform-model verdict. Intermediate tile areas
+and uniform-film thickness remain calculation steps. Separate generic report
+scope and TEM-preparation answer fields were removed from the assessed form.
+The scientific notes continue to explain those limitations.
+
+Tests verify all 35 visible question prompts, answer-field grouping, independent
+question grading, three-incorrect-check clues, final-number rounding and
+scan-order-dependent gaps. Both gap examples in the PDF pass for their respective
+last scans, while a gap copied from the other order is rejected.
+
+| Native suite | Checks |
+|---|---:|
+| test_question_clues | 645 |
+| test_text_visibility | 1262 |
+| test_calculator_ui | 360 |
+| test_calculator_math | 229 |
+| test_teaching_format | 395 |
+| test_mouse_and_presentation | 99 |
+| test_pi_challenge | 34 |
+| test_answer_rounding | 238 |
+| test_scope | 155 |
+| test_science | 157 |
+| test_diagnosis | 64 |
+| run_tests | 509 |
+| Total | 4147 |
+
+All listed checks passed with Godot 4.7.2 headless execution. All 23 independent
+mathematical comparisons also passed. This verification does not replace a
+rendered playtest on the author's Windows presentation computer.
+
 # Course scientific workspace — 4.9.0
 
 Verified with Godot 4.7.2 headless checks and Python 3.12.16.

@@ -7,12 +7,12 @@ game's Scope & science parameter labs and F2 guided calculator.
 | File | Use | Units and provenance |
 |---|---|---|
 | calibration.csv | Fit gain/offset, then test the excluded standard | eV. Three synthetic standard readings from the fixed case |
-| map_tiles.csv | Normalize counts and calculate area-weighted coverage | Area in square micrometers. Exposure is the supplied normalized current-times-dwell factor. Counts divided by this factor are counts per normalized exposure |
+| map_tiles.csv | Normalize counts and calculate area-weighted coverage | Area in square micrometers. Dwell in seconds at constant beam current. Counts divided by dwell are counts/s |
 | matched_controls.csv | Calculate carbon/oxygen differences and standard uncertainty | Dimensionless, within-line normalized response. Standard uncertainties assume the case's independence conditions |
 | attenuation_sweep.csv | Explore angle and EAL using the accepted pre/post models | EAL and patch thickness in nm. Angle from the surface normal in degrees. Substrate signal ratio is dimensionless |
 
-The map's normalized exposure factor is distinct from the seconds used in the
-separate counting-statistics exercise. Covered area fraction is a geometric
+The map assumes constant beam current and comparable detector response.
+Exposure is dwell time in seconds. Covered area fraction is a geometric
 quantity. The carbon line response is a separately normalized signal.
 
 To reproduce a sweep row, open Scope & science, choose floor 3 and enter its

@@ -276,7 +276,7 @@ r=\frac{N}{T}
 $$
 
 Calculator: count_rate = counts / exposure
-Here the exposure is a supplied normalized current × dwell factor. Rate comparisons assume that normalization is appropriate and that detector response is comparable.
+For this map, beam current is held constant and exposure T is the dwell time in seconds. Divide counts by T to obtain counts/s. Detector response is assumed comparable across tiles.
 
 **The case’s classification rule**
 A tile counts as covered ONLY when BOTH conditions hold:

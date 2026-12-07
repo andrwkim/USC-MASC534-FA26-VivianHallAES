@@ -991,6 +991,8 @@ func _puzzle() -> void:
 		return
 	form_floor=int(state.floor)
 	_record_card(dialog_body,"The evidence",data.evidence[key],"01 / ANALYZE")
+	if data.get("floor_intros",{}).has(key):
+		_rich(dialog_body,data.floor_intros[key])
 	# Optional depth is available beside the task without replacing the form
 	# or losing typed answers. Notes use the same physical source content.
 	var teaching_notes=VBoxContainer.new()
@@ -1069,6 +1071,7 @@ func _puzzle() -> void:
 	for question in data.question_help[key]:
 		var number = int(question.number)
 		_section(dialog_body,"QUESTION %d / %s" % [number, question.title],"A clue unlocks after 3 incorrect checks of this question.")
+		_rich(dialog_body,question.prompt)
 		for field in data.fields[key]:
 			if field[0] in question.fields:
 				_build_answer_field(field,draft)
@@ -1140,13 +1143,13 @@ func _show_map() -> void:
 	if not state.map_acquired:
 		map_text.text="Map unavailable until the supplied stripe-resolution criterion is met."
 		return
-	var lines=["TILE  /  AREA (µm²)  /  EXPOSURE  /  Cu COUNTS  /  C COUNTS"]
+	var lines=["TILE  /  AREA (µm²)  /  DWELL TIME (s)  /  Cu COUNTS  /  C COUNTS"]
 	for row in data.map_rows:
 		lines.append("%d   /   %s   /   %s   /   %s   /   %s" % row)
 	map_text.text="Map acquired · ten unequal-area tiles. Counts are raw totals; normalize by exposure."
 	map_text.set_meta("raw_table_text","\n".join(lines))
 	_clear_children(table_host)
-	_table(table_host,["Tile","Area (µm²)","Exposure","Cu counts","C counts"],data.map_rows)
+	_table(table_host,["Tile","Area (µm²)","Dwell (s)","Cu counts","C counts"],data.map_rows)
 
 func _acquire_scan() -> void:
 	if not scan_angle.text.strip_edges().is_valid_float():
@@ -1208,7 +1211,7 @@ func _submit() -> void:
 			_check_question(number,false)
 	if result.ok:
 		state.merge(result.updates,true)
-		var record=JSON.stringify({"accepted_answers":answers,"accepted_results":result.updates},"\t")
+		var record=JSON.stringify({"accepted_answers":answers,"accepted_results":result.updates,"question_set":data.question_set.id},"\t")
 		state.completed[key]=record
 		state.lowest=mini(int(state.lowest),maxi(1,int(state.floor)-1))
 		_note("Accepted investigation results",record)
@@ -1640,7 +1643,7 @@ func _quantitative_checks() -> void:
 		rows.append([row.test+"\n("+row.unit+")",row.expected_display,row.independent_display,row.error_display+" ("+row.tolerance_display+")"])
 	_table(dialog_body,["Check and units","Expected","Independent","Abs. error (tolerance)"],rows)
 	_record_card(dialog_body,"What has been checked","The independent Python programs use ODE integration, quadrature, probability sums, finite differences and explicit area averaging. The Godot regression suite compares the application with these reference calculations.\n\nThese are mathematical checks using synthetic inputs. Real-material EAL calibration, measured spectra, charging, roughness and elastic-scattering effects require additional physical validation. Supplied tolerances are numerical acceptance limits.","VALIDATION DOMAIN")
-	_record_card(dialog_body,"Counting and map units","Map counts are divided by a supplied normalized current-times-dwell exposure factor. The separate counting exercise supplies rates in counts per second. Keep those conventions distinct. Coverage describes surface area, while carbon line response is separately normalized.","UNITS")
+	_record_card(dialog_body,"Counting and map units","Map counts are divided by dwell time in seconds at constant beam current, giving counts per second. The map uses a clean-Cu reference of 1000 counts/s. Coverage describes surface area, while carbon line response is separately normalized.","UNITS")
 	_button(dialog_body,"Back to scientific reference desk",func():
 		close_dialog()
 		_science_library())

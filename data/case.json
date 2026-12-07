@@ -660,7 +660,7 @@
       ],
       [
         "Map printout & index",
-        "[b]Counts must be normalized before comparing tiles[/b]\nA longer exposure can give more counts without representing more material. For each channel, divide measured counts N by the exposure T:\n[img width=100%]res://assets/equations/rate.png[/img]\nCalculator: count_rate = counts / exposure\nHere the exposure is a supplied normalized current × dwell factor. Rate comparisons assume that normalization is appropriate and that detector response is comparable.\n\n[b]The case’s classification rule[/b]\nA tile counts as covered ONLY when BOTH conditions hold:\n• Cu rate divided by the clean-Cu reference rate 1000 is LESS THAN 0.40.\n• Carbon rate is GREATER THAN 25.\n\nReduced Cu suggests attenuation; a carbon signal in the same tile strengthens the surface-residue interpretation. Neither condition alone passes this exercise’s rule.\n\n[b]Worked example using different counts[/b]\nA 2 µm² tile with exposure 2, Cu counts 600 and carbon counts 100 has Cu rate 300 and C rate 50. Its Cu ratio is 0.30, so both conditions pass. These are example counts, not an extra row in your map.\n\n[b]Weight by physical area[/b]\n\n[img width=100%]res://assets/equations/coverage.png[/img]\nCalculator: f = sum_of_covered_areas / sum_of_all_areas\nAdd the AREAS of all passing tiles and divide by the area of ALL tiles. The game’s tiles have unequal areas. Counting six tiles out of ten is not generally the same as their area fraction. Coverage means the fraction of surface area classified as covered; it is not carbon atomic fraction."
+        "[b]Counts must be normalized before comparing tiles[/b]\nA longer exposure can give more counts without representing more material. For each channel, divide measured counts N by the exposure T:\n[img width=100%]res://assets/equations/rate.png[/img]\nCalculator: count_rate = counts / exposure\nFor this map, beam current is held constant and exposure T is the dwell time in seconds. Divide counts by T to obtain counts/s. Detector response is assumed comparable across tiles.\n\n[b]The case’s classification rule[/b]\nA tile counts as covered ONLY when BOTH conditions hold:\n• Cu rate divided by the clean-Cu reference rate 1000 counts/s is LESS THAN 0.40.\n• Carbon rate is GREATER THAN 25 counts/s.\n\nReduced Cu suggests attenuation; a carbon signal in the same tile strengthens the surface-residue interpretation. Neither condition alone passes this exercise’s rule.\n\n[b]Worked example using different counts[/b]\nA 2 µm² tile measured for 2 s, with Cu counts 600 and carbon counts 100, has Cu rate 300 counts/s and C rate 50 counts/s. Its Cu ratio is 0.30, so both conditions pass. These are example counts, not an extra row in your map.\n\n[b]Weight by physical area[/b]\n\n[img width=100%]res://assets/equations/coverage.png[/img]\nCalculator: f = sum_of_covered_areas / sum_of_all_areas\nAdd the AREAS of all passing tiles and divide by the area of ALL tiles. The game’s tiles have unequal areas. Counting six tiles out of ten is not generally the same as their area fraction. Coverage means the fraction of surface area classified as covered; it is not carbon atomic fraction."
       ],
       [
         "Counting notebook",
@@ -711,13 +711,13 @@
     ]
   },
   "titles": {
-    "7": "Physical principles",
-    "6": "Signal and depth",
-    "5": "Energy resolution",
-    "4": "Spatial limits and sensitivity",
-    "3": "Quantitative interpretation",
-    "2": "Contamination workup",
-    "1": "Defect diagnosis"
+    "7": "Trace the Auger electron",
+    "6": "Set the analyzer angle",
+    "5": "Identify the spectral lines",
+    "4": "Map the residue",
+    "3": "Test the surface models",
+    "2": "Audit the treatment",
+    "1": "Submit the case report"
   },
   "main_stations": {
     "7": "Transition whiteboard",
@@ -733,7 +733,7 @@
     "6": "[b]Why you are doing this[/b]\nExplain why AES emphasizes a shallow surface region. Compare the probability for one electron generated at a specified depth with the cumulative depth containing 95% of detected contribution. These are different questions.\n\n[b]TASK[/b]: Calculate how depth and emission angle affect the AES signal.\n\nUSE: depth z = 3.20 nm; IMFP λ = 1.60 nm; angles θ = 0° and 60° FROM THE SURFACE NORMAL.\n\nFORMULAS:\n\n[img width=100%]res://assets/equations/survival.png[/img]\nCalculator: P = exp(-z / (lambda * cos(theta)))\n\n[img width=100%]res://assets/equations/depth95.png[/img]\nCalculator: D95 = -lambda * cos(theta) * ln(0.05)\n\n\nTASK: Calculate P and D95 at both angles. Enter P as a fraction (0–1) and D95 in nm.\n\nP is the chance that an electron from depth z escapes without inelastic loss. D95 is the depth containing 95% of the modeled detected contribution—not a sharp escape boundary.\n\nLIMITS: This model assumes a flat surface, uniform generation, narrow collection angles and no elastic deflection. Roughness changes local angles. The supplied IMFP is illustrative; it cannot always replace an effective attenuation length (EAL). [R2,R3]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
     "5": "[b]Why you are doing this[/b]\nTurn displayed spectral features into defensible elemental evidence. First calibrate positions; then match groups, distinguish a moving loss feature, compare corrected responses and check resolution. Calibration and resolution are separate issues.\n\n[b]TASK[/b]: Correct the energy scale, identify feature groups and test energy resolution.\n\n1. CALIBRATE: \n[img width=100%]res://assets/equations/calibrate.png[/img]\nCalculator: E_display = g * E_true + b\n\nTraining standards: 500→512 eV; 1500→1524 eV.\n\n2. IDENTIFY: Correct these displayed minima (beam 3000 / 3500 eV):\n281.264 / 281.264; 522.120 / 522.120\n791.312 / 791.312; 856.080 / 856.080\n937.040 / 937.040; 1827.600 / 2333.600\nUse the reference groups in the calibration binder. All markers are approximate teaching values.\n\n3. COMPARE RESPONSES: \n[img width=100%]res://assets/equations/response.png[/img]\nCalculator: Q = peak_to_peak_amplitude / sensitivity_factor\nIpp is peak-to-peak amplitude; S is the supplied sensitivity factor.\nTrue-energy families: 272 eV → 180/0.25; 510 eV → 120/0.50; 920 eV → 300/1.00. Find Q272/Q920. Keep this amplitude convention; the ratio is not automatically an atomic fraction.\n\n4. TEST RESOLUTION: independent Gaussian widths are 3 eV intrinsic and 2 eV instrumental.\n\n[img width=100%]res://assets/equations/width.png[/img]\nCalculator: W_total = sqrt(W_intrinsic^2 + W_instrument^2)\n\nFor the separate equal-peak test, separation is 6 eV. \n[img width=100%]res://assets/equations/resolution.png[/img]\nCalculator: peak_separation >= 1.5 * W_total\n This rule is specific to this exercise.\n\n5. CHECK AN UNUSED STANDARD: true 1000 eV displays 1018.4 eV. Calculate displayed − predicted energy. Pass if |difference| ≤ 0.5 eV; do not refit using this check point. [R1]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
     "4": "[b]Why you are doing this[/b]\nCheck that the probe resolves the target, normalize the map counts, and estimate covered AREA. Then decide how counting time affects precision. A map fraction, atomic fraction and signal-to-noise ratio describe different properties.\n\n[b]TASK[/b]: Choose a usable probe, map coverage and estimate counting time.\n\n1. PROBE: Preview a 50 nm stripe with FWHM 20, 35, 50 or 85 nm. Any setting with center response ≥90% passes. Then click Acquire map.\n\n2. MAP: Divide each tile's counts by its exposure. Mark a tile covered only if BOTH are true:\n• Cu rate / 1000 < 0.40\n• C rate > 25\nCoverage f = covered area / total area. Use tile AREAS, not the number of tiles.\n\n3. KNOWN BACKGROUND: rs = 20 counts/s; rb = 80 counts/s.\n\n[img width=100%]res://assets/equations/counts.png[/img]\nCalculator: S = signal_rate * dwell; B = background_rate * dwell\n \n[img width=100%]res://assets/equations/snr.png[/img]\nCalculator: SNR = S / sqrt(S + B)\n\nFind SNR at 1 s and the dwell needed for SNR 5.\n\n4. MEASURED BACKGROUND: An independent background-only scan uses the same rate and dwell.\n\n[img width=100%]res://assets/equations/snr_est.png[/img]\nCalculator: SNR = signal_rate * sqrt(dwell) / sqrt(signal_rate + 2 * background_rate)\n\nFind dwell t in EACH scan for SNR 5. Sequential total time is 2t, excluding overhead.\n\nLIMITS: Gaussian probe blur and resolved map tiles are assumed. Width does not set current or dwell here. Dose, damage and drift limit acquisition; SNR alone gives no universal concentration detection limit. [R1]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
-    "3": "[b]Why you are doing this[/b]\nExplain why the same initial Cu attenuation can fit different surface arrangements. Combine area coverage with new angles/EALs to compare a patchy layer against a baseline-fitted uniform layer. Fit one physical model to all of its observations.\n\n[b]TASK[/b]: Fit surface coverage and overlayer thickness, then test a uniform-film alternative.\n\nBASELINE: R = 0.4561911 at EAL Λ = 1.60 nm and θ = 0° from normal.\n\n[img width=100%]res://assets/equations/uniform.png[/img]\nCalculator: R_uniform = exp(-d / (EAL * cos(theta)))\n\n[img width=100%]res://assets/equations/patchy.png[/img]\nCalculator: R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))\n\nf = covered fraction; t = thickness ON covered patches; d = uniform-film thickness.\n\nTASKS:\n1. Acquire two different follow-ups. Use BOTH EALs (0.75 and 1.60 nm), with at least one angle ≥45° (allowed range 0–60°). Do not repeat the baseline.\n2. Fit f and t using the baseline, both follow-ups and floor-4 coverage.\n3. Fit the uniform model to the baseline only. At least one follow-up must differ from it by >3 percentage points.\n4. For your LAST follow-up, report the signed gap in percentage points:\n[img width=100%]res://assets/equations/gap.png[/img]\nCalculator: gap_pp = 100 * (observed_ratio - uniform_prediction)\n\n5. Check the limits f=0, t=0, and f=1 with t=Λ=1.6 nm at 0°.\n\nFit limits: each ratio within 1 percentage point; f within 0.025 of map coverage; d within 0.015 nm; signed gap within 0.5 percentage point.\n\nThese are overlayer thicknesses, not copper-film thickness. Supplied EALs, fixed chemistry and flat, resolved patches are assumed. A good fit does not prove a unique morphology or molecule. [R2,R3]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
+    "3": "[b]Why you are doing this[/b]\nExplain why the same initial Cu attenuation can fit different surface arrangements. Combine area coverage with new angles/EALs to compare a patchy layer against a baseline-fitted uniform layer. Fit one physical model to all of its observations.\n\n[b]TASK[/b]: Fit surface coverage and overlayer thickness, then test a uniform-film alternative.\n\nBASELINE: R = 0.4561911 at EAL Λ = 1.60 nm and θ = 0° from normal.\n\n[img width=100%]res://assets/equations/uniform.png[/img]\nCalculator: R_uniform = exp(-d / (EAL * cos(theta)))\n\n[img width=100%]res://assets/equations/patchy.png[/img]\nCalculator: R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))\n\nf = covered fraction; t = thickness ON covered patches; d = uniform-film thickness.\n\nTASKS:\n1. Acquire two different follow-ups. Use BOTH EALs (0.75 and 1.60 nm), with at least one angle ≥45° (allowed range 0–60°). Do not repeat the baseline.\n2. Fit f and t using the baseline, both follow-ups and floor-4 coverage.\n3. Fit the uniform model to the baseline only. At least one follow-up must differ from it by >3 percentage points.\n4. For your LAST follow-up, report the signed gap in percentage points:\n[img width=100%]res://assets/equations/gap.png[/img]\nCalculator: gap_pp = 100 * (observed_ratio - uniform_prediction)\n\n5. Check the limits f=0, t=0, and f=1 with t=Λ=1.6 nm at 0°.\n\nFit limits: each ratio within 1 percentage point; f within 0.025 of map coverage; signed gap within 0.5 percentage point. Use the unrounded baseline-fitted uniform thickness when calculating that gap.\n\nThese are overlayer thicknesses, not copper-film thickness. Supplied EALs, fixed chemistry and flat, resolved patches are assumed. A good fit does not prove a unique morphology or molecule. [R2,R3]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
     "2": "[b]Why you are doing this[/b]\nUse controls to decide what is unexpected, test additional beam-induced growth, and check predictions on channels not used for fitting. Relate the surface evidence to the electrical change without claiming a uniquely proven cause.\n\n[b]TASK[/b]: Test whether the suspect surface has an unexpected signal and whether beam exposure could explain it.\n\n1. FIT THE POST-TREATMENT SURFACE: at Λ=1.60 nm, Cu ratios are 0.8944733 (0°) and 0.8446260 (60°). Use the patchy model to find f and t.\n\n2. PREDICT UNUSED CHANNELS:\n• Cu: Λ=0.75 nm, θ=45°; answer in %.\n• Carbon: \n[img width=100%]res://assets/equations/carbon.png[/img]\nCalculator: I_C = f * (1 - exp(-t_nm / 1.20))\nUse t in nm at 0°; answer 0–1.\nThis carbon model predicts total normalized response. Do not subtract the low-carbon reference again.\n\n3. USE THE CONTROL TABLE BELOW: \n[img width=100%]res://assets/equations/difference.png[/img]\nCalculator: difference = suspect_response - reference_response\n\n[img width=100%]res://assets/equations/uncertainty.png[/img]\nCalculator: u_difference = sqrt(u1^2 + u2^2)\n All ± values are independent STANDARD uncertainties. Use this declared decision rule:\n[img width=100%]res://assets/equations/decision.png[/img]\nCalculator: abs(difference) > 3 * combined_standard_uncertainty\n\nReport the first-scan C excess and uΔ. Apply the same rule to the short-repeat C change and to O. These line responses are not atomic fractions; C and O use separate normalizations.\n\n4. COMPARE RESISTANCE: treated pad 250→80 Ω; untreated defective-pad control 245→242 Ω.\nAdjusted change = (treated after−before) − (control after−before).\nThe separate clean reference is about 40 Ω, so improvement does not mean full repair.\n\nLIMITS: The short repeat series cannot exclude all beam effects, including changes during the first scan. O detection does not identify a unique oxide. Only Cu/C are modeled; chemistry, density, collection and EAL assumptions are fixed. All data are synthetic. [R4,R13]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
     "1": "[b]Why you are doing this[/b]\nCombine the previous floors into a supported contamination diagnosis. Transfer the accepted models to a new setting and choose complementary measurements for questions AES has not answered.\n\n[b]TASK[/b]: Identify the contamination class and location, then choose a confirmation test.\n\nUSE YOUR EVIDENCE: calibrated elemental groups, surface sensitivity, the map, fitted coverage/thickness, and floor-2 controls.\n\n1. Select only supported claims. Compare surface residue, nickel-rich particles, a bulk alloy and a uniquely assigned oxide.\n2. Predict Cu at Λ=1.00 nm, θ=45° for BOTH accepted surface models. Enter the PRE value in % and POST−PRE in percentage points (±0.5 allowed).\n3. Match each next question to a suitable method.\n4. State the contamination class, location, confidence and next test.\n\nAVAILABLE METHODS:\n• AES: supplied 8 nm lateral capability on this conductive surface.\n• Lab XPS: supplied 10 µm spot; bonding-state evidence on a suitable witness/region, with charge compensation if needed.\n• SEM-EDS: larger elemental features with SEM morphology; bulk weighting is acceptable for that task.\n• TEM + diffraction: local buried geometry/crystallinity, if thin-section preparation is acceptable.\nFor a specific organic-residue hypothesis, suitable references and targeted XPS/ToF-SIMS may help. No method automatically proves its source. [R5,R10,R12]\n\nREPORT LIMITS: Distinguish overlayer thickness from copper-film thickness, and coverage from atomic fraction. Exact molecule, unique source and sole electrical cause remain unresolved. Si's 92 eV marker is outside the survey; do not claim it absent. Lower burden does not mean complete removal or repair.\n\nAfter approval, use the lobby's front exit to clock out.\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded."
   },
@@ -778,37 +778,37 @@
     "1": [
       [
         "claim0",
-        "Energy assignment needed gain/offset calibration",
+        "A. Energy assignment needed gain/offset calibration",
         "check",
         []
       ],
       [
         "claim1",
-        "C, O and Cu uniquely identify a copper oxide",
+        "B. C, O and Cu uniquely identify a copper oxide",
         "check",
         []
       ],
       [
         "claim2",
-        "Map and follow-ups support patchiness within this model",
+        "C. Map and follow-ups support patchiness within this model",
         "check",
         []
       ],
       [
         "claim3",
-        "Covered area fraction equals carbon atomic fraction",
+        "D. Covered area fraction equals carbon atomic fraction",
         "check",
         []
       ],
       [
         "claim4",
-        "Surface/electrical changes do not prove a unique cause",
+        "E. Surface/electrical changes do not prove a unique cause",
         "check",
         []
       ],
       [
         "claim5",
-        "Surface data establish the full wafer-bulk composition",
+        "F. Surface data establish the full wafer-bulk composition",
         "check",
         []
       ],
@@ -882,21 +882,6 @@
         ]
       ],
       [
-        "claim_scope",
-        "Which report statement is justified?",
-        "choice",
-        [
-          [
-            "qualified",
-            "Results depend on instrument, sample, geometry, dose and model"
-          ],
-          [
-            "universal",
-            "Universal limits and unique oxide identity are proven"
-          ]
-        ]
-      ],
-      [
         "scope_structure",
         "Tool for local buried geometry/crystallinity; preparation allowed?",
         "choice",
@@ -912,25 +897,6 @@
           [
             "EDS_only",
             "An elemental EDS map alone gives the crystal lattice"
-          ]
-        ]
-      ],
-      [
-        "scope_preparation",
-        "What is the cost of the TEM choice?",
-        "choice",
-        [
-          [
-            "limited_section",
-            "Thin-section preparation may alter it; sampling is local"
-          ],
-          [
-            "none",
-            "No preparation or sampling limitations"
-          ],
-          [
-            "all",
-            "One section proves all bulk/surface chemistry"
           ]
         ]
       ],
@@ -1152,6 +1118,24 @@
             "O is absent from both films"
           ]
         ]
+      ],
+      [
+        "excess_first_C",
+        "First low-dose C scan minus matched reference exceeds 3u",
+        "check",
+        []
+      ],
+      [
+        "excess_repeat_C",
+        "Later C repeat minus first scan exceeds 3u",
+        "check",
+        []
+      ],
+      [
+        "excess_O",
+        "Suspect O minus matched reference exceeds 3u",
+        "check",
+        []
       ]
     ],
     "3": [
@@ -1187,10 +1171,19 @@
         []
       ],
       [
-        "uniform",
-        "Baseline-fitted uniform thickness d (nm)",
-        "number",
-        []
+        "uniform_fits",
+        "Can the baseline-fitted uniform model explain both follow-ups?",
+        "choice",
+        [
+          [
+            "no",
+            "No, the tested uniform model cannot explain both"
+          ],
+          [
+            "yes",
+            "Yes, it predicts both follow-ups within the comparison rule"
+          ]
+        ]
       ],
       [
         "gap",
@@ -1237,6 +1230,30 @@
       ]
     ],
     "4": [
+      [
+        "probe_20",
+        "20 nm probe qualifies",
+        "check",
+        []
+      ],
+      [
+        "probe_35",
+        "35 nm probe qualifies",
+        "check",
+        []
+      ],
+      [
+        "probe_50",
+        "50 nm probe qualifies",
+        "check",
+        []
+      ],
+      [
+        "probe_85",
+        "85 nm probe qualifies",
+        "check",
+        []
+      ],
       [
         "cell_0",
         "Covered: tile 1",
@@ -1295,18 +1312,6 @@
         "cell_9",
         "Covered: tile 10",
         "check",
-        []
-      ],
-      [
-        "covered_area",
-        "Covered area (µm²)",
-        "number",
-        []
-      ],
-      [
-        "total_area",
-        "Total area (µm²)",
-        "number",
         []
       ],
       [
@@ -1401,37 +1406,37 @@
       ],
       [
         "el_C",
-        "Detected: C",
+        "Carbon (C) supported by this scan",
         "check",
         []
       ],
       [
         "el_O",
-        "Detected: O",
+        "Oxygen (O) supported by this scan",
         "check",
         []
       ],
       [
         "el_Cu",
-        "Detected: Cu",
+        "Copper (Cu) supported by this scan",
         "check",
         []
       ],
       [
         "el_Ni",
-        "Detected: Ni",
+        "Nickel (Ni) supported by this scan",
         "check",
         []
       ],
       [
         "el_Fe",
-        "Detected: Fe",
+        "Iron (Fe) supported by this scan",
         "check",
         []
       ],
       [
         "el_Si",
-        "Detected: Si",
+        "Silicon (Si) supported by this scan",
         "check",
         []
       ],
@@ -1904,7 +1909,7 @@
     },
     "4": {
       "objective": "Can the probe resolve the patches and collect enough counts?",
-      "text": "[b]What this floor adds to the AES investigation[/b]\nCheck that the probe resolves the target, normalize the map counts, and estimate covered AREA. Then decide how counting time affects precision. A map fraction, atomic fraction and signal-to-noise ratio describe different properties.\n\n[b]Probe-check clipboard[/b]\n[b]A tiny beam does not draw a perfectly sharp map[/b]\nThe measured signal is averaged over a finite probe. Near a narrow surface patch, the probe can collect signal from both the patch and its surroundings. A feature can exist but appear weaker or blur into the background.\n\n[b]What the preview represents[/b]\nThe game models a 50 nm-wide stripe blurred by a Gaussian probe. FWHM is the probe’s full width at half maximum. A larger FWHM spreads the probe over a wider region. The plotted center response is relative to an ideal broad stripe; it is not an elemental concentration.\n\n[b]Your procedure[/b]\n1. Select a candidate FWHM: 20, 35, 50 or 85 nm.\n2. Click Preview stripe and read the response at the stripe center.\n3. A setting passes if the center response is at least 90%.\n4. Click Acquire map using a passing setting.\n\nTry a narrow and a broad setting to see why they differ. Passing this one target does not establish a universal spatial resolution. The exercise does not impose a current-versus-probe-size tradeoff, even though real choices can involve tradeoffs.\n\n[b]Why this matters for the case[/b]\nYou need to resolve spatial changes before using the map to estimate coverage. If unresolved mixing were mistaken for a homogeneous composition, the later film interpretation could be misleading. [R1]\n\n[b]Map printout & index[/b]\n[b]Counts must be normalized before comparing tiles[/b]\nA longer exposure can give more counts without representing more material. For each channel, divide measured counts N by the exposure T:\n[img width=100%]res://assets/equations/rate.png[/img]\nCalculator: count_rate = counts / exposure\nHere the exposure is a supplied normalized current × dwell factor. Rate comparisons assume that normalization is appropriate and that detector response is comparable.\n\n[b]The case’s classification rule[/b]\nA tile counts as covered ONLY when BOTH conditions hold:\n• Cu rate divided by the clean-Cu reference rate 1000 is LESS THAN 0.40.\n• Carbon rate is GREATER THAN 25.\n\nReduced Cu suggests attenuation; a carbon signal in the same tile strengthens the surface-residue interpretation. Neither condition alone passes this exercise’s rule.\n\n[b]Worked example using different counts[/b]\nA 2 µm² tile with exposure 2, Cu counts 600 and carbon counts 100 has Cu rate 300 and C rate 50. Its Cu ratio is 0.30, so both conditions pass. These are example counts, not an extra row in your map.\n\n[b]Weight by physical area[/b]\n\n[img width=100%]res://assets/equations/coverage.png[/img]\nCalculator: f = sum_of_covered_areas / sum_of_all_areas\nAdd the AREAS of all passing tiles and divide by the area of ALL tiles. The game’s tiles have unequal areas. Counting six tiles out of ten is not generally the same as their area fraction. Coverage means the fraction of surface area classified as covered; it is not carbon atomic fraction.\n\n[b]Counting notebook[/b]\n[b]Why signal-to-noise improves slowly[/b]\nElectron counts fluctuate. Under the Poisson assumptions of this exercise, variance equals the expected number of counts. Let rs be net signal rate, rb background rate (counts/s), and T dwell time (s). Capital S and B are expected counts:\n[img width=100%]res://assets/equations/counts.png[/img]\nCalculator: S = signal_rate * dwell; B = background_rate * dwell\n\n[b]Case A: the expected background is known[/b]\nThe spectrum measurement still fluctuates because it contains signal plus background. No second noisy background measurement is added in this case.\n[img width=100%]res://assets/equations/snr.png[/img]\nCalculator: SNR = S / sqrt(S + B)\nSubstituting S = rsT and B = rbT and rearranging gives:\n[img width=100%]res://assets/equations/dwell.png[/img]\nCalculator: dwell = target_SNR^2 * (signal_rate + background_rate) / signal_rate^2\nUse rs = 20 counts/s, rb = 80 counts/s, and target SNR = 5. Find the SNR at T = 1 s and then the required dwell. SNR grows as the square root of dwell: doubling SNR needs four times the time.\n\n[b]Case B: background is measured independently[/b]\nSubtract a separate background-only acquisition with the SAME dwell. Its independent variance adds another B, giving total variance S + 2B.\n[img width=100%]res://assets/equations/snr_est.png[/img]\nCalculator: SNR = signal_rate * sqrt(dwell) / sqrt(signal_rate + 2 * background_rate)\n\n[img width=100%]res://assets/equations/dwell_est.png[/img]\nCalculator: dwell_per_scan = target_SNR^2 * (signal_rate + 2 * background_rate) / signal_rate^2\nReport T in EACH acquisition. Two sequential scans take 2T, excluding overhead. The symbol T here is time; lower-case t on film-model floors is thickness.\n\n[b]Do not overinterpret the result[/b]\nThis is counting precision under the supplied model, not a universal concentration detection limit. Dose can change the sample, drift can blur a map, and longer counting cannot fix a biased background or incorrect model.\n\n[b]Connect it to the next floor[/b]\nNext: use area coverage to constrain the film model."
+      "text": "[b]What this floor adds to the AES investigation[/b]\nCheck that the probe resolves the target, normalize the map counts, and estimate covered AREA. Then decide how counting time affects precision. A map fraction, atomic fraction and signal-to-noise ratio describe different properties.\n\n[b]Probe-check clipboard[/b]\n[b]A tiny beam does not draw a perfectly sharp map[/b]\nThe measured signal is averaged over a finite probe. Near a narrow surface patch, the probe can collect signal from both the patch and its surroundings. A feature can exist but appear weaker or blur into the background.\n\n[b]What the preview represents[/b]\nThe game models a 50 nm-wide stripe blurred by a Gaussian probe. FWHM is the probe’s full width at half maximum. A larger FWHM spreads the probe over a wider region. The plotted center response is relative to an ideal broad stripe; it is not an elemental concentration.\n\n[b]Your procedure[/b]\n1. Select a candidate FWHM: 20, 35, 50 or 85 nm.\n2. Click Preview stripe and read the response at the stripe center.\n3. A setting passes if the center response is at least 90%.\n4. Click Acquire map using a passing setting.\n\nTry a narrow and a broad setting to see why they differ. Passing this one target does not establish a universal spatial resolution. The exercise does not impose a current-versus-probe-size tradeoff, even though real choices can involve tradeoffs.\n\n[b]Why this matters for the case[/b]\nYou need to resolve spatial changes before using the map to estimate coverage. If unresolved mixing were mistaken for a homogeneous composition, the later film interpretation could be misleading. [R1]\n\n[b]Map printout & index[/b]\n[b]Counts must be normalized before comparing tiles[/b]\nA longer exposure can give more counts without representing more material. For each channel, divide measured counts N by the exposure T:\n[img width=100%]res://assets/equations/rate.png[/img]\nCalculator: count_rate = counts / exposure\nFor this map, beam current is held constant and exposure T is the dwell time in seconds. Divide counts by T to obtain counts/s. Detector response is assumed comparable across tiles.\n\n[b]The case’s classification rule[/b]\nA tile counts as covered ONLY when BOTH conditions hold:\n• Cu rate divided by the clean-Cu reference rate 1000 counts/s is LESS THAN 0.40.\n• Carbon rate is GREATER THAN 25 counts/s.\n\nReduced Cu suggests attenuation; a carbon signal in the same tile strengthens the surface-residue interpretation. Neither condition alone passes this exercise’s rule.\n\n[b]Worked example using different counts[/b]\nA 2 µm² tile measured for 2 s, with Cu counts 600 and carbon counts 100, has Cu rate 300 counts/s and C rate 50 counts/s. Its Cu ratio is 0.30, so both conditions pass. These are example counts, not an extra row in your map.\n\n[b]Weight by physical area[/b]\n\n[img width=100%]res://assets/equations/coverage.png[/img]\nCalculator: f = sum_of_covered_areas / sum_of_all_areas\nAdd the AREAS of all passing tiles and divide by the area of ALL tiles. The game’s tiles have unequal areas. Counting six tiles out of ten is not generally the same as their area fraction. Coverage means the fraction of surface area classified as covered; it is not carbon atomic fraction.\n\n[b]Counting notebook[/b]\n[b]Why signal-to-noise improves slowly[/b]\nElectron counts fluctuate. Under the Poisson assumptions of this exercise, variance equals the expected number of counts. Let rs be net signal rate, rb background rate (counts/s), and T dwell time (s). Capital S and B are expected counts:\n[img width=100%]res://assets/equations/counts.png[/img]\nCalculator: S = signal_rate * dwell; B = background_rate * dwell\n\n[b]Case A: the expected background is known[/b]\nThe spectrum measurement still fluctuates because it contains signal plus background. No second noisy background measurement is added in this case.\n[img width=100%]res://assets/equations/snr.png[/img]\nCalculator: SNR = S / sqrt(S + B)\nSubstituting S = rsT and B = rbT and rearranging gives:\n[img width=100%]res://assets/equations/dwell.png[/img]\nCalculator: dwell = target_SNR^2 * (signal_rate + background_rate) / signal_rate^2\nUse rs = 20 counts/s, rb = 80 counts/s, and target SNR = 5. Find the SNR at T = 1 s and then the required dwell. SNR grows as the square root of dwell: doubling SNR needs four times the time.\n\n[b]Case B: background is measured independently[/b]\nSubtract a separate background-only acquisition with the SAME dwell. Its independent variance adds another B, giving total variance S + 2B.\n[img width=100%]res://assets/equations/snr_est.png[/img]\nCalculator: SNR = signal_rate * sqrt(dwell) / sqrt(signal_rate + 2 * background_rate)\n\n[img width=100%]res://assets/equations/dwell_est.png[/img]\nCalculator: dwell_per_scan = target_SNR^2 * (signal_rate + 2 * background_rate) / signal_rate^2\nReport T in EACH acquisition. Two sequential scans take 2T, excluding overhead. The symbol T here is time; lower-case t on film-model floors is thickness.\n\n[b]Do not overinterpret the result[/b]\nThis is counting precision under the supplied model, not a universal concentration detection limit. Dose can change the sample, drift can blur a map, and longer counting cannot fix a biased background or incorrect model.\n\n[b]Connect it to the next floor[/b]\nNext: use area coverage to constrain the film model."
     },
     "5": {
       "objective": "Which features are real, and can the instrument separate them?",
@@ -2553,5 +2558,17 @@
       "calculator": "change_pp = 100 * (post_ratio - pre_ratio)",
       "asset": "res://assets/equations/change.png"
     }
+  },
+  "floor_intros": {
+    "7": "The detector caught a 920 eV electron. Reconstruct how it got there.",
+    "5": "The energy scale is off. Calibrate it, then find which signals belong to the sample."
+  },
+  "question_set": {
+    "id": "worked_answers_pdf_4_7_1",
+    "source": "Worked Answers.pdf — VH-Cu-17 Case Guide v4.7.1",
+    "questions_per_floor": 5,
+    "total_questions": 35,
+    "implementation_version": "4.10.0",
+    "interpretation": "Floor 6 question 1 uses 0° and 60°, following its answer because the first angle is blank in the PDF. Map dwell times are seconds at constant beam current."
   }
 }

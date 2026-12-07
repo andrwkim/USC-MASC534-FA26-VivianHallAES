@@ -60,7 +60,7 @@ static func solve(id: String,raw: Dictionary,schema: Array,ans: float=0.0) -> Di
 			if v.reference<=0.0:return failure("Clean Cu reference rate must be positive.")
 			var cu_rate=v.cu/v.exposure
 			var carbon_rate=v.carbon/v.exposure
-			out=[item("Normalized Cu rate",cu_rate),item("Normalized carbon rate",carbon_rate),item("Cu / clean Cu",cu_rate/v.reference,"fraction")]
+			out=[item("Cu count rate",cu_rate,"counts/s"),item("Carbon count rate",carbon_rate,"counts/s"),item("Cu / clean Cu",cu_rate/v.reference,"fraction")]
 			note="COVERED: both strict classification conditions pass." if cu_rate/v.reference<v.cu_limit and carbon_rate>v.c_limit else "NOT COVERED under this exercise's two-condition rule."
 		"coverage":
 			if v.covered>v.total:return failure("Covered area cannot exceed total sampled area.")

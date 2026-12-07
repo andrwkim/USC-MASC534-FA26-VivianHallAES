@@ -50,6 +50,11 @@ func run() -> void:
 			var number = int(question.number)
 			assigned.append_array(question.fields)
 			check(not question.clue.is_empty(), "authored clue F%d Q%d" % [floor_number,number])
+			check(not question.prompt.is_empty(), "PDF question text provided F%d Q%d" % [floor_number,number])
+			var prompt_visible = false
+			for text_widget in game.dialog_body.find_children("*","RichTextLabel",true,false):
+				prompt_visible = prompt_visible or text_widget.text==question.prompt
+			check(prompt_visible, "PDF question displayed verbatim F%d Q%d" % [floor_number,number])
 			check(game._question_result(number,answers[key]).status=="correct", "accepted answer independently passes F%d Q%d" % [floor_number,number])
 		check(assigned.size()==game.data.fields[key].size(), "all fields assigned exactly once F%d" % floor_number)
 		for field in game.data.fields[key]:
@@ -63,6 +68,20 @@ func run() -> void:
 				check(status==("wrong" if owns_field else "correct"), "field belongs only to its question F%d %s Q%d" % [floor_number,field[0],int(question.number)])
 		check(game.state.get("question_attempts",{}).is_empty(), "checking rules alone never mutates counters")
 		game.close_dialog()
+	# The uploaded guide permits either scan order. Grade the actual last setting.
+	prepare_floor(3)
+	check(not game.values.has("uniform"),"intermediate uniform thickness is not an extra question entry")
+	game.state.scans.reverse()
+	var reversed_answer = answers["3"].duplicate(true)
+	var last = game.state.scans[-1]
+	reversed_answer.gap = 100.0*(last.ratio-Rules.atten(Rules.uniform_d(),last.length,last.angle))
+	check(game._question_result(3,reversed_answer).status=="correct","reverse scan order grades its own last gap")
+	reversed_answer.gap = 12.67
+	check(game._question_result(3,reversed_answer).status=="wrong","gap from the other scan is rejected")
+	game.close_dialog()
+	prepare_floor(1)
+	check(not game.values.has("scope_preparation") and not game.values.has("claim_scope"),"report instrument question has no extra assessment fields")
+	game.close_dialog()
 	# A wrong energy cannot reveal any other question's clue.
 	prepare_floor(7)
 	game.values.kinetic.text = "100"

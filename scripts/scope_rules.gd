@@ -40,5 +40,5 @@ static func validate(floor_number: int,a: Dictionary,question: int = 0) -> Dicti
 		2:
 			return Diagnosis.scope_check(a,question)
 		1:
-			if question in [0,3] and (a.get("scope_structure")!="TEM_diffraction" or a.get("scope_preparation")!="limited_section"): message="Choose imaging plus diffraction for the local cross-section/crystallinity task and include preparation and representative-sampling limits."
+			if question in [0,3] and a.get("scope_structure")!="TEM_diffraction": message="Choose cross-sectional imaging plus electron diffraction for the buried-interface and local-crystallinity task."
 	return {"ok":message.is_empty(),"message":message,"updates":{}}

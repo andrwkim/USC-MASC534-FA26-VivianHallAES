@@ -1,5 +1,5 @@
 VIVIAN HALL AFTER HOURS — USC MASC 534 FALL 2026
-Course-aligned project version 4.9.0
+Course-aligned project version 4.10.0
 
 Open project.godot from this folder in Godot standard, wait for importing to
 finish, and press F5. The checked engine is Godot 4.7.2.
@@ -18,3 +18,6 @@ examples/ contains synthetic sample tables and model sweeps.
 
 The author will complete contributions and the recorded video/link later.
 Use docs/GITHUB_SETUP.md to commit and push this update to the existing repository.
+
+The assessed questions now follow Worked Answers.pdf. See docs/QUESTION_SET.md.
+Use Restart for a new run of the full revised set. Existing saved progress is retained.

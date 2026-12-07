@@ -1,4 +1,13 @@
-# User guide — course edition 4.9.0
+# User guide — question-set edition 4.10.0
+
+Question-set update 4.10.0 adopts all 35 questions from Worked Answers.pdf.
+The full question text appears in each numbered group. Floor 4 asks for every
+qualifying probe, floor 2 explicitly checks the three uncertainty comparisons,
+and floor 3 asks whether the uniform model explains both follow-ups.
+The missing first angle in PDF floor 6 question 1 is restored as 0°.
+Map counts use dwell time in seconds at constant beam current.
+Existing completed floors keep their status. Restart begins a fresh current run.
+
 
 Course update 4.9.0 adds Quantitative checks & worked example under Scope & science. It displays the synthetic patchy/uniform comparison, units and all 23 independent mathematical checks. The README supplies the course scientific documentation.
 

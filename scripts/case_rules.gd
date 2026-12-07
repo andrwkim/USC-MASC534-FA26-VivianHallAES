@@ -118,12 +118,17 @@ static func validate(s: Dictionary, a: Dictionary, schema: Array, question: int 
 		4:
 			if not s.map_acquired:
 				return fail("Pass the probe resolution criterion and acquire the map first.")
+			if question in [0,1]:
+				for width in [20,35,50,85]:
+					var qualifies = stripe(0.0,float(width))>=0.9
+					if checked(a,"probe_"+str(width))!=qualifies:
+						return fail("Select every probe whose 50 nm stripe-center response reaches 90 percent.")
 			if question in [0,2]:
 				for i in range(10):
 					if checked(a,"cell_"+str(i)) != (i in COVERED):
 						return fail("At least one tile fails the normalized Cu AND carbon classification rules.")
 			if question in [0,3]:
-				if abs(num(a,"covered_area")-14.0)>0.01 or abs(num(a,"total_area")-20.0)>0.01 or abs(num(a,"fraction")-0.7)>0.005:
+				if abs(num(a,"fraction")-0.7)>0.005:
 					return fail("Coverage is area-weighted. Audit covered area and total sampled area separately.")
 				if a.get("meaning")!="patchy":
 					return fail("Distinguish geometric coverage from composition and unique compound identification.")
@@ -159,8 +164,13 @@ static func validate(s: Dictionary, a: Dictionary, schema: Array, question: int 
 			if question in [0,3]:
 				var last = s.scans[-1]
 				var gap = 100.0*(last.ratio-atten(uniform_d(),last.length,last.angle))
-				if abs(num(a,"uniform")-uniform_d())>0.015 or abs(num(a,"gap")-gap)>0.5:
-					return fail("Check the uniform thickness and signed gap for the LAST acquired follow-up.")
+				var explains_both = true
+				for reading in s.scans:
+					if abs(reading.ratio-atten(uniform_d(),reading.length,reading.angle))>0.03:
+						explains_both = false
+				var expected = "yes" if explains_both else "no"
+				if a.get("uniform_fits")!=expected or abs(num(a,"gap")-gap)>0.5:
+					return fail("Compare both follow-ups with the baseline-fitted uniform model, then calculate the signed gap for the LAST scan.")
 			if question in [0,4] and (not Precision.accepts(num(a,"limit_uncovered"),1.0,0.0001) or not Precision.accepts(num(a,"limit_zero"),1.0,0.0001) or not Precision.accepts(num(a,"limit_uniform"),exp(-1.0),0.0001)):
 				return fail("Check the bare, zero-thickness and fully covered limits. Return ratios, not percent.")
 			updates = {"fit":{"f":f,"t":t}}
@@ -184,6 +194,15 @@ static func validate(s: Dictionary, a: Dictionary, schema: Array, question: int 
 					return fail("Your conclusion or next experiment does not address competing explanations.")
 				if a.get("validation_kind")!="implementation":
 					return fail("Mathematical verification is not experimental proof; the contamination readings are synthetic.")
+			if question in [0,2]:
+				var significant = {
+					"excess_first_C":abs(0.6053-0.0400)>3.0*Diagnosis.combined_u(0.01,0.01),
+					"excess_repeat_C":abs(0.6120-0.6053)>3.0*Diagnosis.combined_u(0.01,0.01),
+					"excess_O":abs(0.240-0.230)>3.0*Diagnosis.combined_u(0.02,0.02)
+				}
+				for comparison in significant:
+					if checked(a,comparison)!=significant[comparison]:
+						return fail("Apply the three-standard-uncertainty threshold separately to the first carbon excess, repeat carbon change and oxygen excess.")
 			var workup=Diagnosis.workup_check(a,question)
 			if not workup.ok:return workup
 			updates = {"validation":{"f":f,"t":t,"cu":num(a,"cu"),"carbon":num(a,"carbon"),"electrical":num(a,"electrical")},"contamination_workup":{"reviewed":true,"carbon_excess":num(a,"workup_excess"),"standard_u_excess":num(a,"scope_excess_u"),"dose_check":a.scope_dose_check,"oxygen_check":a.workup_oxygen}}
@@ -199,7 +218,7 @@ static func validate(s: Dictionary, a: Dictionary, schema: Array, question: int 
 				var post = 100.0*ratio(s.validation.f,s.validation.t,1.0,45.0)
 				if abs(num(a,"pre")-pre)>0.5 or abs(num(a,"change")-(post-pre))>0.5:
 					return fail("Transfer both fitted surfaces to the same new setting; use percentage points.")
-			if question in [0,3] and (a.get("tool_map")!="AES" or a.get("tool_states")!="XPS" or a.get("tool_micro")!="EDS" or a.get("claim_scope")!="qualified"):
+			if question in [0,3] and (a.get("tool_map")!="AES" or a.get("tool_states")!="XPS" or a.get("tool_micro")!="EDS"):
 				return fail("Select instruments using spatial scale, information type and sample constraints.")
 			updates = {"report_ready":true,"final_prediction":num(a,"pre"),"final_change":num(a,"change"),"diagnosis":Diagnosis.summary(s)}
 	var scope_checks=s.get("scope_checks",{}).duplicate(true)

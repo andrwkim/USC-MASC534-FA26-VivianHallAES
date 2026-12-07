@@ -62,7 +62,7 @@ func run() -> void:
 	var data=JSON.parse_string(FileAccess.get_file_as_string("res://data/case.json"))
 	var answers=JSON.parse_string(FileAccess.get_file_as_string("res://tests/answers.json"))
 	# Each newly introduced question must reject a representative misconception.
-	var traps={7:{"process":"radiative","transition":"LLL","kinetic":1420,"threshold":920,"yield":0.4,"beam_change":"increases"},6:{"p_normal":13.53,"p_60":0.1353,"d95_normal":1.6,"d95_60":4.79,"sensitivity":"normal","lengths":"same"},5:{"gain":1,"offset":0,"observed_width":5,"resolved":"no"},4:{"snr":20,"dwell":2.5,"dose_limit":"unlimited"},3:{"limit_uncovered":0,"limit_zero":0,"limit_uniform":1},2:{"workup_excess":0,"scope_excess_u":0,"validation_kind":"experimental"},1:{"tool_map":"XPS","tool_states":"AES","tool_micro":"AES","claim_scope":"absolute"}}
+	var traps={7:{"process":"radiative","transition":"LLL","kinetic":1420,"threshold":920,"yield":0.4,"beam_change":"increases"},6:{"p_normal":13.53,"p_60":0.1353,"d95_normal":1.6,"d95_60":4.79,"sensitivity":"normal","lengths":"same"},5:{"gain":1,"offset":0,"observed_width":5,"resolved":"no"},4:{"snr":20,"dwell":2.5,"dose_limit":"unlimited"},3:{"limit_uncovered":0,"limit_zero":0,"limit_uniform":1},2:{"workup_excess":0,"scope_excess_u":0,"validation_kind":"experimental"},1:{"tool_map":"XPS","tool_states":"AES","tool_micro":"AES"}}
 	for f in range(7,0,-1):
 		var state=Rules.fresh()
 		state.floor=f
@@ -101,7 +101,7 @@ func run() -> void:
 	var report_text=""
 	for item in game.dialog_body.find_children("*","Label",true,false): report_text+=item.text+" "
 	for item in game.dialog_body.find_children("*","RichTextLabel",true,false): report_text+=item.text+" "
-	for fragment in ["2.40 nm","percentage points","normalized current-times-dwell","synthetic inputs"]:
+	for fragment in ["2.40 nm","percentage points","constant beam current","synthetic inputs"]:
 		check(report_text.contains(fragment),"quantitative view defines "+fragment)
 	var model_charts=game.dialog_body.find_children("*","Control",true,false).filter(func(node):return node.get_script()==load("res://scripts/chart.gd"))
 	check(model_charts.size()==1 and model_charts[0].parameters.has("uniform_thickness"),"comparison chart contains uniform competitor")

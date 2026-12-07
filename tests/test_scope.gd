@@ -53,7 +53,7 @@ func run() -> void:
 			check(JSON.stringify(state)==before,"failed checkpoint leaves state unchanged")
 			wrong.erase(field[0])
 			check(not Rules.validate(state,wrong,data.fields[k]).ok,"missing checkpoint rejected "+field[0])
-	check(checkpoint_count==12,"twelve new required assessment fields")
+	check(checkpoint_count==11,"eleven retained required scope fields")
 	check(state.scope_checks.size()==7,"accepted scope status retained for seven floors")
 	# Real native parameter controls must alter the active noise curve and target.
 	var lab=Explorer.new();root.add_child(lab);lab.configure(4)

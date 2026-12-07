@@ -2,7 +2,7 @@
 ## Quantitative Auger Electron Spectroscopy for Thin-Film Surface Contamination
 
 **USC MASC 534 – Materials Characterization – Fall 2026**  
-**Project version 4.9.0**
+**Project version 4.10.0**
 
 | Project information | Entry |
 |---|---|
@@ -15,6 +15,9 @@
 How can calibrated AES signals and angle-dependent attenuation identify
 carbon-rich surface patches and estimate their coverage and thickness, and what
 limits confidence in that interpretation?
+
+The floor questions follow the supplied Worked Answers.pdf. The complete question list and worked solutions are linked below.
+[Floor questions](docs/QUESTION_SET.md) · [Worked answers](docs/ANSWER_KEY.md)
 
 The game connects seven floors of a fictional Vivian Hall research building to
 one synthetic copper-contact case, VH–Cu–17. The scientific workspace is available
@@ -177,10 +180,9 @@ C(x)=\frac12\left[
 $$
 
 The case requires at least 90% stripe-center response before acquiring a map.
-Classification uses counts divided by each tile's supplied normalized
-current-times-dwell factor. Coverage is the sum of classified tile areas divided
-by the total sampled area. That factor is distinct from the seconds used in the
-separate counting experiment.
+Classification uses counts divided by each tile's dwell time in seconds at
+constant beam current, giving counts/s. Coverage is the sum of classified tile
+areas divided by the total sampled area.
 
 For independent Poisson counting, the on-feature count variance is \(S+B\).
 Subtracting an independently measured equal-dwell background adds another \(B\).
