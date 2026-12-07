@@ -1,0 +1,90 @@
+[
+  {
+    "test": "Survival z=3.2 lambda=1.6 normal",
+    "reference": 0.1353352832366127,
+    "independent": 0.13533528323661245,
+    "absolute_error": 2.498001805406602e-16,
+    "unit": "fraction",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Survival z=3.2 lambda=1.6 angle60",
+    "reference": 0.01831563888873418,
+    "independent": 0.018315638888734203,
+    "absolute_error": 2.42861286636753e-17,
+    "unit": "fraction",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Integrated depth contribution at D95",
+    "reference": 0.95,
+    "independent": 0.9500000000000001,
+    "absolute_error": 1.1102230246251565e-16,
+    "unit": "fraction",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "50nm stripe center 35nm FWHM",
+    "reference": 0.9074339364540088,
+    "independent": 0.9074339364540092,
+    "absolute_error": 3.3306690738754696e-16,
+    "unit": "fraction",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Independent Gaussian total FWHM",
+    "reference": 3.605551275463989,
+    "independent": 3.60555127546399,
+    "absolute_error": 8.881784197001252e-16,
+    "unit": "eV",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Known-background SNR S20 B80",
+    "reference": 2,
+    "independent": 1.9999999999999454,
+    "absolute_error": 5.46229728115577e-14,
+    "unit": "dimensionless",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Uniform film t=lambda",
+    "reference": 0.36787944117144233,
+    "independent": 0.367879441171445,
+    "absolute_error": 2.6645352591003757e-15,
+    "unit": "ratio",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Patchy film explicit 100-cell area average",
+    "reference": 0.45619111210390084,
+    "independent": 0.45619111210390045,
+    "absolute_error": 3.885780586188048e-16,
+    "unit": "ratio",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Uniform thickness standard uncertainty",
+    "reference": 0.09434262101077123,
+    "independent": 0.09434262101763684,
+    "absolute_error": 6.86560530649416e-12,
+    "unit": "nm",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Two-angle inverse recovered coverage",
+    "reference": 0.2,
+    "independent": 0.20000007925534416,
+    "absolute_error": 7.925534414865432e-08,
+    "unit": "fraction",
+    "tolerance": 2e-06
+  },
+  {
+    "test": "Two-angle inverse recovered thickness",
+    "reference": 1.2,
+    "independent": 1.1999994704188977,
+    "absolute_error": 5.295811023042774e-07,
+    "unit": "nm",
+    "tolerance": 1e-05
+  }
+]

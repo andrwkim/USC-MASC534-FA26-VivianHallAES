@@ -1,0 +1,42 @@
+[
+  {
+    "test": "Equal-dwell estimated-background SNR at 1s",
+    "independent": 1.490711984999856,
+    "expected": 1.4907119849998598,
+    "absolute_error": 3.774758283725532e-15,
+    "tolerance": 1e-07,
+    "unit": "dimensionless"
+  },
+  {
+    "test": "Dwell in each acquisition for SNR5",
+    "independent": 11.250000000000053,
+    "expected": 11.25,
+    "absolute_error": 5.3290705182007514e-14,
+    "tolerance": 1e-07,
+    "unit": "s"
+  },
+  {
+    "test": "Uniform same-EAL 60-degree prediction",
+    "independent": 0.25000000000000056,
+    "expected": 0.25,
+    "absolute_error": 5.551115123125783e-16,
+    "tolerance": 1e-07,
+    "unit": "ratio"
+  },
+  {
+    "test": "Independent calibration holdout display residual",
+    "independent": 0.39999999999997726,
+    "expected": 0.4,
+    "absolute_error": 2.275957200481571e-14,
+    "tolerance": 1e-07,
+    "unit": "eV"
+  },
+  {
+    "test": "Uniform-model residual in declared standard-u units",
+    "independent": 9.999999999999941,
+    "expected": 10,
+    "absolute_error": 5.861977570020827e-14,
+    "tolerance": 1e-07,
+    "unit": "dimensionless"
+  }
+]

@@ -1,0 +1,2551 @@
+{
+  "rooms": {
+    "1": {
+      "name": "Lobby · reception and lounge",
+      "collision": [
+        [
+          0.10000000000000009,
+          1.5,
+          1.79,
+          4.21
+        ],
+        [
+          0.10000000000000009,
+          1.5,
+          6.79,
+          9.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          1.79,
+          4.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          6.79,
+          9.21
+        ],
+        [
+          2.0999999999999996,
+          4.7,
+          4.85,
+          6.15
+        ],
+        [
+          7.05,
+          8.35,
+          5.25,
+          7.75
+        ]
+      ],
+      "stations": [
+        {
+          "x": 2.2,
+          "y": 3
+        },
+        {
+          "x": 2.2,
+          "y": 8
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 3
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 8
+        },
+        {
+          "x": 5.5,
+          "y": 1.15
+        },
+        {
+          "x": 5.5,
+          "y": 12.6
+        }
+      ],
+      "devices": [
+        {
+          "x": 0.9400000000000001,
+          "y": 3
+        },
+        {
+          "x": 0.9400000000000001,
+          "y": 8
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 3
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 8
+        },
+        {
+          "x": 5.5,
+          "y": 0.08
+        },
+        {
+          "x": 6.92,
+          "y": 12.85
+        }
+      ]
+    },
+    "2": {
+      "name": "Validation lab · paired experiment bays",
+      "collision": [
+        [
+          0.10000000000000009,
+          1.5,
+          6.79,
+          9.21
+        ],
+        [
+          3.3,
+          4.7,
+          1.79,
+          4.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          0.79,
+          3.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          6.79,
+          9.21
+        ],
+        [
+          3.9000000000000004,
+          5.5,
+          6.2,
+          8.2
+        ],
+        [
+          5.65,
+          8.75,
+          4.93,
+          5.07
+        ]
+      ],
+      "stations": [
+        {
+          "x": 2.2,
+          "y": 8
+        },
+        {
+          "x": 5.4,
+          "y": 3
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 2
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 8
+        },
+        {
+          "x": 5.5,
+          "y": 12.6
+        }
+      ],
+      "devices": [
+        {
+          "x": 0.9400000000000001,
+          "y": 8
+        },
+        {
+          "x": 4.14,
+          "y": 3
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 2
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 8
+        },
+        {
+          "x": 6.92,
+          "y": 12.85
+        }
+      ]
+    },
+    "3": {
+      "name": "Modeling studio · L-shaped workbench",
+      "collision": [
+        [
+          0.10000000000000009,
+          1.5,
+          0.79,
+          3.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          3.79,
+          6.21
+        ],
+        [
+          0.10000000000000009,
+          1.5,
+          6.79,
+          9.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          7.79,
+          10.21
+        ],
+        [
+          3.5500000000000003,
+          4.8500000000000005,
+          3.7,
+          6.7
+        ],
+        [
+          4.8500000000000005,
+          6.55,
+          5.3999999999999995,
+          6.7
+        ],
+        [
+          6.35,
+          8.65,
+          2.6300000000000003,
+          2.77
+        ]
+      ],
+      "stations": [
+        {
+          "x": 2.2,
+          "y": 2
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 5
+        },
+        {
+          "x": 2.2,
+          "y": 8
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 9
+        },
+        {
+          "x": 5.5,
+          "y": 12.6
+        }
+      ],
+      "devices": [
+        {
+          "x": 0.9400000000000001,
+          "y": 2
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 5
+        },
+        {
+          "x": 0.9400000000000001,
+          "y": 8
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 9
+        },
+        {
+          "x": 6.92,
+          "y": 12.85
+        }
+      ]
+    },
+    "4": {
+      "name": "Imaging lab · paired mapping islands",
+      "collision": [
+        [
+          0.10000000000000009,
+          1.5,
+          3.79,
+          6.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          0.79,
+          3.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          6.79,
+          9.21
+        ],
+        [
+          0.10000000000000009,
+          1.5,
+          7.79,
+          10.21
+        ],
+        [
+          4.3,
+          6.7,
+          2.95,
+          4.45
+        ],
+        [
+          4.3,
+          6.7,
+          6.45,
+          7.95
+        ]
+      ],
+      "stations": [
+        {
+          "x": 2.2,
+          "y": 5
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 2
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 8
+        },
+        {
+          "x": 2.2,
+          "y": 9
+        },
+        {
+          "x": 5.5,
+          "y": 12.6
+        }
+      ],
+      "devices": [
+        {
+          "x": 0.9400000000000001,
+          "y": 5
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 2
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 8
+        },
+        {
+          "x": 0.9400000000000001,
+          "y": 9
+        },
+        {
+          "x": 6.92,
+          "y": 12.85
+        }
+      ]
+    },
+    "5": {
+      "name": "Spectrum suite · seminar workstation",
+      "collision": [
+        [
+          2.3,
+          3.7,
+          1.5899999999999999,
+          4.01
+        ],
+        [
+          0.10000000000000009,
+          1.5,
+          6.79,
+          9.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          0.79,
+          3.21
+        ],
+        [
+          7.8,
+          9.2,
+          6.79,
+          9.21
+        ],
+        [
+          4.6,
+          7,
+          5.3,
+          6.7
+        ],
+        [
+          7.340000000000001,
+          7.46,
+          1.8,
+          4.2
+        ]
+      ],
+      "stations": [
+        {
+          "x": 4.4,
+          "y": 2.8
+        },
+        {
+          "x": 2.2,
+          "y": 8
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 2
+        },
+        {
+          "x": 7.1,
+          "y": 8
+        },
+        {
+          "x": 5.5,
+          "y": 12.6
+        }
+      ],
+      "devices": [
+        {
+          "x": 3.14,
+          "y": 2.8
+        },
+        {
+          "x": 0.9400000000000001,
+          "y": 8
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 2
+        },
+        {
+          "x": 8.36,
+          "y": 8
+        },
+        {
+          "x": 6.92,
+          "y": 12.85
+        }
+      ]
+    },
+    "6": {
+      "name": "Instrument control · twin equipment aisles",
+      "collision": [
+        [
+          0.10000000000000009,
+          1.5,
+          0.79,
+          3.21
+        ],
+        [
+          0.10000000000000009,
+          1.5,
+          6.29,
+          8.71
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          6.79,
+          9.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          0.79,
+          3.21
+        ],
+        [
+          3.45,
+          4.55,
+          4.3999999999999995,
+          6.8
+        ],
+        [
+          6.45,
+          7.55,
+          4.3999999999999995,
+          6.8
+        ]
+      ],
+      "stations": [
+        {
+          "x": 2.2,
+          "y": 2
+        },
+        {
+          "x": 2.2,
+          "y": 7.5
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 8
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 2
+        },
+        {
+          "x": 5.5,
+          "y": 12.6
+        }
+      ],
+      "devices": [
+        {
+          "x": 0.9400000000000001,
+          "y": 2
+        },
+        {
+          "x": 0.9400000000000001,
+          "y": 7.5
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 8
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 2
+        },
+        {
+          "x": 6.92,
+          "y": 12.85
+        }
+      ]
+    },
+    "7": {
+      "name": "Graduate office · reading alcove",
+      "collision": [
+        [
+          0.10000000000000009,
+          1.5,
+          6.79,
+          9.21
+        ],
+        [
+          0.10000000000000009,
+          1.5,
+          0.79,
+          3.21
+        ],
+        [
+          9.5,
+          10.899999999999999,
+          0.79,
+          3.21
+        ],
+        [
+          7.8999999999999995,
+          9.299999999999999,
+          6.49,
+          8.91
+        ],
+        [
+          4.25,
+          6.75,
+          4.9,
+          6.1
+        ],
+        [
+          3.43,
+          3.57,
+          1.8000000000000003,
+          4.6
+        ]
+      ],
+      "stations": [
+        {
+          "x": 2.2,
+          "y": 8
+        },
+        {
+          "x": 2.2,
+          "y": 2
+        },
+        {
+          "x": 8.799999999999999,
+          "y": 2
+        },
+        {
+          "x": 7.199999999999999,
+          "y": 7.7
+        },
+        {
+          "x": 5.5,
+          "y": 12.6
+        }
+      ],
+      "devices": [
+        {
+          "x": 0.9400000000000001,
+          "y": 8
+        },
+        {
+          "x": 0.9400000000000001,
+          "y": 2
+        },
+        {
+          "x": 10.059999999999999,
+          "y": 2
+        },
+        {
+          "x": 8.459999999999999,
+          "y": 7.7
+        },
+        {
+          "x": 6.92,
+          "y": 12.85
+        }
+      ]
+    }
+  },
+  "clues": {
+    "1": [
+      [
+        "Follow-up analysis board",
+        "[b]Choose a technique for the missing question[/b]\nStart with the information you still need, then consider feature size, sampling depth and specimen preparation. The capability numbers below are supplied case constraints, not universal specifications.\n\n[b]Elemental surface map: AES[/b]\nThe scenario supplies 8 nm lateral capability on this conductive surface. It is suitable for following a small elemental surface feature. This does not mean AES identifies a unique organic molecule or gives all buried structural information.\n\n[b]Bonding states: XPS[/b]\nThe available laboratory XPS spot is 10 µm. Use a suitable witness or sufficiently large representative region, references, and charge compensation if needed. Do not assume this instrument isolates a single 50 nm patch. ToF-SIMS means time-of-flight secondary ion mass spectrometry; its secondary-ion and fragment signals can add molecular evidence when interpreted with suitable references. Targeted XPS/ToF-SIMS can therefore test an organic-residue hypothesis. [R14]\n\n[b]Larger particles: SEM-EDS[/b]\nUse scanning electron microscopy (SEM) morphology with energy-dispersive X-ray spectroscopy (EDS) when larger elemental features are the question and its deeper sampling is acceptable.\n\n[b]Buried geometry and crystallinity: TEM[/b]\nCross-sectional transmission electron microscopy plus electron diffraction can address local buried structure. Thin-section preparation can alter the specimen, and a small section may not represent the whole sample. No listed method automatically proves the residue’s process source. [R5,R10,R12]"
+      ],
+      [
+        "Contamination diagnosis draft",
+        "[b]Build a chain of evidence[/b]\nA strong diagnosis combines observations that address different questions:\n1. Calibration and companion features support the elemental assignments.\n2. The matched reference shows what is unexpectedly elevated.\n3. C-positive, Cu-attenuated map patches locate the spatial changes.\n4. Angle/EAL follow-ups test whether a surface-overlayer model explains the attenuation.\n5. Dose checks and treatment controls limit alternative explanations.\n\n[b]Compare the candidate hypotheses[/b]\nDoes the full evidence favor surface residue, dominant nickel-rich particles, a uniform bulk alloy, or a uniquely assigned oxide? A single elemental peak is weaker evidence than the combined case. The absence of a marker outside the survey range is not evidence that its element is absent.\n\n[b]Use the right level of certainty[/b]\nArea coverage is a geometric fraction, not carbon atomic fraction. Fitted overlayer thickness is not copper-film thickness. A supported contaminant class and location do not uniquely specify the molecule, process source or sole electrical-failure mechanism.\n\n[b]Before submitting[/b]\nThe treatment leaves some surface burden, and 80 Ω remains above the clean reference near 40 Ω. Do not report complete removal or a complete electrical cure. Select only claims that remain valid with the stated model and sampling assumptions."
+      ],
+      [
+        "Final defect handoff folder",
+        "[b]Transfer the result to a new measurement setting[/b]\nA useful model predicts a reading not used to fit it. Use BOTH accepted patchy models: the pre-treatment fit from floor 3 and post-treatment fit from floor 2. Apply the SAME new setting to both: EAL Λ = 1.00 nm, emission angle 45° from normal.\n\n[img width=100%]res://assets/equations/patchy.png[/img]\nCalculator: R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))\n\n[img width=100%]res://assets/equations/percent.png[/img]\nCalculator: Cu_percent = 100 * patchy_ratio\nUse each model’s own f and t. Enter the PRE copper result as a percentage. Then report the post-minus-pre change in percentage points:\n[img width=100%]res://assets/equations/change.png[/img]\nCalculator: change_pp = 100 * (post_ratio - pre_ratio)\n\n[b]Worked example with different values[/b]\nIf an example model predicted ratios 0.30 before and 0.80 after, the entries would be PRE = 30% and change = +50 percentage points. That is different from the relative percentage increase. Your case needs its own fitted values.\n\n[b]Your final handoff[/b]\nState the supported contamination class, its location, the confidence level and the next confirmation test. Keep sample IDs, settings, units and references with the report. Explain which unknowns remain: exact molecule, unique process source, full bulk composition and sole electrical cause.\n\n[b]Finish the investigation[/b]\nAfter approval, leave through the lobby’s front exit to clock out. The door gate is fictional game progression; real laboratory egress never depends on an analysis result."
+      ]
+    ],
+    "2": [
+      [
+        "Matched-film control traveler",
+        "[b]A detected element is not automatically unexpected contamination[/b]\nCarbon can appear on a reference as well as on a suspect specimen. Compare matched records before calling the suspect signal an excess. The ± entries below are independent STANDARD uncertainties (one standard uncertainty), not 95% intervals.\n\n[b]Matched records[/b]\nC low-carbon reference: 0.0400 ± 0.0100.\nC suspect, first low-dose scan: 0.6053 ± 0.0100.\nC suspect, short repeat: 0.6120 ± 0.0100.\nC suspect, post-treatment: 0.1264 ± 0.0100.\nO reference: 0.230 ± 0.020.\nO suspect: 0.240 ± 0.020.\n\nThese are normalized LINE responses, not atomic fractions. Carbon and oxygen use separate normalizations; do not add them to make a composition.\n\n[b]Calculate the excess and its uncertainty[/b]\n\n[img width=100%]res://assets/equations/difference.png[/img]\nCalculator: difference = suspect_response - reference_response\n\n[img width=100%]res://assets/equations/uncertainty.png[/img]\nCalculator: u_difference = sqrt(u1^2 + u2^2)\nx is a response and u is its standard uncertainty. For independent errors, add variances (squares), then take the square root. Shared normalization or calibration errors would require covariance terms; the game explicitly assumes independence.\n\n[b]Worked example and your task[/b]\nDifferent example: 0.30 ± 0.02 minus 0.10 ± 0.01 gives excess 0.20 with combined uncertainty about 0.02 after rounding. For YOUR entries use the first-scan C response minus its matched reference. Preserve sample/region IDs and keep the holder closed. [R4]"
+      ],
+      [
+        "Dose-series prediction folder",
+        "[b]Could the beam itself create the carbon signal?[/b]\nElectron exposure can change a specimen. A short repeat series tests whether an additional change is resolved under those particular exposures. Compare first low-dose C = 0.6053 ± 0.0100 with repeat C = 0.6120 ± 0.0100.\n\n[b]Use the declared comparison rule[/b]\n\n[img width=100%]res://assets/equations/uncertainty.png[/img]\nCalculator: u_difference = sqrt(u1^2 + u2^2)\n\n[img width=100%]res://assets/equations/decision.png[/img]\nCalculator: abs(difference) > 3 * combined_standard_uncertainty\nFirst calculate repeat minus first scan. Then combine the two independent standard uncertainties and compare the absolute difference with THREE times the combined uncertainty. Keep full precision for the comparison. A positive numerical change can still be too small to resolve under this rule.\n\n[b]Interpret the result carefully[/b]\nA result below the threshold is not proof that the values are identical. The series cannot exclude a change during the first exposure, a different dose regime or another beam effect. It tests additional growth only over the supplied short series. [R13]\n\n[b]Make a prediction you did not fit[/b]\nUse the two post-treatment Cu angles to fit f,t. Then predict Cu at EAL 0.75 nm and 45°, and carbon at normal emission:\n[img width=100%]res://assets/equations/carbon.png[/img]\nCalculator: I_C = f * (1 - exp(-t_nm / 1.20))\nThe 1.20 nm denominator is the supplied carbon-response length, not an instruction to set your fitted thickness equal to it. Carbon response here is normalized TOTAL response; do not subtract the reference again. Its independent review value is 0.1264 ± 0.0100. Predict it before using it as a check."
+      ],
+      [
+        "Contamination evidence workbook",
+        "[b]Separate detection, excess and identity[/b]\nThe calibrated spectrum supports C, O and Cu. The question here is whether the suspect differs from its matching control. For oxygen, compare 0.240 ± 0.020 with 0.230 ± 0.020 using the same independent-uncertainty rule. O can be present without a resolved excess. Neither result alone identifies a unique copper oxide.\n\n[b]Did the electrical property also change?[/b]\nTreated defective pad: 250 → 80 Ω.\nUntreated defective-pad control: 245 → 242 Ω.\nSeparate clean reference: about 40 Ω.\n\nCalculate each pad’s after-minus-before change, then subtract the untreated change:\n[img width=100%]res://assets/equations/resistance.png[/img]\nCalculator: adjusted_change = (treated_after - treated_before) - (control_after - control_before)\nA negative answer means a control-adjusted reduction. The clean 40 Ω reference is NOT the untreated control in this subtraction.\n\n[b]Why the controls matter[/b]\nA concurrent reduction in residue burden and resistance supports an association. It does not isolate all possible treatment effects or prove that this residue was the sole cause. Resistance still above the clean reference and remaining residue do not support a claim of complete repair.\n\n[b]What to conclude next[/b]\nReport the C excess and uncertainty, the limited repeat-series result and the oxygen limitation. A stronger follow-up uses replicated treatment/sham controls with both surface and electrical measurements. All game readings are synthetic; a mathematically correct implementation is not experimental validation of a real specimen. [R4]"
+      ]
+    ],
+    "3": [
+      [
+        "Film-model notebook",
+        "[b]Why a surface film reduces copper signal[/b]\nA copper Auger electron leaving through a surface layer can lose energy before reaching the analyzer. Compare the Cu signal with an appropriate clean-Cu reference: R is the normalized substrate ratio, not an atomic concentration. Use a reference normalized for the same geometry and channel; otherwise acquisition changes can mimic material changes. In the teaching model, the clean ratio is 1.\n\n[b]Two physically different surface models[/b]\nIf a layer covers every point with the same thickness d, all of the normalized Cu signal is attenuated:\n[img width=100%]res://assets/equations/uniform.png[/img]\nCalculator: R_uniform = exp(-d / (EAL * cos(theta)))\nIf only fraction f of the area is covered by patches of thickness t, add the uncovered and covered contributions:\n[img width=100%]res://assets/equations/patchy.png[/img]\nCalculator: R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))\nThe uncovered fraction (1 − f) contributes at the clean level. The covered fraction f contributes the exponential attenuation. Λ (capital lambda) is the supplied overlayer EAL in nm; θ is from the normal. f is dimensionless, and d and t are in nm.\n\n[b]Use the evidence together[/b]\nThe baseline is R0 = 0.4561911 at Λ = 1.60 nm and 0°. Use floor-4 coverage to constrain f. Fit one pair f,t to the baseline AND both new scans. The uniform competitor must use the SAME baseline, but its d is fit to that baseline only.\n\n[b]Why one reading is not enough[/b]\nA thin widespread layer and thicker sparse patches can produce similar attenuation at one setting. Mapping plus angle/EAL changes provide different constraints. The inferred thickness belongs to the surface overlayer, not the underlying copper film. [R3]"
+      ],
+      [
+        "Follow-up request form",
+        "[b]Design a measurement that can tell models apart[/b]\nBoth models can match the starting ratio, so repeating that same condition does not test their difference. Changing angle or EAL changes the attenuation strength. Thick covered patches can approach a signal floor set by the uncovered area; a uniform layer has no uncovered contribution.\n\n[b]Your two-slot plan[/b]\nAcquire two DIFFERENT follow-ups:\n• Use both supplied EALs: 0.75 and 1.60 nm.\n• Include at least one angle of 45° or more. Angles range from 0° to 60° from the normal.\n• Do not repeat the baseline (1.60 nm, 0°) or duplicate a setting.\n• At least one observed ratio must differ from the baseline-fitted uniform prediction by more than 3 percentage points.\n\n[b]How to begin[/b]\nA useful starting plan is 0.75 nm at 0°, followed by 1.60 nm at 60°. Read both acquired ratios before fitting. You can reset the two slots if needed. The two-scan budget is a game rule, not a hardware limit.\n\n[b]What changing EAL means here[/b]\nIn the game, a selector supplies a second channel/transport condition with a declared EAL. A real EAL is tied to material, electron energy and geometry; it is not an arbitrary independent instrument knob. Comparisons require suitable response normalization and fixed chemistry. [R3]"
+      ],
+      [
+        "Group-meeting markup",
+        "[b]Fit the uniform competitor fairly[/b]\nInvert the uniform attenuation law:\n[img width=100%]res://assets/equations/uniform_d.png[/img]\nCalculator: d = -EAL * cos(theta) * ln(R)\nFor this baseline θ = 0°, so cosθ = 1 and Λ = 1.60 nm. Use the supplied R0 and natural logarithm. Keep that single fitted d fixed when predicting both follow-ups.\n\n[b]Compare the LAST acquired scan[/b]\n\n[img width=100%]res://assets/equations/gap.png[/img]\nCalculator: gap_pp = 100 * (observed_ratio - uniform_prediction)\nG is a signed difference in percentage points. For an example observed ratio of 0.40 and uniform prediction of 0.25, G is +15 percentage points. It is not a 60% relative increase. Your required number depends on the actual LAST scan; keep its EAL and angle with the calculation.\n\n[b]Check the model’s limiting cases[/b]\n• f = 0: there is no covered area; what should R be?\n• t = 0: the overlayer has no thickness; what should R be?\n• f = 1: the patchy expression must reduce to a uniform film. Evaluate it for t = Λ = 1.60 nm at 0°.\n\nThese checks reveal algebra errors without needing new measurements.\n\n[b]What a good fit can establish[/b]\nThe exercise accepts ratios within 1 percentage point, f within 0.025 of mapped coverage, uniform d within 0.015 nm, and the signed gap within 0.5 percentage point. Round final entries to two decimals. Flat resolved patches, fixed chemistry and supplied EALs remain assumptions. Passing does not uniquely establish every morphology, chemical molecule or crystal structure. [R3,R12]"
+      ]
+    ],
+    "4": [
+      [
+        "Probe-check clipboard",
+        "[b]A tiny beam does not draw a perfectly sharp map[/b]\nThe measured signal is averaged over a finite probe. Near a narrow surface patch, the probe can collect signal from both the patch and its surroundings. A feature can exist but appear weaker or blur into the background.\n\n[b]What the preview represents[/b]\nThe game models a 50 nm-wide stripe blurred by a Gaussian probe. FWHM is the probe’s full width at half maximum. A larger FWHM spreads the probe over a wider region. The plotted center response is relative to an ideal broad stripe; it is not an elemental concentration.\n\n[b]Your procedure[/b]\n1. Select a candidate FWHM: 20, 35, 50 or 85 nm.\n2. Click Preview stripe and read the response at the stripe center.\n3. A setting passes if the center response is at least 90%.\n4. Click Acquire map using a passing setting.\n\nTry a narrow and a broad setting to see why they differ. Passing this one target does not establish a universal spatial resolution. The exercise does not impose a current-versus-probe-size tradeoff, even though real choices can involve tradeoffs.\n\n[b]Why this matters for the case[/b]\nYou need to resolve spatial changes before using the map to estimate coverage. If unresolved mixing were mistaken for a homogeneous composition, the later film interpretation could be misleading. [R1]"
+      ],
+      [
+        "Map printout & index",
+        "[b]Counts must be normalized before comparing tiles[/b]\nA longer exposure can give more counts without representing more material. For each channel, divide measured counts N by the exposure T:\n[img width=100%]res://assets/equations/rate.png[/img]\nCalculator: count_rate = counts / exposure\nHere the exposure is a supplied normalized current × dwell factor. Rate comparisons assume that normalization is appropriate and that detector response is comparable.\n\n[b]The case’s classification rule[/b]\nA tile counts as covered ONLY when BOTH conditions hold:\n• Cu rate divided by the clean-Cu reference rate 1000 is LESS THAN 0.40.\n• Carbon rate is GREATER THAN 25.\n\nReduced Cu suggests attenuation; a carbon signal in the same tile strengthens the surface-residue interpretation. Neither condition alone passes this exercise’s rule.\n\n[b]Worked example using different counts[/b]\nA 2 µm² tile with exposure 2, Cu counts 600 and carbon counts 100 has Cu rate 300 and C rate 50. Its Cu ratio is 0.30, so both conditions pass. These are example counts, not an extra row in your map.\n\n[b]Weight by physical area[/b]\n\n[img width=100%]res://assets/equations/coverage.png[/img]\nCalculator: f = sum_of_covered_areas / sum_of_all_areas\nAdd the AREAS of all passing tiles and divide by the area of ALL tiles. The game’s tiles have unequal areas. Counting six tiles out of ten is not generally the same as their area fraction. Coverage means the fraction of surface area classified as covered; it is not carbon atomic fraction."
+      ],
+      [
+        "Counting notebook",
+        "[b]Why signal-to-noise improves slowly[/b]\nElectron counts fluctuate. Under the Poisson assumptions of this exercise, variance equals the expected number of counts. Let rs be net signal rate, rb background rate (counts/s), and T dwell time (s). Capital S and B are expected counts:\n[img width=100%]res://assets/equations/counts.png[/img]\nCalculator: S = signal_rate * dwell; B = background_rate * dwell\n\n[b]Case A: the expected background is known[/b]\nThe spectrum measurement still fluctuates because it contains signal plus background. No second noisy background measurement is added in this case.\n[img width=100%]res://assets/equations/snr.png[/img]\nCalculator: SNR = S / sqrt(S + B)\nSubstituting S = rsT and B = rbT and rearranging gives:\n[img width=100%]res://assets/equations/dwell.png[/img]\nCalculator: dwell = target_SNR^2 * (signal_rate + background_rate) / signal_rate^2\nUse rs = 20 counts/s, rb = 80 counts/s, and target SNR = 5. Find the SNR at T = 1 s and then the required dwell. SNR grows as the square root of dwell: doubling SNR needs four times the time.\n\n[b]Case B: background is measured independently[/b]\nSubtract a separate background-only acquisition with the SAME dwell. Its independent variance adds another B, giving total variance S + 2B.\n[img width=100%]res://assets/equations/snr_est.png[/img]\nCalculator: SNR = signal_rate * sqrt(dwell) / sqrt(signal_rate + 2 * background_rate)\n\n[img width=100%]res://assets/equations/dwell_est.png[/img]\nCalculator: dwell_per_scan = target_SNR^2 * (signal_rate + 2 * background_rate) / signal_rate^2\nReport T in EACH acquisition. Two sequential scans take 2T, excluding overhead. The symbol T here is time; lower-case t on film-model floors is thickness.\n\n[b]Do not overinterpret the result[/b]\nThis is counting precision under the supplied model, not a universal concentration detection limit. Dose can change the sample, drift can blur a map, and longer counting cannot fix a biased background or incorrect model."
+      ]
+    ],
+    "5": [
+      [
+        "Calibration binder",
+        "[b]Calibrate before naming a peak[/b]\nThe analyzer reports a displayed energy, which may have both a scale error and a constant offset. A known reference lets you recover the relation between displayed and true energy.\n[img width=100%]res://assets/equations/calibrate.png[/img]\nCalculator: E_display = g * E_true + b\ng is the dimensionless gain (scale factor); b is the offset in eV. Two standards determine both unknowns.\n\n[b]Use these two standards[/b]\nStandard A: true 500 eV → displayed 512 eV.\nStandard B: true 1500 eV → displayed 1524 eV.\n[img width=100%]res://assets/equations/gain.png[/img]\nCalculator: g = (display2 - display1) / (true2 - true1)\n\n[img width=100%]res://assets/equations/offset.png[/img]\nCalculator: b = display1 - g * true1\nSubtracting the two standard equations cancels b. Then use either standard to find b. To correct an unknown feature, invert the calibration:\n[img width=100%]res://assets/equations/inverse.png[/img]\nCalculator: E_true = (E_display - b) / g\nKeep the calculator’s full precision in later calculations. Only the entered answer may be rounded to two decimals.\n\n[b]Reference groups: true energies in eV[/b]\nC: 272. O: 510. Cu: 776, 840, 920.\nNi: 716, 783, 848. Fe: 598, 651, 703.\nSi: 92, outside this survey.\n\nThe supplied plot is a derivative-style AES spectrum. Match negative-minimum markers consistently and check companion features, not just one nearby dip. These approximate teaching groups identify candidate elements, not a unique chemical state. Do not claim an element absent if its useful marker lies outside the measured range. [R1]"
+      ],
+      [
+        "Resolution printout",
+        "[b]Calibration and resolution solve different problems[/b]\nCalibration corrects energy positions. Resolution describes how well nearby spectral features can be separated. A well-calibrated spectrum may still contain broad, overlapping peaks.\n\n[b]Adding independent Gaussian broadening[/b]\nFWHM means full width at half maximum. When both broadening contributions are Gaussian and independent, their widths add in quadrature:\n[img width=100%]res://assets/equations/width.png[/img]\nCalculator: W_total = sqrt(W_intrinsic^2 + W_instrument^2)\nAll W values use eV. Use intrinsic width 3 eV and instrumental width 2 eV. Do not simply add the two widths. For a different example, widths 4 and 3 eV would combine to 5 eV.\n\n[b]Apply the declared separation rule[/b]\nThe separate test pair contains equal peaks 6 eV apart. For this exercise only, call them resolved when:\n[img width=100%]res://assets/equations/resolution.png[/img]\nCalculator: peak_separation >= 1.5 * W_total\nΔE_peaks is the separation of the two peak centers. Calculate Wtotal, multiply by 1.5, and compare that threshold with 6 eV.\n\n[b]Limits and use[/b]\nThis is a declared teaching heuristic, not a universal pass/fail rule for AES. Unequal heights, non-Gaussian shapes and noise can change practical distinguishability. The smooth I(E) test pair is separate from the derivative reference survey. In the parameter lab, increase instrumental width and observe when the same 6 eV pair stops passing."
+      ],
+      [
+        "Run log & spectra",
+        "[b]Read the paired spectra[/b]\nEach pair below is displayed energy at primary beams 3000 / 3500 eV:\n281.264 / 281.264; 522.120 / 522.120\n791.312 / 791.312; 856.080 / 856.080\n937.040 / 937.040; 1827.600 / 2333.600.\n\nCorrect both columns using the standards before matching the binder’s true-energy groups. Stationary groups can support characteristic Auger assignments. A feature that tracks the beam is a different kind of signal.\n\n[b]A constant energy-loss feature[/b]\n\n[img width=100%]res://assets/equations/loss.png[/img]\nCalculator: loss = beam_energy - corrected_feature_energy\nUse the CORRECTED feature energy. Calculate the loss at both beam settings. Also divide the feature’s corrected shift by the beam shift. A constant-loss feature shifts with the beam; a characteristic Auger line stays approximately fixed once excitation is possible.\n\n[b]Compare responses fairly[/b]\n\n[img width=100%]res://assets/equations/response.png[/img]\nCalculator: Q = peak_to_peak_amplitude / sensitivity_factor\nIpp is the derivative peak-to-peak amplitude and S the supplied sensitivity factor. Use the same measurement convention for all lines. Inputs: 272 eV → 180/0.25; 510 eV → 120/0.50; 920 eV → 300/1.00. Find Q272/Q920. Sensitivity correction alone does not make this an atomic fraction.\n\n[b]Check a standard you did not fit[/b]\nA separate true 1000 eV standard displays 1018.4 eV. Use your unrounded calibration to predict its displayed energy, then calculate measured minus predicted. It passes the stated check if the absolute residual is at most 0.5 eV. Do not use that point to fit and then claim it as independent validation."
+      ]
+    ],
+    "6": [
+      [
+        "Geometry whiteboard",
+        "[b]Why emission angle changes surface sensitivity[/b]\nThe surface normal is the imaginary line perpendicular to a flat sample. Here θ (theta) is measured FROM that normal: 0° means straight out; 60° means a more grazing exit. Depth z is measured perpendicular to the surface.\n\n[img width=100%]res://assets/equations/path.png[/img]\nCalculator: path = z / cos(theta)\nThe symbol ℓ is the travel distance through the solid. At 60°, cos(60°) = 0.50, so the straight escape path is twice the depth.\n\n[b]Probability of keeping the characteristic energy[/b]\nAn inelastic collision transfers energy away from the electron. It may still escape, but it no longer contributes at its original sharp energy. The straight-path model gives the probability of no inelastic energy loss:\n[img width=100%]res://assets/equations/survival.png[/img]\nCalculator: P = exp(-z / (lambda * cos(theta)))\nP is a fraction from 0 to 1. λ (lambda) is the inelastic mean free path (IMFP) for the electron and material. Both z and λ must use the same length unit, here nm.\n\n[b]Worked example and your task[/b]\nFor a different example with z = 1 nm and λ = 2 nm, P is about 0.61 at 0° and 0.37 at 60°. The larger angle suppresses deeper contributions. For your task, use z = 3.20 nm and λ = 1.60 nm. Put your calculator in DEGREE mode before using cos. This model neglects elastic deflection. [R2]"
+      ],
+      [
+        "Derivation notebook",
+        "[b]A depth probability is not an information depth[/b]\nP(z) describes one electron generated at a specified depth. To ask where the measured signal comes from overall, sum contributions from many depths. Under the exercise’s uniform-generation model, the normalized detected-depth distribution is:\n[img width=100%]res://assets/equations/density.png[/img]\nCalculator: p(z) = exp(-z / (lambda * cos(theta))) / (lambda * cos(theta))\np(z) has units of inverse nm. Its integral from the surface to infinite depth is one. It is a probability density, not a separate escape probability.\n\n[b]Add the signal from the surface to depth D[/b]\n\n[img width=100%]res://assets/equations/cumulative.png[/img]\nCalculator: F(D) = 1 - exp(-D / (lambda * cos(theta)))\nF(D) is the fraction of modeled detected contribution originating above D. Set F(D) = 0.95 and rearrange to obtain:\n[img width=100%]res://assets/equations/depth95.png[/img]\nCalculator: D95 = -lambda * cos(theta) * ln(0.05)\nln means the natural logarithm, not log base 10. The factor 0.05 represents the remaining 5% from deeper material.\n\n[b]Worked example and your task[/b]\nIf λ = 2 nm at normal emission, D95 is about 5.99 nm. Your λ is 1.60 nm; calculate D95 at 0° and 60°. D95 is a cumulative contribution depth, not a wall beyond which escape is impossible. The mean depth λ cosθ is a different quantity. A larger angle makes D95 smaller under these assumptions."
+      ],
+      [
+        "Transport paper & memo",
+        "[b]Choose the right transport length[/b]\nIMFP means inelastic mean free path: a material- and energy-dependent average path between inelastic collisions. EAL means effective attenuation length: a parameter chosen for a specified attenuation analysis, with elastic-scattering effects incorporated. They are conceptually different and should not automatically be interchanged. [R2,R3]\n\n[b]What is supplied in this lesson[/b]\nUse the illustrative IMFP λ = 1.60 nm and test depth z = 3.20 nm. These are teaching inputs, not measured properties of VH–Cu–17. From floor 3 onward, Λ (capital lambda) denotes the supplied EAL used in the film model.\n\n[b]When the simple picture breaks down[/b]\nThe depth formulas assume a flat surface, straight escape paths, a narrow collection direction and uniform electron generation with depth. Strong roughness creates different local surface normals. The same nominal analyzer angle can then correspond to different local paths. More counts cannot repair an incorrect geometry model.\n\n[b]Use this clue[/b]\nChoose the answers that distinguish IMFP from EAL and call for reconsidering the flat-surface geometry when roughness is important. AES is surface-sensitive because electrons lose energy on their way out; the primary beam itself need not stop within that same shallow depth."
+      ]
+    ],
+    "7": [
+      [
+        "Annotated AES handbook",
+        "[b]What AES actually measures[/b]\nAuger electron spectroscopy (AES) identifies surface elements by measuring the kinetic energies of electrons leaving a specimen. The electron gun supplies the excitation; the analyzer sorts the emitted electrons by energy. A spectrum plots signal against kinetic energy.\n\n[b]Follow one Auger event[/b]\n1. An incoming energetic electron removes a tightly bound core electron. The empty state is a core vacancy, or hole.\n2. An electron from a higher shell fills that hole.\n3. In Auger decay, the available energy ejects another electron rather than leaving as a photon. This emitted electron is the Auger electron. The final ion has two holes.\n\n[b]Why the energy identifies an element[/b]\nThe allowed atomic states depend on the element. Once excitation is possible, raising the primary-beam energy does not simply add that extra energy to the characteristic Auger line. Signal strength can change even when the characteristic line energy stays approximately fixed.\n\n[b]Use this clue[/b]\nChoose the process that transfers relaxation energy to an emitted electron. Do not confuse it with a reflected primary electron or the competing photon-emission pathway. Floor 6 will explain why many electrons generated deeper inside the sample do not retain a sharp characteristic energy on escape. [R1]"
+      ],
+      [
+        "Bound lab notebook",
+        "[b]How to read a transition name[/b]\nK and L name electron shells, not elements. K is the innermost shell; L is the next shell. In the three-letter Auger notation, the FIRST letter gives the original hole, the SECOND gives the shell of the filling electron, and the THIRD gives the shell of the emitted electron.\n\n[b]Trace the holes[/b]\nFor a K hole filled by an L electron, with another L electron emitted, the K vacancy disappears and two L vacancies remain. Use that sequence to choose the transition. The diagram is a simplified atomic event; it is not a claim that the game’s copper survey is a Cu KLL measurement.\n\n[b]Energy bookkeeping[/b]\nThis exercise supplies the energy of the whole initial state and the whole final state. Subtract them to find the free electron’s kinetic energy.\n[img width=100%]res://assets/equations/emission.png[/img]\nCalculator: EK = Ei - Ef\nEK is the emitted kinetic energy, Ei the initial core-hole state energy, and Ef the final two-hole state energy. All are in electronvolts (eV).\n\n[b]Small worked example[/b]\nIf a different toy atom had Ei = 900 eV and Ef = 150 eV, its emitted electron would have 750 eV. Do not add the beam energy to this difference. Real transition-energy calculations require a consistent energy reference and final-state treatment; use the supplied toy-state convention here. [R1]"
+      ],
+      [
+        "Sample traveler & holder",
+        "[b]The specimen you are investigating[/b]\nSample VH–Cu–17 is a copper thin-film contact. Its resistance is 250 Ω; a separate clean reference is near 40 Ω. Those electrical measurements motivate the investigation, but they do not yet identify the contaminant or prove its cause. Keep sample and region IDs with every record. The holder stays closed; touching or coating the analysis face can change the surface being investigated.\n\n[b]Attached toy calculation[/b]\nUse Ei = 1000 eV, Ef = 80 eV, and an ionization threshold of 1000 eV. Ei and Ef share a vacuum energy reference, and Ef includes the emitted electron at rest. Therefore use their difference directly: do not subtract another work function.\n\n[b]Two competing relaxation routes[/b]\nThe toy model allows only photon emission and Auger emission. Their probabilities must add to one. The supplied radiative probability is 0.40.\n[img width=100%]res://assets/equations/branch.png[/img]\nCalculator: P_Auger = 1 - P_radiative\nThis probability is a decay branching fraction, not the detector’s efficiency or a prediction of the number of measured counts. Being at threshold does not guarantee a useful signal.\n\n[b]AES versus XPS[/b]\nIn direct X-ray photoelectron spectroscopy (XPS), a photon ejects a photoelectron. The vacancy can then relax by Auger decay, so an XPS spectrum can contain both photoelectron and Auger lines. Distinguish the events, rather than assuming each instrument records only one kind of electron. [R10,R11]"
+      ]
+    ]
+  },
+  "titles": {
+    "7": "Physical principles",
+    "6": "Signal and depth",
+    "5": "Energy resolution",
+    "4": "Spatial limits and sensitivity",
+    "3": "Quantitative interpretation",
+    "2": "Contamination workup",
+    "1": "Defect diagnosis"
+  },
+  "main_stations": {
+    "7": "Transition whiteboard",
+    "6": "Depth worksheet desk",
+    "5": "Spectrum and resolution desk",
+    "4": "Imaging and counting console",
+    "3": "Overlayer modeling bench",
+    "2": "Contamination comparison desk",
+    "1": "Contamination diagnosis report"
+  },
+  "evidence": {
+    "7": "[b]Why you are doing this[/b]\nExplain how an incoming electron triggers Auger emission. Use the handbook for the sequence, the notebook for shell notation, and the traveler for the toy-state inputs. The electrical case motivates the investigation; it does not yet identify its cause.\n\n[b]TASK[/b]: Explain how an Auger electron is produced. This is the first step in identifying the unknown contamination on copper contact VH–Cu–17 (250 Ω; clean reference about 40 Ω).\n\nTOY ATOM T — not a copper spectrum:\n• Initial core-hole energy Ei = 1000 eV\n• Final two-L-hole energy Ef = 80 eV\n• Ionization threshold = 1000 eV\n• Radiative probability = 0.40; the only other channel is Auger decay\n\n\n[img width=100%]res://assets/equations/emission.png[/img]\nCalculator: EK = Ei - Ef\n\n[img width=100%]res://assets/equations/branch.png[/img]\nCalculator: P_Auger = 1 - P_radiative\n Ei and Ef share a vacuum reference; Ef includes a free electron at rest. Do not subtract another work function.\n\nTASK: Name the process and transition, calculate the energy and probability, then compare two beam energies. A K hole is filled by an L electron and another L electron escapes.\n\nKEY DISTINCTION: Direct XPS photoemission ejects an electron after photon absorption. Auger relaxation is a later event; XPS spectra can contain both. [R1,R10,R11]\n\nUse the original values above when submitting. The parameter lab is for practice. Being at the ionization threshold does not guarantee a useful signal.\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
+    "6": "[b]Why you are doing this[/b]\nExplain why AES emphasizes a shallow surface region. Compare the probability for one electron generated at a specified depth with the cumulative depth containing 95% of detected contribution. These are different questions.\n\n[b]TASK[/b]: Calculate how depth and emission angle affect the AES signal.\n\nUSE: depth z = 3.20 nm; IMFP λ = 1.60 nm; angles θ = 0° and 60° FROM THE SURFACE NORMAL.\n\nFORMULAS:\n\n[img width=100%]res://assets/equations/survival.png[/img]\nCalculator: P = exp(-z / (lambda * cos(theta)))\n\n[img width=100%]res://assets/equations/depth95.png[/img]\nCalculator: D95 = -lambda * cos(theta) * ln(0.05)\n\n\nTASK: Calculate P and D95 at both angles. Enter P as a fraction (0–1) and D95 in nm.\n\nP is the chance that an electron from depth z escapes without inelastic loss. D95 is the depth containing 95% of the modeled detected contribution—not a sharp escape boundary.\n\nLIMITS: This model assumes a flat surface, uniform generation, narrow collection angles and no elastic deflection. Roughness changes local angles. The supplied IMFP is illustrative; it cannot always replace an effective attenuation length (EAL). [R2,R3]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
+    "5": "[b]Why you are doing this[/b]\nTurn displayed spectral features into defensible elemental evidence. First calibrate positions; then match groups, distinguish a moving loss feature, compare corrected responses and check resolution. Calibration and resolution are separate issues.\n\n[b]TASK[/b]: Correct the energy scale, identify feature groups and test energy resolution.\n\n1. CALIBRATE: \n[img width=100%]res://assets/equations/calibrate.png[/img]\nCalculator: E_display = g * E_true + b\n\nTraining standards: 500→512 eV; 1500→1524 eV.\n\n2. IDENTIFY: Correct these displayed minima (beam 3000 / 3500 eV):\n281.264 / 281.264; 522.120 / 522.120\n791.312 / 791.312; 856.080 / 856.080\n937.040 / 937.040; 1827.600 / 2333.600\nUse the reference groups in the calibration binder. All markers are approximate teaching values.\n\n3. COMPARE RESPONSES: \n[img width=100%]res://assets/equations/response.png[/img]\nCalculator: Q = peak_to_peak_amplitude / sensitivity_factor\nIpp is peak-to-peak amplitude; S is the supplied sensitivity factor.\nTrue-energy families: 272 eV → 180/0.25; 510 eV → 120/0.50; 920 eV → 300/1.00. Find Q272/Q920. Keep this amplitude convention; the ratio is not automatically an atomic fraction.\n\n4. TEST RESOLUTION: independent Gaussian widths are 3 eV intrinsic and 2 eV instrumental.\n\n[img width=100%]res://assets/equations/width.png[/img]\nCalculator: W_total = sqrt(W_intrinsic^2 + W_instrument^2)\n\nFor the separate equal-peak test, separation is 6 eV. \n[img width=100%]res://assets/equations/resolution.png[/img]\nCalculator: peak_separation >= 1.5 * W_total\n This rule is specific to this exercise.\n\n5. CHECK AN UNUSED STANDARD: true 1000 eV displays 1018.4 eV. Calculate displayed − predicted energy. Pass if |difference| ≤ 0.5 eV; do not refit using this check point. [R1]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
+    "4": "[b]Why you are doing this[/b]\nCheck that the probe resolves the target, normalize the map counts, and estimate covered AREA. Then decide how counting time affects precision. A map fraction, atomic fraction and signal-to-noise ratio describe different properties.\n\n[b]TASK[/b]: Choose a usable probe, map coverage and estimate counting time.\n\n1. PROBE: Preview a 50 nm stripe with FWHM 20, 35, 50 or 85 nm. Any setting with center response ≥90% passes. Then click Acquire map.\n\n2. MAP: Divide each tile's counts by its exposure. Mark a tile covered only if BOTH are true:\n• Cu rate / 1000 < 0.40\n• C rate > 25\nCoverage f = covered area / total area. Use tile AREAS, not the number of tiles.\n\n3. KNOWN BACKGROUND: rs = 20 counts/s; rb = 80 counts/s.\n\n[img width=100%]res://assets/equations/counts.png[/img]\nCalculator: S = signal_rate * dwell; B = background_rate * dwell\n \n[img width=100%]res://assets/equations/snr.png[/img]\nCalculator: SNR = S / sqrt(S + B)\n\nFind SNR at 1 s and the dwell needed for SNR 5.\n\n4. MEASURED BACKGROUND: An independent background-only scan uses the same rate and dwell.\n\n[img width=100%]res://assets/equations/snr_est.png[/img]\nCalculator: SNR = signal_rate * sqrt(dwell) / sqrt(signal_rate + 2 * background_rate)\n\nFind dwell t in EACH scan for SNR 5. Sequential total time is 2t, excluding overhead.\n\nLIMITS: Gaussian probe blur and resolved map tiles are assumed. Width does not set current or dwell here. Dose, damage and drift limit acquisition; SNR alone gives no universal concentration detection limit. [R1]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
+    "3": "[b]Why you are doing this[/b]\nExplain why the same initial Cu attenuation can fit different surface arrangements. Combine area coverage with new angles/EALs to compare a patchy layer against a baseline-fitted uniform layer. Fit one physical model to all of its observations.\n\n[b]TASK[/b]: Fit surface coverage and overlayer thickness, then test a uniform-film alternative.\n\nBASELINE: R = 0.4561911 at EAL Λ = 1.60 nm and θ = 0° from normal.\n\n[img width=100%]res://assets/equations/uniform.png[/img]\nCalculator: R_uniform = exp(-d / (EAL * cos(theta)))\n\n[img width=100%]res://assets/equations/patchy.png[/img]\nCalculator: R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))\n\nf = covered fraction; t = thickness ON covered patches; d = uniform-film thickness.\n\nTASKS:\n1. Acquire two different follow-ups. Use BOTH EALs (0.75 and 1.60 nm), with at least one angle ≥45° (allowed range 0–60°). Do not repeat the baseline.\n2. Fit f and t using the baseline, both follow-ups and floor-4 coverage.\n3. Fit the uniform model to the baseline only. At least one follow-up must differ from it by >3 percentage points.\n4. For your LAST follow-up, report the signed gap in percentage points:\n[img width=100%]res://assets/equations/gap.png[/img]\nCalculator: gap_pp = 100 * (observed_ratio - uniform_prediction)\n\n5. Check the limits f=0, t=0, and f=1 with t=Λ=1.6 nm at 0°.\n\nFit limits: each ratio within 1 percentage point; f within 0.025 of map coverage; d within 0.015 nm; signed gap within 0.5 percentage point.\n\nThese are overlayer thicknesses, not copper-film thickness. Supplied EALs, fixed chemistry and flat, resolved patches are assumed. A good fit does not prove a unique morphology or molecule. [R2,R3]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
+    "2": "[b]Why you are doing this[/b]\nUse controls to decide what is unexpected, test additional beam-induced growth, and check predictions on channels not used for fitting. Relate the surface evidence to the electrical change without claiming a uniquely proven cause.\n\n[b]TASK[/b]: Test whether the suspect surface has an unexpected signal and whether beam exposure could explain it.\n\n1. FIT THE POST-TREATMENT SURFACE: at Λ=1.60 nm, Cu ratios are 0.8944733 (0°) and 0.8446260 (60°). Use the patchy model to find f and t.\n\n2. PREDICT UNUSED CHANNELS:\n• Cu: Λ=0.75 nm, θ=45°; answer in %.\n• Carbon: \n[img width=100%]res://assets/equations/carbon.png[/img]\nCalculator: I_C = f * (1 - exp(-t_nm / 1.20))\nUse t in nm at 0°; answer 0–1.\nThis carbon model predicts total normalized response. Do not subtract the low-carbon reference again.\n\n3. USE THE CONTROL TABLE BELOW: \n[img width=100%]res://assets/equations/difference.png[/img]\nCalculator: difference = suspect_response - reference_response\n\n[img width=100%]res://assets/equations/uncertainty.png[/img]\nCalculator: u_difference = sqrt(u1^2 + u2^2)\n All ± values are independent STANDARD uncertainties. Use this declared decision rule:\n[img width=100%]res://assets/equations/decision.png[/img]\nCalculator: abs(difference) > 3 * combined_standard_uncertainty\n\nReport the first-scan C excess and uΔ. Apply the same rule to the short-repeat C change and to O. These line responses are not atomic fractions; C and O use separate normalizations.\n\n4. COMPARE RESISTANCE: treated pad 250→80 Ω; untreated defective-pad control 245→242 Ω.\nAdjusted change = (treated after−before) − (control after−before).\nThe separate clean reference is about 40 Ω, so improvement does not mean full repair.\n\nLIMITS: The short repeat series cannot exclude all beam effects, including changes during the first scan. O detection does not identify a unique oxide. Only Cu/C are modeled; chemistry, density, collection and EAL assumptions are fixed. All data are synthetic. [R4,R13]\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded.",
+    "1": "[b]Why you are doing this[/b]\nCombine the previous floors into a supported contamination diagnosis. Transfer the accepted models to a new setting and choose complementary measurements for questions AES has not answered.\n\n[b]TASK[/b]: Identify the contamination class and location, then choose a confirmation test.\n\nUSE YOUR EVIDENCE: calibrated elemental groups, surface sensitivity, the map, fitted coverage/thickness, and floor-2 controls.\n\n1. Select only supported claims. Compare surface residue, nickel-rich particles, a bulk alloy and a uniquely assigned oxide.\n2. Predict Cu at Λ=1.00 nm, θ=45° for BOTH accepted surface models. Enter the PRE value in % and POST−PRE in percentage points (±0.5 allowed).\n3. Match each next question to a suitable method.\n4. State the contamination class, location, confidence and next test.\n\nAVAILABLE METHODS:\n• AES: supplied 8 nm lateral capability on this conductive surface.\n• Lab XPS: supplied 10 µm spot; bonding-state evidence on a suitable witness/region, with charge compensation if needed.\n• SEM-EDS: larger elemental features with SEM morphology; bulk weighting is acceptable for that task.\n• TEM + diffraction: local buried geometry/crystallinity, if thin-section preparation is acceptable.\nFor a specific organic-residue hypothesis, suitable references and targeted XPS/ToF-SIMS may help. No method automatically proves its source. [R5,R10,R12]\n\nREPORT LIMITS: Distinguish overlayer thickness from copper-film thickness, and coverage from atomic fraction. Exact molecule, unique source and sole electrical cause remain unresolved. Si's 92 eV marker is outside the survey; do not claim it absent. Lower burden does not mean complete removal or repair.\n\nAfter approval, use the lobby's front exit to clock out.\n\n[b]Help while you work[/b]\nRead the three physical records for explanations, symbols and worked examples. Use the optional teaching notes below for the full method. The parameter lab is practice: changing its settings does not change the case inputs. Round only final entries to at most two decimal places; keep intermediate calculator values unrounded."
+  },
+  "hints": {
+    "7": [
+      "Think about the event in three stages: create a core hole, fill it, and use that relaxation energy to eject another electron. The three letters describe shells involved in that sequence, not the incident beam.",
+      "Use the energy DIFFERENCE between the supplied whole states. Then subtract the radiative probability from one. For the transition name, write the original hole shell, filling-electron shell and emitted-electron shell in that order. A higher primary-beam energy can change excitation/yield without adding that energy to the characteristic transition.",
+      "Worked solution:\n1. The decay is nonradiative Auger emission. K hole, L filling electron and L emitted electron give KLL.\n2. EK = 1000 - 80 = 920 eV. The stated threshold is 1000 eV.\n3. Auger branching = 1 - 0.40 = 0.60.\n4. Above threshold, changing beam energy leaves the specified characteristic kinetic energy approximately fixed.\n5. Direct XPS photoemission is photon-driven ejection; the later vacancy can also produce Auger lines."
+    ],
+    "6": [
+      "Start with the angle: it is measured from the normal. Set your calculator to degrees. Calculate lambda × cos(theta) once; it is the effective normal-depth scale in both formulas. P asks about one depth; D95 asks about the sum of contributions.",
+      "At 60°, cos(theta) = 0.50, so lambda × cos(theta) is 0.80 nm. Insert that depth scale in exp(-z / scale) for survival. For information depth, use -scale × ln(0.05). The logarithm is natural. The result for P is a fraction; D95 is a length.",
+      "Worked solution, with angles in degrees:\n1. At 0°, P = exp(-3.20 / 1.60) ≈ 0.14.\n2. At 60°, P = exp(-3.20 / (1.60 × 0.50)) ≈ 0.02.\n3. D95 at 0° = -1.60 × ln(0.05) ≈ 4.79 nm.\n4. At 60° the depth scale halves, giving D95 ≈ 2.40 nm.\n5. The 60° setting is more surface-sensitive. D95 contains 95% of modeled detected contribution, not every escaping electron. IMFP and EAL are not interchangeable; strong roughness calls for revisiting local geometry."
+    ],
+    "5": [
+      "Use the DIFFERENCE between the two standards to find gain, then one standard to find offset. Keep the unrounded gain on the calculator. Correct unknown energies before identifying whole feature groups.",
+      "1. Divide the change in displayed standards by the change in true standards to get gain.\n2. Use either standard to get offset; retain the unrounded gain.\n3. Correct every unknown with (displayed - offset) / gain.\n4. Match whole groups; calculate the moving feature's loss at BOTH beams.\n5. Divide amplitudes by their sensitivity factors.\n6. Combine squared Gaussian widths and check the independent standard separately.",
+      "Worked solution:\n1. The two-standard fit gives entered gain ≈ 1.01 and offset 6 eV. Keep the unrounded gain from the standards for calculations.\n2. Corrected stationary groups identify C, O and Cu; leave Ni, Fe and Si unchecked. Cu companions are 776 and 840 eV.\n3. The moving feature is a constant-loss feature: loss 1200 eV and shift ratio 1.\n4. Corrected responses are 720 for the 272 eV family and 300 for the 920 eV family, giving ratio 2.40.\n5. Total width = sqrt(3² + 2²) ≈ 3.61 eV; 6 eV passes the declared rule.\n6. The unused standard has residual +0.40 eV, inside ±0.50 eV. Keep it out of the fit. These checks do not prove every energy or chemical assignment."
+    ],
+    "4": [
+      "Separate the tasks: first pass the stripe preview and acquire the map. For each tile divide both counts by exposure, apply BOTH classification rules, then add the physical areas of the passing tiles.",
+      "After normalizing the map, add passing-tile AREAS. For counting, start with S = 20 × dwell and B = 80 × dwell. Known background gives noise sqrt(S + B). A separate equal-dwell background scan adds another B to the variance. Rearranging for time squares the target SNR; report measured-background dwell per acquisition, not their combined time.",
+      "Worked solution:\n1. Either 20 or 35 nm passes the stripe test. Acquire the map.\n2. After exposure normalization, tiles 1, 2, 4, 7, 8 and 9 pass BOTH rules. Their area is 14 µm² out of 20 µm², giving f = 0.70. This supports nonuniform coverage.\n3. Known background: at 1 s, SNR = 20 / sqrt(20 + 80) = 2. The target dwell is 6.25 s.\n4. An independent equal-dwell background adds variance: the target is 11.25 s in EACH acquisition, or 22.50 s sequentially before overhead.\n5. The result is conditional counting precision. Dose, beam damage, drift and time still limit the measurement."
+    ],
+    "3": [
+      "A single Cu ratio cannot determine two unknowns. The map constrains coverage f; the new scans test attenuation at other paths. Keep one f,t pair for ALL patchy predictions, and one baseline-fitted d for ALL uniform predictions.",
+      "Try EAL 0.75 nm at 0° FIRST and EAL 1.60 nm at 60° LAST. Use map coverage as a constraint on f, then adjust t to explain all three ratios. Separately obtain the uniform thickness from -1.60 × ln(original baseline). Use that fixed thickness at the LAST setting and subtract its predicted ratio from the observed one; multiply by 100 for percentage points.",
+      "Worked solution for the suggested scan order:\n1. One accepted patchy fit is f = 0.70 and t = 2.40 nm.\n2. The uniform competitor uses -1.60 × ln(original baseline), giving d ≈ 1.26 nm.\n3. With EAL 1.60 nm at 60° acquired LAST, observed minus uniform is about +12.67 percentage points. A different last setting needs its own gap.\n4. The bare-area limit f = 0 gives R = 1; zero thickness also gives R = 1.\n5. With full coverage and t = EAL at 0°, R = exp(-1) ≈ 0.37.\nThe fit supports the tested patchy model conditionally; it does not uniquely establish every morphology or molecule."
+    ],
+    "2": [
+      "Start with the first low-dose suspect C response and subtract the matched C reference. Combine their STANDARD uncertainties in quadrature. Use the unrounded result when testing whether changes exceed three combined uncertainties.",
+      "Keep three comparisons separate: first suspect C minus its reference; repeat C minus first C; and suspect O minus reference O. Each has its own independent combined uncertainty. Fit post-treatment f,t from the two Cu angles before checking the unused Cu/carbon channels. For resistance, calculate treated and untreated after-minus-before changes, then subtract the untreated change.",
+      "Worked solution:\n1. The post-treatment fit is f = 0.20 and t = 1.20 nm. Predict Cu ≈ 82.08% in the unused channel and normal-emission carbon ≈ 0.13.\n2. First-scan carbon minus its matched reference gives excess ≈ 0.57, with standard uncertainty ≈ 0.01 after rounding. Use the unrounded uncertainty in the comparison: the carbon 3u threshold is about 0.04.\n3. The short-repeat carbon change is below that threshold: no additional growth is resolved in this series, but other beam effects remain possible.\n4. The O difference is below its own threshold, about 0.08. O is present; a unique oxide is not established.\n5. The resistance changes are -170 Ω treated and -3 Ω untreated; subtracting gives -167 Ω.\nChoose limited conclusions, replicated treatment/sham controls and mathematical implementation checking rather than claims of experimental proof."
+    ],
+    "1": [
+      "Ask which observations identify the unexpected element, which locate it, and which restrict the surface model. A supported class/location can still leave the exact molecule, source and electrical mechanism unresolved.",
+      "Use the pre-treatment f,t from floor 3 and the post-treatment f,t from floor 2. Predict each normalized Cu ratio at EAL 1.00 nm and 45°. PRE is 100 times the pre ratio; the change is 100 times (post ratio - pre ratio). Choose techniques by the unanswered question: small surface elements, bonding states, larger particles or local buried structure.",
+      "Worked solution:\n1. Select claims 1, 3 and 5 only.\n2. At the shared new setting, PRE Cu ≈ 32.35%; POST - PRE ≈ +51.31 percentage points.\n3. Select AES for the supplied small conductive surface feature; XPS for bonding states on a suitable witness; SEM-EDS for larger particles with SEM morphology; and TEM plus diffraction for local buried structure when preparation is allowed. Include instrument and sampling limits.\n4. Diagnose carbon-rich surface residue in patches above the copper film. The supported level is class and distribution, not an exact molecule, source or sole electrical cause.\n5. Confirm with appropriate references, targeted XPS/ToF-SIMS and replicated process/electrical controls. Remaining burden and resistance above the clean reference do not support a complete-cure claim."
+    ]
+  },
+  "fields": {
+    "1": [
+      [
+        "claim0",
+        "Energy assignment needed gain/offset calibration",
+        "check",
+        []
+      ],
+      [
+        "claim1",
+        "C, O and Cu uniquely identify a copper oxide",
+        "check",
+        []
+      ],
+      [
+        "claim2",
+        "Map and follow-ups support patchiness within this model",
+        "check",
+        []
+      ],
+      [
+        "claim3",
+        "Covered area fraction equals carbon atomic fraction",
+        "check",
+        []
+      ],
+      [
+        "claim4",
+        "Surface/electrical changes do not prove a unique cause",
+        "check",
+        []
+      ],
+      [
+        "claim5",
+        "Surface data establish the full wafer-bulk composition",
+        "check",
+        []
+      ],
+      [
+        "pre",
+        "PRE Cu: Λ=1.00 nm, 45° (%)",
+        "number",
+        []
+      ],
+      [
+        "change",
+        "Same setting: POST−PRE (percentage points)",
+        "number",
+        []
+      ],
+      [
+        "tool_map",
+        "Tool for the supplied 50 nm conductive surface feature?",
+        "choice",
+        [
+          [
+            "AES",
+            "AES: supplied 8 nm surface capability"
+          ],
+          [
+            "XPS",
+            "Lab XPS: supplied 10 µm spot"
+          ],
+          [
+            "EDS",
+            "SEM-EDS: micrometer-scale elemental sampling"
+          ]
+        ]
+      ],
+      [
+        "tool_states",
+        "Tool for bonding states on a suitable large witness/region?",
+        "choice",
+        [
+          [
+            "XPS",
+            "High-resolution XPS with references/compensation as needed"
+          ],
+          [
+            "AES",
+            "AES without checking charging or damage"
+          ],
+          [
+            "EDS",
+            "SEM-EDS alone as a bonding-state measurement"
+          ]
+        ]
+      ],
+      [
+        "tool_micro",
+        "Tool for larger particles + SEM morphology, bulk weighting allowed?",
+        "choice",
+        [
+          [
+            "EDS",
+            "SEM-EDS"
+          ],
+          [
+            "AES",
+            "AES is always best for every depth and feature size"
+          ],
+          [
+            "XPS",
+            "Lab XPS always has the highest lateral resolution"
+          ]
+        ]
+      ],
+      [
+        "claim_scope",
+        "Which report statement is justified?",
+        "choice",
+        [
+          [
+            "qualified",
+            "Results depend on instrument, sample, geometry, dose and model"
+          ],
+          [
+            "universal",
+            "Universal limits and unique oxide identity are proven"
+          ]
+        ]
+      ],
+      [
+        "scope_structure",
+        "Tool for local buried geometry/crystallinity; preparation allowed?",
+        "choice",
+        [
+          [
+            "TEM_diffraction",
+            "Cross-sectional TEM imaging + electron diffraction"
+          ],
+          [
+            "AES_only",
+            "The AES peak list alone gives the lattice and buried geometry"
+          ],
+          [
+            "EDS_only",
+            "An elemental EDS map alone gives the crystal lattice"
+          ]
+        ]
+      ],
+      [
+        "scope_preparation",
+        "What is the cost of the TEM choice?",
+        "choice",
+        [
+          [
+            "limited_section",
+            "Thin-section preparation may alter it; sampling is local"
+          ],
+          [
+            "none",
+            "No preparation or sampling limitations"
+          ],
+          [
+            "all",
+            "One section proves all bulk/surface chemistry"
+          ]
+        ]
+      ],
+      [
+        "diagnosis_class",
+        "Which contaminant class/defect is supported?",
+        "choice",
+        [
+          [
+            "carbon_rich",
+            "Carbon-rich surface-residue contamination"
+          ],
+          [
+            "nickel",
+            "Dominant nickel-rich particles"
+          ],
+          [
+            "bulk_alloy",
+            "A proven homogeneous bulk-alloy defect"
+          ],
+          [
+            "specific_oxide",
+            "A uniquely identified copper-oxide phase"
+          ]
+        ]
+      ],
+      [
+        "diagnosis_location",
+        "Where is the supported contamination?",
+        "choice",
+        [
+          [
+            "patchy_surface",
+            "Patches above the copper film, under the stated model"
+          ],
+          [
+            "bulk",
+            "Uniform throughout the bulk, proven by the surface survey"
+          ],
+          [
+            "buried",
+            "Only a buried interface, directly imaged here"
+          ]
+        ]
+      ],
+      [
+        "diagnosis_confidence",
+        "How specific can the identification be?",
+        "choice",
+        [
+          [
+            "class_only",
+            "Class/distribution only; molecule, source and sole cause unknown"
+          ],
+          [
+            "polymer",
+            "A specific polymer and its supplier are proven"
+          ],
+          [
+            "all_clear",
+            "Complete removal and full repair are proven"
+          ]
+        ]
+      ],
+      [
+        "diagnosis_next",
+        "Best chemical/source confirmation plan?",
+        "choice",
+        [
+          [
+            "confirm",
+            "References + targeted XPS/ToF-SIMS + process/electrical controls"
+          ],
+          [
+            "rename",
+            "Give the C peak a polymer name without new evidence"
+          ],
+          [
+            "repeat_only",
+            "Higher-dose repeats of one spot prove the source"
+          ]
+        ]
+      ]
+    ],
+    "2": [
+      [
+        "f",
+        "After treatment: covered fraction f (0–1)",
+        "number",
+        []
+      ],
+      [
+        "t",
+        "After treatment: overlayer thickness on patches (nm)",
+        "number",
+        []
+      ],
+      [
+        "cu",
+        "Predicted Cu: Λ=0.75 nm, 45° (%)",
+        "number",
+        []
+      ],
+      [
+        "carbon",
+        "Predicted carbon: normal emission (0–1)",
+        "number",
+        []
+      ],
+      [
+        "electrical",
+        "Control-adjusted resistance change (Ω)",
+        "number",
+        []
+      ],
+      [
+        "interpretation",
+        "Which conclusion is supported?",
+        "choice",
+        [
+          [
+            "limited",
+            "Surface burden and resistance fell; source and cause remain unclear"
+          ],
+          [
+            "sole",
+            "The overlayer is proven to be the sole cause"
+          ],
+          [
+            "area",
+            "Only coverage changed"
+          ],
+          [
+            "thickness",
+            "Only thickness changed"
+          ]
+        ]
+      ],
+      [
+        "control",
+        "Which next experiment is strongest?",
+        "choice",
+        [
+          [
+            "randomized",
+            "Replicated treatment/sham controls with surface/electrical data"
+          ],
+          [
+            "precision",
+            "More precise repeats of the treated pad only"
+          ],
+          [
+            "after",
+            "Many treated devices, measured only after treatment"
+          ]
+        ]
+      ],
+      [
+        "validation_kind",
+        "What do the mathematical checks establish?",
+        "choice",
+        [
+          [
+            "implementation",
+            "The simplified math is implemented; real behavior is not proven"
+          ],
+          [
+            "experiment",
+            "These synthetic values experimentally prove the real specimen"
+          ]
+        ]
+      ],
+      [
+        "workup_excess",
+        "First-scan C excess: suspect − reference (response)",
+        "number",
+        []
+      ],
+      [
+        "scope_excess_u",
+        "Standard uncertainty of that C difference (response)",
+        "number",
+        []
+      ],
+      [
+        "scope_dose_check",
+        "What does the short repeat series establish?",
+        "choice",
+        [
+          [
+            "no_resolved_growth",
+            "No growth resolved in this series; other beam effects remain possible"
+          ],
+          [
+            "all_beam",
+            "All carbon is proven to have been deposited by the beam"
+          ],
+          [
+            "never_beam",
+            "The beam can never change this specimen"
+          ]
+        ]
+      ],
+      [
+        "workup_oxygen",
+        "What does the O comparison establish?",
+        "choice",
+        [
+          [
+            "unresolved",
+            "O is present; its excess and unique chemical identity are unresolved"
+          ],
+          [
+            "unique_oxide",
+            "O uniquely proves the dominant defect is copper oxide"
+          ],
+          [
+            "zero_oxygen",
+            "O is absent from both films"
+          ]
+        ]
+      ]
+    ],
+    "3": [
+      [
+        "model",
+        "Which model is supported?",
+        "choice",
+        [
+          [
+            "patchy",
+            "Patchy overlayer"
+          ],
+          [
+            "uniform",
+            "Uniform continuous film"
+          ],
+          [
+            "equal",
+            "The models remain indistinguishable"
+          ]
+        ]
+      ],
+      [
+        "f",
+        "Before treatment: covered fraction f (0–1)",
+        "number",
+        []
+      ],
+      [
+        "t",
+        "Before treatment: thickness ON covered patches (nm)",
+        "number",
+        []
+      ],
+      [
+        "uniform",
+        "Baseline-fitted uniform thickness d (nm)",
+        "number",
+        []
+      ],
+      [
+        "gap",
+        "LAST follow-up: observed − uniform (percentage points)",
+        "number",
+        []
+      ],
+      [
+        "limit_uncovered",
+        "Ratio R when f=0",
+        "number",
+        []
+      ],
+      [
+        "limit_zero",
+        "Ratio R when t=0",
+        "number",
+        []
+      ],
+      [
+        "limit_uniform",
+        "Ratio R: f=1, t=Λ=1.6 nm, 0°",
+        "number",
+        []
+      ],
+      [
+        "scope_identifiability",
+        "What does the accepted f,t fit establish?",
+        "choice",
+        [
+          [
+            "conditional",
+            "A model-dependent fit, supported over the tested uniform model"
+          ],
+          [
+            "unique",
+            "The only possible morphology and molecular identity"
+          ],
+          [
+            "bulk",
+            "Bulk atomic fraction and crystal structure"
+          ]
+        ]
+      ]
+    ],
+    "4": [
+      [
+        "cell_0",
+        "Covered: tile 1",
+        "check",
+        []
+      ],
+      [
+        "cell_1",
+        "Covered: tile 2",
+        "check",
+        []
+      ],
+      [
+        "cell_2",
+        "Covered: tile 3",
+        "check",
+        []
+      ],
+      [
+        "cell_3",
+        "Covered: tile 4",
+        "check",
+        []
+      ],
+      [
+        "cell_4",
+        "Covered: tile 5",
+        "check",
+        []
+      ],
+      [
+        "cell_5",
+        "Covered: tile 6",
+        "check",
+        []
+      ],
+      [
+        "cell_6",
+        "Covered: tile 7",
+        "check",
+        []
+      ],
+      [
+        "cell_7",
+        "Covered: tile 8",
+        "check",
+        []
+      ],
+      [
+        "cell_8",
+        "Covered: tile 9",
+        "check",
+        []
+      ],
+      [
+        "cell_9",
+        "Covered: tile 10",
+        "check",
+        []
+      ],
+      [
+        "covered_area",
+        "Covered area (µm²)",
+        "number",
+        []
+      ],
+      [
+        "total_area",
+        "Total area (µm²)",
+        "number",
+        []
+      ],
+      [
+        "fraction",
+        "Covered fraction f (0–1)",
+        "number",
+        []
+      ],
+      [
+        "meaning",
+        "What does the map support?",
+        "choice",
+        [
+          [
+            "patchy",
+            "Nonuniform overlayer coverage"
+          ],
+          [
+            "atomic",
+            "Area coverage equals carbon atomic fraction"
+          ],
+          [
+            "compound",
+            "A uniquely identified compound"
+          ]
+        ]
+      ],
+      [
+        "snr",
+        "Known background: S=20, B=80 counts. SNR?",
+        "number",
+        []
+      ],
+      [
+        "dwell",
+        "Known background: dwell for SNR 5 at rs=20/s, rb=80/s (s)",
+        "number",
+        []
+      ],
+      [
+        "dose_limit",
+        "Why not keep increasing current or dwell?",
+        "choice",
+        [
+          [
+            "damage",
+            "Dose, damage, drift and time impose limits"
+          ],
+          [
+            "free",
+            "More exposure has no physical cost"
+          ]
+        ]
+      ],
+      [
+        "scope_background_dwell",
+        "Measured background: dwell in EACH scan for SNR 5 (s)",
+        "number"
+      ],
+      [
+        "scope_detection",
+        "What does this SNR threshold tell you?",
+        "choice",
+        [
+          [
+            "conditional",
+            "Counting precision for this model, not a universal detection limit"
+          ],
+          [
+            "concentration",
+            "One concentration detection limit applies to every element"
+          ],
+          [
+            "identity",
+            "SNR 5 proves element identity and morphology"
+          ]
+        ]
+      ]
+    ],
+    "5": [
+      [
+        "gain",
+        "Calibration gain g",
+        "number",
+        []
+      ],
+      [
+        "offset",
+        "Calibration offset b (eV)",
+        "number",
+        []
+      ],
+      [
+        "el_C",
+        "Detected: C",
+        "check",
+        []
+      ],
+      [
+        "el_O",
+        "Detected: O",
+        "check",
+        []
+      ],
+      [
+        "el_Cu",
+        "Detected: Cu",
+        "check",
+        []
+      ],
+      [
+        "el_Ni",
+        "Detected: Ni",
+        "check",
+        []
+      ],
+      [
+        "el_Fe",
+        "Detected: Fe",
+        "check",
+        []
+      ],
+      [
+        "el_Si",
+        "Detected: Si",
+        "check",
+        []
+      ],
+      [
+        "moving",
+        "What is the moving feature?",
+        "choice",
+        [
+          [
+            "loss",
+            "Primary-beam energy-loss feature"
+          ],
+          [
+            "auger",
+            "Additional characteristic Auger line"
+          ],
+          [
+            "charging",
+            "Uniform shift of the entire spectrum"
+          ]
+        ]
+      ],
+      [
+        "loss",
+        "Beam energy − moving-feature energy (eV)",
+        "number",
+        []
+      ],
+      [
+        "comp1",
+        "First companion of the strongest metal group (true eV)",
+        "number",
+        []
+      ],
+      [
+        "comp2",
+        "A different companion of that group (true eV)",
+        "number",
+        []
+      ],
+      [
+        "response",
+        "Corrected response ratio Q272/Q920",
+        "number",
+        []
+      ],
+      [
+        "slope",
+        "Moving-feature shift / beam-energy shift",
+        "number",
+        []
+      ],
+      [
+        "observed_width",
+        "Total FWHM: intrinsic 3 eV, instrument 2 eV (eV)",
+        "number",
+        []
+      ],
+      [
+        "resolved",
+        "Do peaks 6 eV apart pass separation≥1.5Wtotal?",
+        "choice",
+        [
+          [
+            "yes",
+            "Yes, under this exercise’s rule"
+          ],
+          [
+            "no",
+            "No, under this exercise’s rule"
+          ]
+        ]
+      ],
+      [
+        "scope_holdout",
+        "Unused 1000 eV standard: 1018.4 − predicted display (eV)",
+        "number"
+      ],
+      [
+        "scope_calibration",
+        "Does the unused standard pass the ±0.5 eV check?",
+        "choice",
+        [
+          [
+            "check_only",
+            "Pass this limited check; keep it separate from the fit"
+          ],
+          [
+            "refit",
+            "Fit this point too, then call it independent validation"
+          ],
+          [
+            "universal",
+            "Passing proves every sample peak assignment"
+          ]
+        ]
+      ]
+    ],
+    "6": [
+      [
+        "p_normal",
+        "Escape probability: z=3.2 nm, λ=1.6 nm, 0° (0–1)",
+        "number",
+        []
+      ],
+      [
+        "p_60",
+        "Escape probability: same z and λ, 60° (0–1)",
+        "number",
+        []
+      ],
+      [
+        "d95_normal",
+        "D95: λ=1.6 nm, 0° (nm)",
+        "number",
+        []
+      ],
+      [
+        "d95_60",
+        "D95: λ=1.6 nm, 60° (nm)",
+        "number",
+        []
+      ],
+      [
+        "sensitivity",
+        "Which angle is more surface-sensitive?",
+        "choice",
+        [
+          [
+            "grazing",
+            "60° from normal: longer escape path"
+          ],
+          [
+            "normal",
+            "0° from normal: shorter escape path"
+          ],
+          [
+            "same",
+            "The information depths are identical"
+          ]
+        ]
+      ],
+      [
+        "lengths",
+        "Can IMFP always replace EAL?",
+        "choice",
+        [
+          [
+            "different",
+            "No. EAL depends on scattering and analysis conditions"
+          ],
+          [
+            "equal",
+            "Yes. They are always identical"
+          ]
+        ]
+      ],
+      [
+        "scope_depth",
+        "What does D95 mean in this model?",
+        "choice",
+        [
+          [
+            "cumulative",
+            "95% of detected contribution above D95; 5% deeper"
+          ],
+          [
+            "cutoff",
+            "Nothing below D95 can escape"
+          ],
+          [
+            "beam",
+            "D95 is the primary beam penetration depth"
+          ]
+        ]
+      ],
+      [
+        "scope_roughness",
+        "What must change for a strongly rough surface?",
+        "choice",
+        [
+          [
+            "revisit",
+            "Revisit local angles and the flat-surface model"
+          ],
+          [
+            "nothing",
+            "One nominal angle is exact everywhere"
+          ],
+          [
+            "precision",
+            "Only more counting time is needed"
+          ]
+        ]
+      ]
+    ],
+    "7": [
+      [
+        "process",
+        "How is the Auger electron emitted?",
+        "choice",
+        [
+          [
+            "nonradiative",
+            "A core hole is filled; energy ejects another electron"
+          ],
+          [
+            "photon",
+            "A photon is emitted instead of an electron"
+          ],
+          [
+            "primary",
+            "The incoming primary electron is simply reflected"
+          ]
+        ]
+      ],
+      [
+        "transition",
+        "K hole; L fills; L escapes. Which transition?",
+        "choice",
+        [
+          [
+            "KLL",
+            "KLL"
+          ],
+          [
+            "LMM",
+            "LMM"
+          ],
+          [
+            "KKL",
+            "KKL"
+          ]
+        ]
+      ],
+      [
+        "kinetic",
+        "Toy atom: kinetic energy EK (eV)",
+        "number",
+        []
+      ],
+      [
+        "threshold",
+        "Toy atom: ionization threshold (eV)",
+        "number",
+        []
+      ],
+      [
+        "yield",
+        "Auger probability when radiative probability is 0.40 (0–1)",
+        "number",
+        []
+      ],
+      [
+        "beam_change",
+        "Same states; beam rises 3000→3500 eV. What happens to EK?",
+        "choice",
+        [
+          [
+            "fixed",
+            "EK stays approximately fixed once excitation is possible"
+          ],
+          [
+            "shift",
+            "Raises it by 500 eV"
+          ],
+          [
+            "double",
+            "Doubles it"
+          ]
+        ]
+      ],
+      [
+        "scope_event",
+        "How does direct XPS photoemission differ?",
+        "choice",
+        [
+          [
+            "photoemission",
+            "Photons directly eject photoelectrons; Auger lines can follow"
+          ],
+          [
+            "same",
+            "Direct photoemission is the same Auger relaxation event"
+          ],
+          [
+            "no_auger",
+            "XPS spectra cannot contain Auger lines"
+          ]
+        ]
+      ]
+    ]
+  },
+  "map_rows": [
+    [
+      1,
+      2,
+      1,
+      220,
+      120
+    ],
+    [
+      2,
+      3,
+      2,
+      460,
+      240
+    ],
+    [
+      3,
+      2,
+      0.5,
+      500.0,
+      5.0
+    ],
+    [
+      4,
+      2,
+      1,
+      230,
+      120
+    ],
+    [
+      5,
+      1,
+      2,
+      2000,
+      20
+    ],
+    [
+      6,
+      1,
+      0.5,
+      500.0,
+      5.0
+    ],
+    [
+      7,
+      3,
+      1,
+      220,
+      120
+    ],
+    [
+      8,
+      2,
+      2,
+      460,
+      240
+    ],
+    [
+      9,
+      2,
+      0.5,
+      110.0,
+      60.0
+    ],
+    [
+      10,
+      2,
+      1,
+      1000,
+      10
+    ]
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "citation": "L. E. Davis, N. C. MacDonald, P. W. Palmberg, G. E. Riach, and R. E. Weber, Handbook of Auger Electron Spectroscopy, 2nd ed. (Physical Electronics Industries, 1976). Primary instrument handbook; introductory section hosted by Caltech.",
+      "url": "https://mmrc.caltech.edu/SS_XPS/XPS_procedures/Hndbk%20Auger%20Section%20I.pdf",
+      "role": "Auger process, notation, derivative spectra and instrumental context; approximate game peak markers remain synthetic."
+    },
+    {
+      "id": "R2",
+      "citation": "A. Jablonski and C. J. Powell, “Relationships between electron inelastic mean free paths, effective attenuation lengths, and mean escape depths,” J. Electron Spectrosc. Relat. Phenom. 100, 137–160 (1999), doi:10.1016/S0368-2048(99)00044-4.",
+      "url": "https://www.nist.gov/publications/relationships-between-electron-inelastic-mean-free-paths-effective-attenuation-lengths",
+      "role": "Primary transport research: distinguishes IMFP/EAL/MED and elastic-scattering effects."
+    },
+    {
+      "id": "R3",
+      "citation": "A. Jablonski and C. J. Powell, “Effective attenuation lengths for quantitative determination of surface composition by Auger-electron spectroscopy and X-ray photoelectron spectroscopy,” J. Electron Spectrosc. Relat. Phenom. 218, 1–12 (2017), doi:10.1016/j.elspec.2017.04.008.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5729791/",
+      "role": "Primary calculations; application-specific EALs. No published data values from this paper are claimed as the game EALs."
+    },
+    {
+      "id": "R4",
+      "citation": "Joint Committee for Guides in Metrology, Evaluation of Measurement Data—Guide to the Expression of Uncertainty in Measurement, JCGM 100:2008 (BIPM, 2008), Sec. 5.",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+      "role": "First-order propagation of independent standard uncertainties; formal metrology guidance."
+    },
+    {
+      "id": "R5",
+      "citation": "Physical Electronics, “Contract Analytical Services” and “PHI 710 Scanning Auger Nanoprobe,” manufacturer capability information, accessed November 20, 2026.",
+      "url": "https://www.phi.com/voc-survey.html",
+      "role": "Primary manufacturer examples (<8 nm AES and <10 µm lab XPS); game 8 nm/10 µm values are scenario constraints, not universal specifications."
+    },
+    {
+      "id": "R6",
+      "citation": "M. P. Seah and W. A. Dench, “Quantitative electron spectroscopy of surfaces: A standard data base for electron inelastic mean free paths in solids,” Surf. Interface Anal. 1, 2–11 (1979), doi:10.1002/sia.740010103.",
+      "url": "https://doi.org/10.1002/sia.740010103",
+      "role": "Primary compilation and analysis of measured IMFPs; cautions against a single universal escape depth. No empirical fit from it is implemented here."
+    },
+    {
+      "id": "R7",
+      "citation": "J. Mann and J. Scherer, “Advancing Nanoscale Characterization: State-of-the-Art Applications of Auger Electron Spectroscopy,” Microsc. Microanal. 31(Suppl. 1), ozaf048.161 (2025), doi:10.1093/mam/ozaf048.161. Conference contribution.",
+      "url": "https://academic.oup.com/mam/article/31/Supplement_1/ozaf048.161/8213074",
+      "role": "Recent primary application examples combining AES, EDS and FIB; its 20 kV/5 nA solder-map example is contextual literature, not the game dataset."
+    },
+    {
+      "id": "R8",
+      "citation": "National Cancer Institute, Technology Transfer Center, “Guide for Keeping Laboratory Records,” institutional record-keeping guidance, accessed November 20, 2026.",
+      "url": "https://techtransfer.cancer.gov/investigators/inventions/guide-lab-records",
+      "role": "Record provenance, dated notebook entries, referenced attachments and retention of original records. Applied as design guidance, not a claim about USC group policy."
+    },
+    {
+      "id": "R9",
+      "citation": "Stanford Nano Shared Facilities, “Auger: PHI 700 Scanning Auger Nanoprobe,” facility method and sample-compatibility guidance, accessed November 20, 2026.",
+      "url": "https://snsf.stanford.edu/facilities/xsa/auger",
+      "role": "Solid vacuum-compatible AES specimens, sensitivity to surface coatings and the role of facility-specific operator training. No operational SOP or architectural model is reproduced."
+    },
+    {
+      "id": "R10",
+      "citation": "Physical Electronics, “Surface Analysis Techniques,” manufacturer method overview, accessed November 23, 2026.",
+      "url": "https://www.phi.com/techniques.html",
+      "role": "Direct photoelectron versus Auger signals and complementary surface-analysis information; no universal instrument ranking."
+    },
+    {
+      "id": "R11",
+      "citation": "Yale West Campus Materials Characterization Core, “Principle,” facility photoelectron-spectroscopy background, accessed November 23, 2026.",
+      "url": "https://ywcmatsci.yale.edu/principle",
+      "role": "Direct photoemission and subsequent Auger or radiative relaxation; supports distinguishing events and mixed spectra."
+    },
+    {
+      "id": "R12",
+      "citation": "JEOL Ltd., “Transmission Electron Microscope (TEM),” Instrument Basics, accessed November 23, 2026.",
+      "url": "https://www.jeol.com/products/science/em.php",
+      "role": "Thin-specimen imaging and electron diffraction for local structural information; qualitative complement, not a TEM simulation."
+    },
+    {
+      "id": "R13",
+      "citation": "A. E. Vladar, M. T. Postek, and R. Vane, “Active Monitoring and Control of Electron-Beam-Induced Contamination,” Proc. SPIE 4344, Metrology, Inspection, and Process Control for Microlithography XV (2001); NIST publication record.",
+      "url": "https://www.nist.gov/publications/active-monitoring-and-control-electron-beam-induced-contamination",
+      "role": "Primary electron-beam contamination monitoring context. Motivates dose controls; the game measurements/thresholds are synthetic and are not data from this SEM study."
+    },
+    {
+      "id": "R14",
+      "citation": "Physical Electronics, “TOF-SIMS,” manufacturer technique description, accessed November 24, 2026.",
+      "url": "https://www.phi.com/techniques/tof-sims.html",
+      "role": "Secondary-ion and molecular-fragment information as a complementary residue-analysis method; no manufacturer performance figure is used as a new game constraint."
+    }
+  ],
+  "theory": {
+    "1": {
+      "objective": "What contamination defect is supported, and what should be tested next?",
+      "text": "[b]What this floor adds to the AES investigation[/b]\nCombine the previous floors into a supported contamination diagnosis. Transfer the accepted models to a new setting and choose complementary measurements for questions AES has not answered.\n\n[b]Follow-up analysis board[/b]\n[b]Choose a technique for the missing question[/b]\nStart with the information you still need, then consider feature size, sampling depth and specimen preparation. The capability numbers below are supplied case constraints, not universal specifications.\n\n[b]Elemental surface map: AES[/b]\nThe scenario supplies 8 nm lateral capability on this conductive surface. It is suitable for following a small elemental surface feature. This does not mean AES identifies a unique organic molecule or gives all buried structural information.\n\n[b]Bonding states: XPS[/b]\nThe available laboratory XPS spot is 10 µm. Use a suitable witness or sufficiently large representative region, references, and charge compensation if needed. Do not assume this instrument isolates a single 50 nm patch. ToF-SIMS means time-of-flight secondary ion mass spectrometry; its secondary-ion and fragment signals can add molecular evidence when interpreted with suitable references. Targeted XPS/ToF-SIMS can therefore test an organic-residue hypothesis. [R14]\n\n[b]Larger particles: SEM-EDS[/b]\nUse scanning electron microscopy (SEM) morphology with energy-dispersive X-ray spectroscopy (EDS) when larger elemental features are the question and its deeper sampling is acceptable.\n\n[b]Buried geometry and crystallinity: TEM[/b]\nCross-sectional transmission electron microscopy plus electron diffraction can address local buried structure. Thin-section preparation can alter the specimen, and a small section may not represent the whole sample. No listed method automatically proves the residue’s process source. [R5,R10,R12]\n\n[b]Contamination diagnosis draft[/b]\n[b]Build a chain of evidence[/b]\nA strong diagnosis combines observations that address different questions:\n1. Calibration and companion features support the elemental assignments.\n2. The matched reference shows what is unexpectedly elevated.\n3. C-positive, Cu-attenuated map patches locate the spatial changes.\n4. Angle/EAL follow-ups test whether a surface-overlayer model explains the attenuation.\n5. Dose checks and treatment controls limit alternative explanations.\n\n[b]Compare the candidate hypotheses[/b]\nDoes the full evidence favor surface residue, dominant nickel-rich particles, a uniform bulk alloy, or a uniquely assigned oxide? A single elemental peak is weaker evidence than the combined case. The absence of a marker outside the survey range is not evidence that its element is absent.\n\n[b]Use the right level of certainty[/b]\nArea coverage is a geometric fraction, not carbon atomic fraction. Fitted overlayer thickness is not copper-film thickness. A supported contaminant class and location do not uniquely specify the molecule, process source or sole electrical-failure mechanism.\n\n[b]Before submitting[/b]\nThe treatment leaves some surface burden, and 80 Ω remains above the clean reference near 40 Ω. Do not report complete removal or a complete electrical cure. Select only claims that remain valid with the stated model and sampling assumptions.\n\n[b]Final defect handoff folder[/b]\n[b]Transfer the result to a new measurement setting[/b]\nA useful model predicts a reading not used to fit it. Use BOTH accepted patchy models: the pre-treatment fit from floor 3 and post-treatment fit from floor 2. Apply the SAME new setting to both: EAL Λ = 1.00 nm, emission angle 45° from normal.\n\n[img width=100%]res://assets/equations/patchy.png[/img]\nCalculator: R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))\n\n[img width=100%]res://assets/equations/percent.png[/img]\nCalculator: Cu_percent = 100 * patchy_ratio\nUse each model’s own f and t. Enter the PRE copper result as a percentage. Then report the post-minus-pre change in percentage points:\n[img width=100%]res://assets/equations/change.png[/img]\nCalculator: change_pp = 100 * (post_ratio - pre_ratio)\n\n[b]Worked example with different values[/b]\nIf an example model predicted ratios 0.30 before and 0.80 after, the entries would be PRE = 30% and change = +50 percentage points. That is different from the relative percentage increase. Your case needs its own fitted values.\n\n[b]Your final handoff[/b]\nState the supported contamination class, its location, the confidence level and the next confirmation test. Keep sample IDs, settings, units and references with the report. Explain which unknowns remain: exact molecule, unique process source, full bulk composition and sole electrical cause.\n\n[b]Finish the investigation[/b]\nAfter approval, leave through the lobby’s front exit to clock out. The door gate is fictional game progression; real laboratory egress never depends on an analysis result.\n\n[b]Connect it to the next floor[/b]\nAfter approval: visit the front exit and clock out."
+    },
+    "2": {
+      "objective": "Does the contamination signal survive reference and beam checks?",
+      "text": "[b]What this floor adds to the AES investigation[/b]\nUse controls to decide what is unexpected, test additional beam-induced growth, and check predictions on channels not used for fitting. Relate the surface evidence to the electrical change without claiming a uniquely proven cause.\n\n[b]Matched-film control traveler[/b]\n[b]A detected element is not automatically unexpected contamination[/b]\nCarbon can appear on a reference as well as on a suspect specimen. Compare matched records before calling the suspect signal an excess. The ± entries below are independent STANDARD uncertainties (one standard uncertainty), not 95% intervals.\n\n[b]Matched records[/b]\nC low-carbon reference: 0.0400 ± 0.0100.\nC suspect, first low-dose scan: 0.6053 ± 0.0100.\nC suspect, short repeat: 0.6120 ± 0.0100.\nC suspect, post-treatment: 0.1264 ± 0.0100.\nO reference: 0.230 ± 0.020.\nO suspect: 0.240 ± 0.020.\n\nThese are normalized LINE responses, not atomic fractions. Carbon and oxygen use separate normalizations; do not add them to make a composition.\n\n[b]Calculate the excess and its uncertainty[/b]\n\n[img width=100%]res://assets/equations/difference.png[/img]\nCalculator: difference = suspect_response - reference_response\n\n[img width=100%]res://assets/equations/uncertainty.png[/img]\nCalculator: u_difference = sqrt(u1^2 + u2^2)\nx is a response and u is its standard uncertainty. For independent errors, add variances (squares), then take the square root. Shared normalization or calibration errors would require covariance terms; the game explicitly assumes independence.\n\n[b]Worked example and your task[/b]\nDifferent example: 0.30 ± 0.02 minus 0.10 ± 0.01 gives excess 0.20 with combined uncertainty about 0.02 after rounding. For YOUR entries use the first-scan C response minus its matched reference. Preserve sample/region IDs and keep the holder closed. [R4]\n\n[b]Dose-series prediction folder[/b]\n[b]Could the beam itself create the carbon signal?[/b]\nElectron exposure can change a specimen. A short repeat series tests whether an additional change is resolved under those particular exposures. Compare first low-dose C = 0.6053 ± 0.0100 with repeat C = 0.6120 ± 0.0100.\n\n[b]Use the declared comparison rule[/b]\n\n[img width=100%]res://assets/equations/uncertainty.png[/img]\nCalculator: u_difference = sqrt(u1^2 + u2^2)\n\n[img width=100%]res://assets/equations/decision.png[/img]\nCalculator: abs(difference) > 3 * combined_standard_uncertainty\nFirst calculate repeat minus first scan. Then combine the two independent standard uncertainties and compare the absolute difference with THREE times the combined uncertainty. Keep full precision for the comparison. A positive numerical change can still be too small to resolve under this rule.\n\n[b]Interpret the result carefully[/b]\nA result below the threshold is not proof that the values are identical. The series cannot exclude a change during the first exposure, a different dose regime or another beam effect. It tests additional growth only over the supplied short series. [R13]\n\n[b]Make a prediction you did not fit[/b]\nUse the two post-treatment Cu angles to fit f,t. Then predict Cu at EAL 0.75 nm and 45°, and carbon at normal emission:\n[img width=100%]res://assets/equations/carbon.png[/img]\nCalculator: I_C = f * (1 - exp(-t_nm / 1.20))\nThe 1.20 nm denominator is the supplied carbon-response length, not an instruction to set your fitted thickness equal to it. Carbon response here is normalized TOTAL response; do not subtract the reference again. Its independent review value is 0.1264 ± 0.0100. Predict it before using it as a check.\n\n[b]Contamination evidence workbook[/b]\n[b]Separate detection, excess and identity[/b]\nThe calibrated spectrum supports C, O and Cu. The question here is whether the suspect differs from its matching control. For oxygen, compare 0.240 ± 0.020 with 0.230 ± 0.020 using the same independent-uncertainty rule. O can be present without a resolved excess. Neither result alone identifies a unique copper oxide.\n\n[b]Did the electrical property also change?[/b]\nTreated defective pad: 250 → 80 Ω.\nUntreated defective-pad control: 245 → 242 Ω.\nSeparate clean reference: about 40 Ω.\n\nCalculate each pad’s after-minus-before change, then subtract the untreated change:\n[img width=100%]res://assets/equations/resistance.png[/img]\nCalculator: adjusted_change = (treated_after - treated_before) - (control_after - control_before)\nA negative answer means a control-adjusted reduction. The clean 40 Ω reference is NOT the untreated control in this subtraction.\n\n[b]Why the controls matter[/b]\nA concurrent reduction in residue burden and resistance supports an association. It does not isolate all possible treatment effects or prove that this residue was the sole cause. Resistance still above the clean reference and remaining residue do not support a claim of complete repair.\n\n[b]What to conclude next[/b]\nReport the C excess and uncertainty, the limited repeat-series result and the oxygen limitation. A stronger follow-up uses replicated treatment/sham controls with both surface and electrical measurements. All game readings are synthetic; a mathematically correct implementation is not experimental validation of a real specimen. [R4]\n\n[b]Connect it to the next floor[/b]\nNext: use the reviewed evidence to make the contamination diagnosis."
+    },
+    "3": {
+      "objective": "What coverage and thickness fit all the measurements?",
+      "text": "[b]What this floor adds to the AES investigation[/b]\nExplain why the same initial Cu attenuation can fit different surface arrangements. Combine area coverage with new angles/EALs to compare a patchy layer against a baseline-fitted uniform layer. Fit one physical model to all of its observations.\n\n[b]Film-model notebook[/b]\n[b]Why a surface film reduces copper signal[/b]\nA copper Auger electron leaving through a surface layer can lose energy before reaching the analyzer. Compare the Cu signal with an appropriate clean-Cu reference: R is the normalized substrate ratio, not an atomic concentration. Use a reference normalized for the same geometry and channel; otherwise acquisition changes can mimic material changes. In the teaching model, the clean ratio is 1.\n\n[b]Two physically different surface models[/b]\nIf a layer covers every point with the same thickness d, all of the normalized Cu signal is attenuated:\n[img width=100%]res://assets/equations/uniform.png[/img]\nCalculator: R_uniform = exp(-d / (EAL * cos(theta)))\nIf only fraction f of the area is covered by patches of thickness t, add the uncovered and covered contributions:\n[img width=100%]res://assets/equations/patchy.png[/img]\nCalculator: R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))\nThe uncovered fraction (1 − f) contributes at the clean level. The covered fraction f contributes the exponential attenuation. Λ (capital lambda) is the supplied overlayer EAL in nm; θ is from the normal. f is dimensionless, and d and t are in nm.\n\n[b]Use the evidence together[/b]\nThe baseline is R0 = 0.4561911 at Λ = 1.60 nm and 0°. Use floor-4 coverage to constrain f. Fit one pair f,t to the baseline AND both new scans. The uniform competitor must use the SAME baseline, but its d is fit to that baseline only.\n\n[b]Why one reading is not enough[/b]\nA thin widespread layer and thicker sparse patches can produce similar attenuation at one setting. Mapping plus angle/EAL changes provide different constraints. The inferred thickness belongs to the surface overlayer, not the underlying copper film. [R3]\n\n[b]Follow-up request form[/b]\n[b]Design a measurement that can tell models apart[/b]\nBoth models can match the starting ratio, so repeating that same condition does not test their difference. Changing angle or EAL changes the attenuation strength. Thick covered patches can approach a signal floor set by the uncovered area; a uniform layer has no uncovered contribution.\n\n[b]Your two-slot plan[/b]\nAcquire two DIFFERENT follow-ups:\n• Use both supplied EALs: 0.75 and 1.60 nm.\n• Include at least one angle of 45° or more. Angles range from 0° to 60° from the normal.\n• Do not repeat the baseline (1.60 nm, 0°) or duplicate a setting.\n• At least one observed ratio must differ from the baseline-fitted uniform prediction by more than 3 percentage points.\n\n[b]How to begin[/b]\nA useful starting plan is 0.75 nm at 0°, followed by 1.60 nm at 60°. Read both acquired ratios before fitting. You can reset the two slots if needed. The two-scan budget is a game rule, not a hardware limit.\n\n[b]What changing EAL means here[/b]\nIn the game, a selector supplies a second channel/transport condition with a declared EAL. A real EAL is tied to material, electron energy and geometry; it is not an arbitrary independent instrument knob. Comparisons require suitable response normalization and fixed chemistry. [R3]\n\n[b]Group-meeting markup[/b]\n[b]Fit the uniform competitor fairly[/b]\nInvert the uniform attenuation law:\n[img width=100%]res://assets/equations/uniform_d.png[/img]\nCalculator: d = -EAL * cos(theta) * ln(R)\nFor this baseline θ = 0°, so cosθ = 1 and Λ = 1.60 nm. Use the supplied R0 and natural logarithm. Keep that single fitted d fixed when predicting both follow-ups.\n\n[b]Compare the LAST acquired scan[/b]\n\n[img width=100%]res://assets/equations/gap.png[/img]\nCalculator: gap_pp = 100 * (observed_ratio - uniform_prediction)\nG is a signed difference in percentage points. For an example observed ratio of 0.40 and uniform prediction of 0.25, G is +15 percentage points. It is not a 60% relative increase. Your required number depends on the actual LAST scan; keep its EAL and angle with the calculation.\n\n[b]Check the model’s limiting cases[/b]\n• f = 0: there is no covered area; what should R be?\n• t = 0: the overlayer has no thickness; what should R be?\n• f = 1: the patchy expression must reduce to a uniform film. Evaluate it for t = Λ = 1.60 nm at 0°.\n\nThese checks reveal algebra errors without needing new measurements.\n\n[b]What a good fit can establish[/b]\nThe exercise accepts ratios within 1 percentage point, f within 0.025 of mapped coverage, uniform d within 0.015 nm, and the signed gap within 0.5 percentage point. Round final entries to two decimals. Flat resolved patches, fixed chemistry and supplied EALs remain assumptions. Passing does not uniquely establish every morphology, chemical molecule or crystal structure. [R3,R12]\n\n[b]Connect it to the next floor[/b]\nNext: check the reconstruction against unused channels and controls."
+    },
+    "4": {
+      "objective": "Can the probe resolve the patches and collect enough counts?",
+      "text": "[b]What this floor adds to the AES investigation[/b]\nCheck that the probe resolves the target, normalize the map counts, and estimate covered AREA. Then decide how counting time affects precision. A map fraction, atomic fraction and signal-to-noise ratio describe different properties.\n\n[b]Probe-check clipboard[/b]\n[b]A tiny beam does not draw a perfectly sharp map[/b]\nThe measured signal is averaged over a finite probe. Near a narrow surface patch, the probe can collect signal from both the patch and its surroundings. A feature can exist but appear weaker or blur into the background.\n\n[b]What the preview represents[/b]\nThe game models a 50 nm-wide stripe blurred by a Gaussian probe. FWHM is the probe’s full width at half maximum. A larger FWHM spreads the probe over a wider region. The plotted center response is relative to an ideal broad stripe; it is not an elemental concentration.\n\n[b]Your procedure[/b]\n1. Select a candidate FWHM: 20, 35, 50 or 85 nm.\n2. Click Preview stripe and read the response at the stripe center.\n3. A setting passes if the center response is at least 90%.\n4. Click Acquire map using a passing setting.\n\nTry a narrow and a broad setting to see why they differ. Passing this one target does not establish a universal spatial resolution. The exercise does not impose a current-versus-probe-size tradeoff, even though real choices can involve tradeoffs.\n\n[b]Why this matters for the case[/b]\nYou need to resolve spatial changes before using the map to estimate coverage. If unresolved mixing were mistaken for a homogeneous composition, the later film interpretation could be misleading. [R1]\n\n[b]Map printout & index[/b]\n[b]Counts must be normalized before comparing tiles[/b]\nA longer exposure can give more counts without representing more material. For each channel, divide measured counts N by the exposure T:\n[img width=100%]res://assets/equations/rate.png[/img]\nCalculator: count_rate = counts / exposure\nHere the exposure is a supplied normalized current × dwell factor. Rate comparisons assume that normalization is appropriate and that detector response is comparable.\n\n[b]The case’s classification rule[/b]\nA tile counts as covered ONLY when BOTH conditions hold:\n• Cu rate divided by the clean-Cu reference rate 1000 is LESS THAN 0.40.\n• Carbon rate is GREATER THAN 25.\n\nReduced Cu suggests attenuation; a carbon signal in the same tile strengthens the surface-residue interpretation. Neither condition alone passes this exercise’s rule.\n\n[b]Worked example using different counts[/b]\nA 2 µm² tile with exposure 2, Cu counts 600 and carbon counts 100 has Cu rate 300 and C rate 50. Its Cu ratio is 0.30, so both conditions pass. These are example counts, not an extra row in your map.\n\n[b]Weight by physical area[/b]\n\n[img width=100%]res://assets/equations/coverage.png[/img]\nCalculator: f = sum_of_covered_areas / sum_of_all_areas\nAdd the AREAS of all passing tiles and divide by the area of ALL tiles. The game’s tiles have unequal areas. Counting six tiles out of ten is not generally the same as their area fraction. Coverage means the fraction of surface area classified as covered; it is not carbon atomic fraction.\n\n[b]Counting notebook[/b]\n[b]Why signal-to-noise improves slowly[/b]\nElectron counts fluctuate. Under the Poisson assumptions of this exercise, variance equals the expected number of counts. Let rs be net signal rate, rb background rate (counts/s), and T dwell time (s). Capital S and B are expected counts:\n[img width=100%]res://assets/equations/counts.png[/img]\nCalculator: S = signal_rate * dwell; B = background_rate * dwell\n\n[b]Case A: the expected background is known[/b]\nThe spectrum measurement still fluctuates because it contains signal plus background. No second noisy background measurement is added in this case.\n[img width=100%]res://assets/equations/snr.png[/img]\nCalculator: SNR = S / sqrt(S + B)\nSubstituting S = rsT and B = rbT and rearranging gives:\n[img width=100%]res://assets/equations/dwell.png[/img]\nCalculator: dwell = target_SNR^2 * (signal_rate + background_rate) / signal_rate^2\nUse rs = 20 counts/s, rb = 80 counts/s, and target SNR = 5. Find the SNR at T = 1 s and then the required dwell. SNR grows as the square root of dwell: doubling SNR needs four times the time.\n\n[b]Case B: background is measured independently[/b]\nSubtract a separate background-only acquisition with the SAME dwell. Its independent variance adds another B, giving total variance S + 2B.\n[img width=100%]res://assets/equations/snr_est.png[/img]\nCalculator: SNR = signal_rate * sqrt(dwell) / sqrt(signal_rate + 2 * background_rate)\n\n[img width=100%]res://assets/equations/dwell_est.png[/img]\nCalculator: dwell_per_scan = target_SNR^2 * (signal_rate + 2 * background_rate) / signal_rate^2\nReport T in EACH acquisition. Two sequential scans take 2T, excluding overhead. The symbol T here is time; lower-case t on film-model floors is thickness.\n\n[b]Do not overinterpret the result[/b]\nThis is counting precision under the supplied model, not a universal concentration detection limit. Dose can change the sample, drift can blur a map, and longer counting cannot fix a biased background or incorrect model.\n\n[b]Connect it to the next floor[/b]\nNext: use area coverage to constrain the film model."
+    },
+    "5": {
+      "objective": "Which features are real, and can the instrument separate them?",
+      "text": "[b]What this floor adds to the AES investigation[/b]\nTurn displayed spectral features into defensible elemental evidence. First calibrate positions; then match groups, distinguish a moving loss feature, compare corrected responses and check resolution. Calibration and resolution are separate issues.\n\n[b]Calibration binder[/b]\n[b]Calibrate before naming a peak[/b]\nThe analyzer reports a displayed energy, which may have both a scale error and a constant offset. A known reference lets you recover the relation between displayed and true energy.\n[img width=100%]res://assets/equations/calibrate.png[/img]\nCalculator: E_display = g * E_true + b\ng is the dimensionless gain (scale factor); b is the offset in eV. Two standards determine both unknowns.\n\n[b]Use these two standards[/b]\nStandard A: true 500 eV → displayed 512 eV.\nStandard B: true 1500 eV → displayed 1524 eV.\n[img width=100%]res://assets/equations/gain.png[/img]\nCalculator: g = (display2 - display1) / (true2 - true1)\n\n[img width=100%]res://assets/equations/offset.png[/img]\nCalculator: b = display1 - g * true1\nSubtracting the two standard equations cancels b. Then use either standard to find b. To correct an unknown feature, invert the calibration:\n[img width=100%]res://assets/equations/inverse.png[/img]\nCalculator: E_true = (E_display - b) / g\nKeep the calculator’s full precision in later calculations. Only the entered answer may be rounded to two decimals.\n\n[b]Reference groups: true energies in eV[/b]\nC: 272. O: 510. Cu: 776, 840, 920.\nNi: 716, 783, 848. Fe: 598, 651, 703.\nSi: 92, outside this survey.\n\nThe supplied plot is a derivative-style AES spectrum. Match negative-minimum markers consistently and check companion features, not just one nearby dip. These approximate teaching groups identify candidate elements, not a unique chemical state. Do not claim an element absent if its useful marker lies outside the measured range. [R1]\n\n[b]Resolution printout[/b]\n[b]Calibration and resolution solve different problems[/b]\nCalibration corrects energy positions. Resolution describes how well nearby spectral features can be separated. A well-calibrated spectrum may still contain broad, overlapping peaks.\n\n[b]Adding independent Gaussian broadening[/b]\nFWHM means full width at half maximum. When both broadening contributions are Gaussian and independent, their widths add in quadrature:\n[img width=100%]res://assets/equations/width.png[/img]\nCalculator: W_total = sqrt(W_intrinsic^2 + W_instrument^2)\nAll W values use eV. Use intrinsic width 3 eV and instrumental width 2 eV. Do not simply add the two widths. For a different example, widths 4 and 3 eV would combine to 5 eV.\n\n[b]Apply the declared separation rule[/b]\nThe separate test pair contains equal peaks 6 eV apart. For this exercise only, call them resolved when:\n[img width=100%]res://assets/equations/resolution.png[/img]\nCalculator: peak_separation >= 1.5 * W_total\nΔE_peaks is the separation of the two peak centers. Calculate Wtotal, multiply by 1.5, and compare that threshold with 6 eV.\n\n[b]Limits and use[/b]\nThis is a declared teaching heuristic, not a universal pass/fail rule for AES. Unequal heights, non-Gaussian shapes and noise can change practical distinguishability. The smooth I(E) test pair is separate from the derivative reference survey. In the parameter lab, increase instrumental width and observe when the same 6 eV pair stops passing.\n\n[b]Run log & spectra[/b]\n[b]Read the paired spectra[/b]\nEach pair below is displayed energy at primary beams 3000 / 3500 eV:\n281.264 / 281.264; 522.120 / 522.120\n791.312 / 791.312; 856.080 / 856.080\n937.040 / 937.040; 1827.600 / 2333.600.\n\nCorrect both columns using the standards before matching the binder’s true-energy groups. Stationary groups can support characteristic Auger assignments. A feature that tracks the beam is a different kind of signal.\n\n[b]A constant energy-loss feature[/b]\n\n[img width=100%]res://assets/equations/loss.png[/img]\nCalculator: loss = beam_energy - corrected_feature_energy\nUse the CORRECTED feature energy. Calculate the loss at both beam settings. Also divide the feature’s corrected shift by the beam shift. A constant-loss feature shifts with the beam; a characteristic Auger line stays approximately fixed once excitation is possible.\n\n[b]Compare responses fairly[/b]\n\n[img width=100%]res://assets/equations/response.png[/img]\nCalculator: Q = peak_to_peak_amplitude / sensitivity_factor\nIpp is the derivative peak-to-peak amplitude and S the supplied sensitivity factor. Use the same measurement convention for all lines. Inputs: 272 eV → 180/0.25; 510 eV → 120/0.50; 920 eV → 300/1.00. Find Q272/Q920. Sensitivity correction alone does not make this an atomic fraction.\n\n[b]Check a standard you did not fit[/b]\nA separate true 1000 eV standard displays 1018.4 eV. Use your unrounded calibration to predict its displayed energy, then calculate measured minus predicted. It passes the stated check if the absolute residual is at most 0.5 eV. Do not use that point to fit and then claim it as independent validation.\n\n[b]Connect it to the next floor[/b]\nNext: map the supported signals at a usable spatial resolution."
+    },
+    "6": {
+      "objective": "What surface depths contribute to the AES signal?",
+      "text": "[b]What this floor adds to the AES investigation[/b]\nExplain why AES emphasizes a shallow surface region. Compare the probability for one electron generated at a specified depth with the cumulative depth containing 95% of detected contribution. These are different questions.\n\n[b]Geometry whiteboard[/b]\n[b]Why emission angle changes surface sensitivity[/b]\nThe surface normal is the imaginary line perpendicular to a flat sample. Here θ (theta) is measured FROM that normal: 0° means straight out; 60° means a more grazing exit. Depth z is measured perpendicular to the surface.\n\n[img width=100%]res://assets/equations/path.png[/img]\nCalculator: path = z / cos(theta)\nThe symbol ℓ is the travel distance through the solid. At 60°, cos(60°) = 0.50, so the straight escape path is twice the depth.\n\n[b]Probability of keeping the characteristic energy[/b]\nAn inelastic collision transfers energy away from the electron. It may still escape, but it no longer contributes at its original sharp energy. The straight-path model gives the probability of no inelastic energy loss:\n[img width=100%]res://assets/equations/survival.png[/img]\nCalculator: P = exp(-z / (lambda * cos(theta)))\nP is a fraction from 0 to 1. λ (lambda) is the inelastic mean free path (IMFP) for the electron and material. Both z and λ must use the same length unit, here nm.\n\n[b]Worked example and your task[/b]\nFor a different example with z = 1 nm and λ = 2 nm, P is about 0.61 at 0° and 0.37 at 60°. The larger angle suppresses deeper contributions. For your task, use z = 3.20 nm and λ = 1.60 nm. Put your calculator in DEGREE mode before using cos. This model neglects elastic deflection. [R2]\n\n[b]Derivation notebook[/b]\n[b]A depth probability is not an information depth[/b]\nP(z) describes one electron generated at a specified depth. To ask where the measured signal comes from overall, sum contributions from many depths. Under the exercise’s uniform-generation model, the normalized detected-depth distribution is:\n[img width=100%]res://assets/equations/density.png[/img]\nCalculator: p(z) = exp(-z / (lambda * cos(theta))) / (lambda * cos(theta))\np(z) has units of inverse nm. Its integral from the surface to infinite depth is one. It is a probability density, not a separate escape probability.\n\n[b]Add the signal from the surface to depth D[/b]\n\n[img width=100%]res://assets/equations/cumulative.png[/img]\nCalculator: F(D) = 1 - exp(-D / (lambda * cos(theta)))\nF(D) is the fraction of modeled detected contribution originating above D. Set F(D) = 0.95 and rearrange to obtain:\n[img width=100%]res://assets/equations/depth95.png[/img]\nCalculator: D95 = -lambda * cos(theta) * ln(0.05)\nln means the natural logarithm, not log base 10. The factor 0.05 represents the remaining 5% from deeper material.\n\n[b]Worked example and your task[/b]\nIf λ = 2 nm at normal emission, D95 is about 5.99 nm. Your λ is 1.60 nm; calculate D95 at 0° and 60°. D95 is a cumulative contribution depth, not a wall beyond which escape is impossible. The mean depth λ cosθ is a different quantity. A larger angle makes D95 smaller under these assumptions.\n\n[b]Transport paper & memo[/b]\n[b]Choose the right transport length[/b]\nIMFP means inelastic mean free path: a material- and energy-dependent average path between inelastic collisions. EAL means effective attenuation length: a parameter chosen for a specified attenuation analysis, with elastic-scattering effects incorporated. They are conceptually different and should not automatically be interchanged. [R2,R3]\n\n[b]What is supplied in this lesson[/b]\nUse the illustrative IMFP λ = 1.60 nm and test depth z = 3.20 nm. These are teaching inputs, not measured properties of VH–Cu–17. From floor 3 onward, Λ (capital lambda) denotes the supplied EAL used in the film model.\n\n[b]When the simple picture breaks down[/b]\nThe depth formulas assume a flat surface, straight escape paths, a narrow collection direction and uniform electron generation with depth. Strong roughness creates different local surface normals. The same nominal analyzer angle can then correspond to different local paths. More counts cannot repair an incorrect geometry model.\n\n[b]Use this clue[/b]\nChoose the answers that distinguish IMFP from EAL and call for reconsidering the flat-surface geometry when roughness is important. AES is surface-sensitive because electrons lose energy on their way out; the primary beam itself need not stop within that same shallow depth.\n\n[b]Connect it to the next floor[/b]\nNext: use the surface-weighted signal to interpret the spectrum."
+    },
+    "7": {
+      "objective": "How are Auger electrons produced, and what sets their energy?",
+      "text": "[b]What this floor adds to the AES investigation[/b]\nExplain how an incoming electron triggers Auger emission. Use the handbook for the sequence, the notebook for shell notation, and the traveler for the toy-state inputs. The electrical case motivates the investigation; it does not yet identify its cause.\n\n[b]Annotated AES handbook[/b]\n[b]What AES actually measures[/b]\nAuger electron spectroscopy (AES) identifies surface elements by measuring the kinetic energies of electrons leaving a specimen. The electron gun supplies the excitation; the analyzer sorts the emitted electrons by energy. A spectrum plots signal against kinetic energy.\n\n[b]Follow one Auger event[/b]\n1. An incoming energetic electron removes a tightly bound core electron. The empty state is a core vacancy, or hole.\n2. An electron from a higher shell fills that hole.\n3. In Auger decay, the available energy ejects another electron rather than leaving as a photon. This emitted electron is the Auger electron. The final ion has two holes.\n\n[b]Why the energy identifies an element[/b]\nThe allowed atomic states depend on the element. Once excitation is possible, raising the primary-beam energy does not simply add that extra energy to the characteristic Auger line. Signal strength can change even when the characteristic line energy stays approximately fixed.\n\n[b]Use this clue[/b]\nChoose the process that transfers relaxation energy to an emitted electron. Do not confuse it with a reflected primary electron or the competing photon-emission pathway. Floor 6 will explain why many electrons generated deeper inside the sample do not retain a sharp characteristic energy on escape. [R1]\n\n[b]Bound lab notebook[/b]\n[b]How to read a transition name[/b]\nK and L name electron shells, not elements. K is the innermost shell; L is the next shell. In the three-letter Auger notation, the FIRST letter gives the original hole, the SECOND gives the shell of the filling electron, and the THIRD gives the shell of the emitted electron.\n\n[b]Trace the holes[/b]\nFor a K hole filled by an L electron, with another L electron emitted, the K vacancy disappears and two L vacancies remain. Use that sequence to choose the transition. The diagram is a simplified atomic event; it is not a claim that the game’s copper survey is a Cu KLL measurement.\n\n[b]Energy bookkeeping[/b]\nThis exercise supplies the energy of the whole initial state and the whole final state. Subtract them to find the free electron’s kinetic energy.\n[img width=100%]res://assets/equations/emission.png[/img]\nCalculator: EK = Ei - Ef\nEK is the emitted kinetic energy, Ei the initial core-hole state energy, and Ef the final two-hole state energy. All are in electronvolts (eV).\n\n[b]Small worked example[/b]\nIf a different toy atom had Ei = 900 eV and Ef = 150 eV, its emitted electron would have 750 eV. Do not add the beam energy to this difference. Real transition-energy calculations require a consistent energy reference and final-state treatment; use the supplied toy-state convention here. [R1]\n\n[b]Sample traveler & holder[/b]\n[b]The specimen you are investigating[/b]\nSample VH–Cu–17 is a copper thin-film contact. Its resistance is 250 Ω; a separate clean reference is near 40 Ω. Those electrical measurements motivate the investigation, but they do not yet identify the contaminant or prove its cause. Keep sample and region IDs with every record. The holder stays closed; touching or coating the analysis face can change the surface being investigated.\n\n[b]Attached toy calculation[/b]\nUse Ei = 1000 eV, Ef = 80 eV, and an ionization threshold of 1000 eV. Ei and Ef share a vacuum energy reference, and Ef includes the emitted electron at rest. Therefore use their difference directly: do not subtract another work function.\n\n[b]Two competing relaxation routes[/b]\nThe toy model allows only photon emission and Auger emission. Their probabilities must add to one. The supplied radiative probability is 0.40.\n[img width=100%]res://assets/equations/branch.png[/img]\nCalculator: P_Auger = 1 - P_radiative\nThis probability is a decay branching fraction, not the detector’s efficiency or a prediction of the number of measured counts. Being at threshold does not guarantee a useful signal.\n\n[b]AES versus XPS[/b]\nIn direct X-ray photoelectron spectroscopy (XPS), a photon ejects a photoelectron. The vacancy can then relax by Auger decay, so an XPS spectrum can contain both photoelectron and Auger lines. Distinguish the events, rather than assuming each instrument records only one kind of electron. [R10,R11]\n\n[b]Connect it to the next floor[/b]\nNext: find which depths can contribute to this signal."
+    }
+  },
+  "artifacts": {
+    "7": [
+      {
+        "title": "Annotated AES handbook",
+        "kind": "paper",
+        "prop_label": "Reading copy · AES handbook",
+        "location": "Reading alcove / highlighted literature copy",
+        "author": "MC · literature notes",
+        "date": "2026-11-20",
+        "source": "R1 · introductory Auger mechanism",
+        "record_id": "Library reading notes, sheet 1",
+        "status": "Literature/review notes",
+        "annotation": "Margin note: Identify the vacancy first. This page explains the mechanism; it is not evidence for the pad composition.",
+        "legacy_title": "Core-hole record",
+        "archive": "data/case.json / clues / 7 / 1"
+      },
+      {
+        "title": "Bound lab notebook",
+        "kind": "notebook",
+        "prop_label": "Notebook VH-03 · p. 32",
+        "location": "Office desk / bound notebook, pen and page tab",
+        "author": "MC · student notebook",
+        "date": "2026-11-20",
+        "source": "R1 · notation, redrawn by student",
+        "record_id": "VH-03 / p. 32",
+        "status": "Student calculations",
+        "annotation": "Notebook annotation: A K hole is present before relaxation. Draw both remaining L holes after emission. The drawing is a teaching schematic.",
+        "legacy_title": "Transition diagram",
+        "archive": "data/case.json / clues / 7 / 2"
+      },
+      {
+        "title": "Sample traveler & holder",
+        "kind": "sample_tray",
+        "prop_label": "Traveler VH–Cu–17",
+        "location": "Clean staging bench / closed holder and traveler",
+        "author": "JL · sample receipt; MC · attached exercise",
+        "date": "2026-11-20",
+        "source": "Case traveler / toy-state attachment",
+        "record_id": "TR-17 / attachment T",
+        "status": "Sample/control record",
+        "annotation": "Handling record: solid conductive copper coupon; identified pad region retained. Store the labeled holder closed; record air exposure and every transfer. Do not touch the analyzed face or add a conductive coating that would obscure the surface. The toy-state exercise is a separate attached sheet, not a measurement of copper KLL. No physical specimen needs to be opened in the game.",
+        "legacy_title": "Energy and sample traveler",
+        "archive": "data/case.json / clues / 7 / 3"
+      }
+    ],
+    "6": [
+      {
+        "title": "Geometry whiteboard",
+        "kind": "whiteboard",
+        "prop_label": "Collection geometry sketch",
+        "location": "Instrument-room dry desk / small whiteboard",
+        "author": "MC · geometry discussion",
+        "date": "2026-11-20",
+        "source": "Student schematic; see R2",
+        "record_id": "GEOM-06 / board transcript",
+        "status": "Discussion sketch",
+        "annotation": "Board annotation: θ is measured from the surface normal. The sketch is not to scale. Check this convention before using any cosine.",
+        "legacy_title": "Escape-path geometry",
+        "archive": "data/case.json / clues / 6 / 1"
+      },
+      {
+        "title": "Derivation notebook",
+        "kind": "notebook",
+        "prop_label": "Notebook VH-03 · p. 34",
+        "location": "Calculation desk / bound notebook with numbered page",
+        "author": "MC · derivation",
+        "date": "2026-11-20",
+        "source": "Straight-line model; see R2",
+        "record_id": "VH-03 / p. 34",
+        "status": "Student calculations",
+        "annotation": "Notebook annotation: P(z) describes one specified origin depth; F(D) describes the cumulative detected contribution. Normalize before integrating. Do not label the mean depth as D95.",
+        "legacy_title": "Information-depth derivation",
+        "archive": "data/case.json / clues / 6 / 2"
+      },
+      {
+        "title": "Transport paper & memo",
+        "kind": "paper",
+        "prop_label": "Annotated transport paper",
+        "location": "Literature tray / article reading copy and memo",
+        "author": "NP · paper discussion",
+        "date": "2026-11-20",
+        "source": "R2, R3 · source references in Science",
+        "record_id": "READ-06 / transport memo",
+        "status": "Literature/review notes",
+        "annotation": "Reading annotation: This is an original student summary, not a reproduced journal page. IMFP and EAL refer to different transport quantities. The article does not supply a certified Cu-film λ=1.60 nm for this case.",
+        "legacy_title": "Transport limitations",
+        "archive": "data/case.json / clues / 6 / 3"
+      }
+    ],
+    "5": [
+      {
+        "title": "Calibration binder",
+        "kind": "binder",
+        "prop_label": "Analyzer calibration binder",
+        "location": "Instrument desk / tabbed calibration records",
+        "author": "JL · calibration record",
+        "date": "2026-11-20",
+        "source": "Synthetic standards and R1 marker summary",
+        "record_id": "CAL-05 / two-point extract",
+        "status": "Calibration record",
+        "annotation": "Record fields: standards 500 and 1500 eV; displayed energies 512 and 1524 eV; displayed and true units are eV. Preserve the export and the correction separately. The marker list is a reference aid, not a unique chemical-state assignment.",
+        "legacy_title": "Energy and reference library",
+        "archive": "data/case.json / clues / 5 / 1"
+      },
+      {
+        "title": "Resolution printout",
+        "kind": "printout",
+        "prop_label": "Energy-width check sheet",
+        "location": "Printer-output tray / dated analysis printout",
+        "author": "MC · resolution worksheet",
+        "date": "2026-11-20",
+        "source": "Independent Gaussian teaching test",
+        "record_id": "WIDTH-05 / printed analysis",
+        "status": "Printed data/checks",
+        "annotation": "Pencil annotation: Report intrinsic, instrumental and total widths separately. This test uses equal Gaussian I(E) peaks; it is not a fit to the derivative AES survey.",
+        "legacy_title": "Resolution ledger",
+        "archive": "data/case.json / clues / 5 / 2"
+      },
+      {
+        "title": "Run log & spectra",
+        "kind": "clipboard",
+        "prop_label": "Beam-series run log",
+        "location": "Console side shelf / clipboard and spectrum printout",
+        "author": "JL · run log; MC · response calculation",
+        "date": "2026-11-20",
+        "source": "Synthetic two-beam acquisition / matched factors",
+        "record_id": "RUN-05 / 3000–3500 eV pair",
+        "status": "Run/procedure record",
+        "annotation": "Run-log fields: primary settings 3000 and 3500 eV; same specimen and region; calibrated kinetic-energy comparison. Keep the original amplitudes and supplied response factors. Matching the sample and collection is part of the comparison, not a reason to assume homogeneous bulk composition.",
+        "legacy_title": "Response and beam dependence",
+        "archive": "data/case.json / clues / 5 / 3"
+      }
+    ],
+    "4": [
+      {
+        "title": "Probe-check clipboard",
+        "kind": "clipboard",
+        "prop_label": "Probe check / stripe target",
+        "location": "Imaging bench / procedure clipboard and target card",
+        "author": "JL · resolution check",
+        "date": "2026-11-20",
+        "source": "Synthetic 50 nm stripe and Gaussian response",
+        "record_id": "PROBE-04 / acceptance worksheet",
+        "status": "Run/procedure record",
+        "annotation": "Procedure note: Check each available FWHM against the same center-response criterion before requesting a map. Passing this one reference-target criterion is not a universal resolution certificate.",
+        "legacy_title": "Spatial acquisition card",
+        "archive": "data/case.json / clues / 4 / 1"
+      },
+      {
+        "title": "Map printout & index",
+        "kind": "printout",
+        "prop_label": "Map export / tile index",
+        "location": "Map-review desk / coordinate-indexed printout",
+        "author": "MC · map export review",
+        "date": "2026-11-20",
+        "source": "Synthetic raw-count table in case bundle",
+        "record_id": "MAP-04 / ten unequal tiles",
+        "status": "Printed data/checks",
+        "annotation": "Printout key: retain tile identifiers, exposure units and tile areas together. The computer holds the acquisition interface; this hard copy is the indexed review copy. Divide counts by exposure before classifying, then weight the classification by area.",
+        "legacy_title": "Map export key",
+        "archive": "data/case.json / clues / 4 / 2"
+      },
+      {
+        "title": "Counting notebook",
+        "kind": "notebook",
+        "prop_label": "Counting and dose notebook",
+        "location": "Dry calculation desk / bound analysis notebook",
+        "author": "NP · counting estimate",
+        "date": "2026-11-20",
+        "source": "Specified known-background Poisson model",
+        "record_id": "VH-03 / p. 41",
+        "status": "Student calculations",
+        "annotation": "Notebook annotation: The 20 counts/s net signal and 80 counts/s background are expectations. A known expected background is subtracted without additional estimation variance only in this simplified exercise. List dose and drift concerns beside the dwell calculation.",
+        "legacy_title": "Counts and dose audit",
+        "archive": "data/case.json / clues / 4 / 3"
+      }
+    ],
+    "3": [
+      {
+        "title": "Film-model notebook",
+        "kind": "notebook",
+        "prop_label": "Notebook VH-03 · p. 45",
+        "location": "Modeling desk / bound notebook and ruler",
+        "author": "MC · model derivation",
+        "date": "2026-11-20",
+        "source": "Map coverage and baseline ratio from same pad",
+        "record_id": "VH-03 / p. 45",
+        "status": "Student calculations",
+        "annotation": "Cross-reference: floor-4 MAP-04 supplies coverage; the baseline belongs to the pre-change region. A fit is an interpretation. Keep the observation separate from the assumed geometry.",
+        "legacy_title": "Model ledger",
+        "archive": "data/case.json / clues / 3 / 1"
+      },
+      {
+        "title": "Follow-up request form",
+        "kind": "clipboard",
+        "prop_label": "Two-scan request sheet",
+        "location": "Shared-instrument planning desk / request clipboard",
+        "author": "MC · requested plan; JL · slot allocation",
+        "date": "2026-11-20",
+        "source": "Case follow-up budget and geometry constraints",
+        "record_id": "PLAN-03 / two independent settings",
+        "status": "Run/procedure record",
+        "annotation": "Request form note: specify EAL channel and emission angle for each slot, the purpose of each scan, and which competing predictions separate. Two slots are a game/session budget, not a universal AES limitation. No measurement has been made merely because it is written on the request.",
+        "legacy_title": "Acquisition contract",
+        "archive": "data/case.json / clues / 3 / 2"
+      },
+      {
+        "title": "Group-meeting markup",
+        "kind": "paper",
+        "prop_label": "Marked-up group-meeting figure",
+        "location": "Discussion table / annotated figure and model memo",
+        "author": "NP · internal critique",
+        "date": "2026-11-20",
+        "source": "Uniform competitor fitted to the same baseline",
+        "record_id": "REVIEW-03 / model comparison",
+        "status": "Literature/review notes",
+        "annotation": "Red-pen comment: The alternate morphology deserves a fair fit to the SAME baseline. Report the signed discrepancy for the last actual follow-up. A marked-up figure is a review aid, not a new independent experiment.",
+        "legacy_title": "Independent audit",
+        "archive": "data/case.json / clues / 3 / 3"
+      }
+    ],
+    "2": [
+      {
+        "title": "Matched-film control traveler",
+        "kind": "sample_tray",
+        "prop_label": "Matched-film control traveler",
+        "location": "Closed-holder staging desk / matched-film control traveler",
+        "author": "JL · region tracking; MC · paired analysis",
+        "date": "2026-11-24",
+        "source": "Case controls and transport model; see R4,R13",
+        "record_id": "CTRL-02 / matched films",
+        "status": "Sample/control record",
+        "annotation": "Physical original retained; attributed transcription is a synthetic teaching record.",
+        "legacy_title": "Paired sample traveler",
+        "archive": "data/case.json / clues / 2 / 1"
+      },
+      {
+        "title": "Dose-series prediction folder",
+        "kind": "folder",
+        "prop_label": "Dose-series prediction folder",
+        "location": "Analysis desk / dose audit and held-out prediction folder",
+        "author": "MC · prediction plan",
+        "date": "2026-11-24",
+        "source": "Case controls and transport model; see R4,R13",
+        "record_id": "DOSE-02 / limited repeat series",
+        "status": "Prediction/handoff record",
+        "annotation": "Physical original retained; attributed transcription is a synthetic teaching record.",
+        "legacy_title": "Prediction envelope",
+        "archive": "data/case.json / clues / 2 / 2"
+      },
+      {
+        "title": "Contamination evidence workbook",
+        "kind": "printout",
+        "prop_label": "Contamination evidence workbook",
+        "location": "Verification desk / printed contamination evidence workbook",
+        "author": "NP · numerical audit",
+        "date": "2026-11-24",
+        "source": "Case controls and transport model; see R4,R13",
+        "record_id": "AUDIT-02 / evidence review",
+        "status": "Printed data/checks",
+        "annotation": "Physical original retained; attributed transcription is a synthetic teaching record.",
+        "legacy_title": "Uncertainty workbook",
+        "archive": "data/case.json / clues / 2 / 3"
+      }
+    ],
+    "1": [
+      {
+        "title": "Follow-up analysis board",
+        "kind": "whiteboard",
+        "prop_label": "Follow-up analysis board",
+        "location": "Lobby dry noticeboard / targeted follow-up cards",
+        "author": "MC · facility comparison notes",
+        "date": "2026-11-24",
+        "source": "Linked AES evidence and complementary-method references R5,R10,R12",
+        "record_id": "TOOLS-01 / targeted confirmation",
+        "status": "Discussion sketch",
+        "annotation": "Physical original retained; attributed transcription is a synthetic teaching record.",
+        "legacy_title": "Facility capability board",
+        "archive": "data/case.json / clues / 1 / 1"
+      },
+      {
+        "title": "Contamination diagnosis draft",
+        "kind": "paper",
+        "prop_label": "Contamination diagnosis draft",
+        "location": "Office handoff table / marked-up diagnosis draft",
+        "author": "NP · internal review",
+        "date": "2026-11-24",
+        "source": "Linked AES evidence and complementary-method references R5,R10,R12",
+        "record_id": "DIAG-01 / hypothesis comparison",
+        "status": "Literature/review notes",
+        "annotation": "Physical original retained; attributed transcription is a synthetic teaching record.",
+        "legacy_title": "Red-pen report draft",
+        "archive": "data/case.json / clues / 1 / 2"
+      },
+      {
+        "title": "Final defect handoff folder",
+        "kind": "folder",
+        "prop_label": "Final defect handoff folder",
+        "location": "Lobby document tray / final defect handoff folder",
+        "author": "MC · handoff; JL · instrument record",
+        "date": "2026-11-24",
+        "source": "Linked AES evidence and complementary-method references R5,R10,R12",
+        "record_id": "FINAL-01 / defect handoff",
+        "status": "Prediction/handoff record",
+        "annotation": "Physical original retained; attributed transcription is a synthetic teaching record.",
+        "legacy_title": "Research handoff folder",
+        "archive": "data/case.json / clues / 1 / 3"
+      }
+    ]
+  },
+  "main_surfaces": {
+    "7": "whiteboard",
+    "6": "clipboard",
+    "5": "computer",
+    "4": "computer",
+    "3": "computer",
+    "2": "computer",
+    "1": "folder"
+  },
+  "lab_context": {
+    "note": "Fictional research-group records; all case data are synthetic. MC, JL and NP are fictional initials, not real USC personnel. Reading copies contain original student paraphrases with citations, not reproduced article text. Physical originals stay in place; the game notebook stores attributed transcriptions.",
+    "office_floors": [
+      7,
+      3,
+      1
+    ],
+    "case_id": "VH–Cu–17"
+  },
+  "scope_areas": [
+    "Physical principles",
+    "Quantitative interpretation",
+    "Performance limits",
+    "Validation and limitations",
+    "Competing techniques"
+  ],
+  "curriculum": {
+    "7": {
+      "primary": "Physical principles",
+      "question": "How are Auger electrons produced, and what sets their energy?",
+      "handoff": "Next: find which depths can contribute to this signal.",
+      "areas": {
+        "Physical principles": "Core ionization creates a hole. Nonradiative relaxation transfers energy to another electron. Use the supplied whole-state energy difference with one consistent reference:\n[img width=100%]res://assets/equations/emission.png[/img]\nCalculator: EK = Ei - Ef\n",
+        "Quantitative interpretation": "Infer a transition family and toy kinetic energy; do not treat these toy energies as measured copper binding energies.",
+        "Performance limits": "Excitation must be energetically possible; beam energy alone does not determine useful intensity, branching or damage.",
+        "Validation and limitations": "The toy states omit real multiplet structure and relaxation details. Compare the physical event, not just a peak number.",
+        "Competing techniques": "Conventional XPS measures directly photoemitted electrons after photon absorption; Auger relaxation can also create lines in an XPS spectrum. [R10,R11]"
+      }
+    },
+    "6": {
+      "primary": "Physical principles; quantitative interpretation",
+      "question": "What surface depths contribute to the AES signal?",
+      "handoff": "Next: use the surface-weighted signal to interpret the spectrum.",
+      "areas": {
+        "Physical principles": "For straight escape paths, no-inelastic-loss survival follows the equation below. z is normal depth, lambda is IMFP, and theta is measured from the surface normal. Use consistent lengths and degree mode:\n[img width=100%]res://assets/equations/survival.png[/img]\nCalculator: P = exp(-z / (lambda * cos(theta)))\n",
+        "Quantitative interpretation": "Integrate the normalized depth distribution to obtain D95. In this model 5% of the contribution remains deeper than D95.",
+        "Performance limits": "Increasing the angle from normal reduces the normal depth sampled; this is depth sensitivity, not better lateral resolution.",
+        "Validation and limitations": "A rough surface has a distribution of local normals. One nominal cosθ cannot generally describe it; revisit morphology, angular acceptance and transport.",
+        "Competing techniques": "AES and XPS are electron-escape-weighted surface probes. A bulk-weighted SEM-EDS measurement answers a different sampling-depth question. [R2,R3,R5]"
+      }
+    },
+    "5": {
+      "primary": "Performance limits; quantitative interpretation",
+      "question": "Which features are real, and can the instrument separate them?",
+      "handoff": "Next: map the supported signals at a usable spatial resolution.",
+      "areas": {
+        "Physical principles": "Calibrate displayed energies with a scale factor g and offset b. This corrects positions. Independently, Gaussian variances add for the separate broadening exercise:\n[img width=100%]res://assets/equations/calibrate.png[/img]\nCalculator: E_display = g * E_true + b\n\n[img width=100%]res://assets/equations/width.png[/img]\nCalculator: W_total = sqrt(W_intrinsic^2 + W_instrument^2)\n",
+        "Quantitative interpretation": "Use companion groups and matched response factors. Check g and b against a third standard excluded from the fit.",
+        "Performance limits": "Calibration error and peak broadening are separate. Counts, peak shape and background affect separation; the 1.5-FWHM rule is only the stated heuristic.",
+        "Validation and limitations": "The holdout standard tests affine consistency over the example range. Passing it does not establish every analyzer condition, element or line shape.",
+        "Competing techniques": "XPS adds photoelectron binding-energy and chemical-state evidence. AES can also have chemical-state sensitivity; elemental co-presence alone identifies no unique oxide. [R1,R5,R10]"
+      }
+    },
+    "4": {
+      "primary": "Performance limits",
+      "question": "Can the probe resolve the patches and collect enough counts?",
+      "handoff": "Next: use area coverage to constrain the film model.",
+      "areas": {
+        "Physical principles": "Convolve an ideal stripe with the Gaussian probe response. Independent Poisson counts determine counting variance.",
+        "Quantitative interpretation": "Normalize tile counts by exposure and weight by area. Compute the dwell needed for the declared SNR target.",
+        "Performance limits": "A separately measured equal-dwell background adds another background variance: net variance is S + 2B. If the expected background is known without a separate noisy estimate, it is S + B. Spatial blur and counting precision impose different limits.",
+        "Validation and limitations": "The counting model omits drift, dead time and damage. An SNR target is not a universal concentration detection limit or a false-positive probability.",
+        "Competing techniques": "Given this case’s instrument capabilities, AES resolves a small surface feature that its lab XPS cannot spatially isolate; SEM-EDS samples a different volume. [R1,R5]"
+      }
+    },
+    "3": {
+      "primary": "Quantitative interpretation",
+      "question": "What coverage and thickness fit all the measurements?",
+      "handoff": "Next: check the reconstruction against unused channels and controls.",
+      "areas": {
+        "Physical principles": "The patchy model is an area-weighted sum: uncovered surface contributes (1 - f), and covered area contributes its attenuated substrate signal. Use supplied EAL and the angle from normal:\n[img width=100%]res://assets/equations/patchy.png[/img]\nCalculator: R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))\n",
+        "Quantitative interpretation": "Combine independent coverage and multi-setting attenuation to infer f and thickness on covered patches. One baseline can fit two morphologies.",
+        "Performance limits": "Choose follow-ups that separate the stated hypotheses beyond the supplied discrepancy threshold; sensitivity can saturate in thick layers.",
+        "Validation and limitations": "The inference is conditional on fixed chemistry, appropriate EALs and negligible boundary mixing. More than one untested morphology may fit.",
+        "Competing techniques": "AES supplies composition-weighted attenuation evidence. Cross-sectional imaging/diffraction can test geometry and crystal structure that this attenuation fit cannot establish. [R3,R12]"
+      }
+    },
+    "2": {
+      "primary": "Validation and limitations",
+      "question": "Does the contamination signal survive reference and beam checks?",
+      "handoff": "Next: use the reviewed evidence to make the contamination diagnosis.",
+      "areas": {
+        "Physical principles": "The main case applies the patchy transport law to unused channels. The separate optional UNIFORM benchmark uses the inverted attenuation law below at normal emission, theta = 0, for independent-input uncertainty propagation. Do not substitute that uniform benchmark for the case’s patchy fit:\n[img width=100%]res://assets/equations/uniform_d.png[/img]\nCalculator: d = -EAL * cos(theta) * ln(R)\n",
+        "Quantitative interpretation": "Recover post-treatment coverage/thickness, predict withheld channels and quantify C excess with combined standard uncertainty.",
+        "Performance limits": "Finite measurement uncertainty and model discrepancy differ. More counts do not repair the wrong morphology or a bad EAL.",
+        "Validation and limitations": "Use matched-film and limited-dose controls; no resolved additional growth does not prove equivalence or exclude every beam effect. Oxygen presence does not identify a unique oxide.",
+        "Competing techniques": "Use complementary chemical-state, cross-sectional or structural data to investigate why the attenuation model fails; choose the method for the missing information. [R3,R4,R12]"
+      }
+    },
+    "1": {
+      "primary": "Competing techniques; defect diagnosis",
+      "question": "What contamination defect is supported, and what should be tested next?",
+      "handoff": "After approval: visit the front exit and clock out.",
+      "areas": {
+        "Physical principles": "Distinguish Auger relaxation, photoemission, electron-induced X-ray emission and transmitted-electron diffraction.",
+        "Quantitative interpretation": "Synthesize the C excess, map/angle evidence and fitted overlayer burden; transfer pre/post predictions to a common setting.",
+        "Performance limits": "Instrument, sample, spatial scale, depth, charging, preparation and dose determine whether a capability is useful.",
+        "Validation and limitations": "Elemental assignments and attenuation fits do not uniquely determine a compound, bulk composition, crystal lattice or causal failure mechanism.",
+        "Competing techniques": "Use complementary XPS/reference-supported molecular analysis for unresolved chemical identity, process blanks for source hypotheses, or TEM/diffraction for a separate structural question. [R5,R10,R12]"
+      }
+    }
+  },
+  "case_goal": {
+    "question": "Identify the copper film’s contaminant class, its location, and the defect supported by the evidence.",
+    "specimen": "VH–Cu–17 copper thin-film contact",
+    "scope": "Report what is supported. Exact molecule, source and sole electrical cause may need more tests."
+  },
+  "diagnostic_measurements": {
+    "normalization": "Dimensionless matched family signal, calibrated to its own line/reference; not atomic fraction. Same acquisition and response normalization within each compared row.",
+    "rows": [
+      [
+        "C reference film",
+        "0.0400",
+        "0.0100",
+        "Matched low-carbon reference film"
+      ],
+      [
+        "C suspect, first low-dose scan",
+        "0.6053",
+        "0.0100",
+        "Fresh region, before treatment"
+      ],
+      [
+        "C suspect, later repeat",
+        "0.6120",
+        "0.0100",
+        "Same region after the stated short repeat series"
+      ],
+      [
+        "C suspect, after treatment",
+        "0.1264",
+        "0.0100",
+        "Matched region/reference, as modeled on this floor"
+      ],
+      [
+        "O reference film",
+        "0.230",
+        "0.020",
+        "Oxygen-bearing surface background/reference"
+      ],
+      [
+        "O suspect film",
+        "0.240",
+        "0.020",
+        "Same O response normalization as O reference"
+      ]
+    ],
+    "threshold": "Use independent standard uncertainties and the declared |difference|>3u_combined rule. A failure to exceed 3u is not proof of equivalence or absence of damage. The within-line repeats assume negligible shared calibration uncertainty for this exercise."
+  },
+  "equations": {
+    "emission": {
+      "latex": "E_{\\mathrm{K}}=E_{\\mathrm{i}}-E_{\\mathrm{f}}",
+      "calculator": "EK = Ei - Ef",
+      "asset": "res://assets/equations/emission.png"
+    },
+    "branch": {
+      "latex": "P_{\\mathrm{Auger}}=1-P_{\\mathrm{radiative}}",
+      "calculator": "P_Auger = 1 - P_radiative",
+      "asset": "res://assets/equations/branch.png"
+    },
+    "path": {
+      "latex": "\\ell=\\frac{z}{\\cos\\theta}",
+      "calculator": "path = z / cos(theta)",
+      "asset": "res://assets/equations/path.png"
+    },
+    "survival": {
+      "latex": "P(z,\\theta)=\\exp\\!\\left(-\\frac{z}{\\lambda\\cos\\theta}\\right)",
+      "calculator": "P = exp(-z / (lambda * cos(theta)))",
+      "asset": "res://assets/equations/survival.png"
+    },
+    "density": {
+      "latex": "p(z)=\\frac{1}{\\lambda\\cos\\theta}\\exp\\!\\left(-\\frac{z}{\\lambda\\cos\\theta}\\right)",
+      "calculator": "p(z) = exp(-z / (lambda * cos(theta))) / (lambda * cos(theta))",
+      "asset": "res://assets/equations/density.png"
+    },
+    "cumulative": {
+      "latex": "F(D)=1-\\exp\\!\\left(-\\frac{D}{\\lambda\\cos\\theta}\\right)",
+      "calculator": "F(D) = 1 - exp(-D / (lambda * cos(theta)))",
+      "asset": "res://assets/equations/cumulative.png"
+    },
+    "depth95": {
+      "latex": "D_{95}=-\\lambda\\cos\\theta\\,\\ln(0.05)",
+      "calculator": "D95 = -lambda * cos(theta) * ln(0.05)",
+      "asset": "res://assets/equations/depth95.png"
+    },
+    "calibrate": {
+      "latex": "E_{\\mathrm{display}}=gE_{\\mathrm{true}}+b",
+      "calculator": "E_display = g * E_true + b",
+      "asset": "res://assets/equations/calibrate.png"
+    },
+    "gain": {
+      "latex": "g=\\frac{E_{\\mathrm{display,2}}-E_{\\mathrm{display,1}}}{E_{\\mathrm{true,2}}-E_{\\mathrm{true,1}}}",
+      "calculator": "g = (display2 - display1) / (true2 - true1)",
+      "asset": "res://assets/equations/gain.png"
+    },
+    "offset": {
+      "latex": "b=E_{\\mathrm{display,1}}-gE_{\\mathrm{true,1}}",
+      "calculator": "b = display1 - g * true1",
+      "asset": "res://assets/equations/offset.png"
+    },
+    "inverse": {
+      "latex": "E_{\\mathrm{true}}=\\frac{E_{\\mathrm{display}}-b}{g}",
+      "calculator": "E_true = (E_display - b) / g",
+      "asset": "res://assets/equations/inverse.png"
+    },
+    "response": {
+      "latex": "Q_j=\\frac{I_{\\mathrm{pp},j}}{S_j}",
+      "calculator": "Q = peak_to_peak_amplitude / sensitivity_factor",
+      "asset": "res://assets/equations/response.png"
+    },
+    "loss": {
+      "latex": "E_{\\mathrm{loss}}=E_{\\mathrm{beam}}-E_{\\mathrm{feature}}",
+      "calculator": "loss = beam_energy - corrected_feature_energy",
+      "asset": "res://assets/equations/loss.png"
+    },
+    "width": {
+      "latex": "W_{\\mathrm{total}}=\\sqrt{W_{\\mathrm{intrinsic}}^2+W_{\\mathrm{instrument}}^2}",
+      "calculator": "W_total = sqrt(W_intrinsic^2 + W_instrument^2)",
+      "asset": "res://assets/equations/width.png"
+    },
+    "resolution": {
+      "latex": "\\Delta E_{\\mathrm{peaks}}\\geq 1.5\\,W_{\\mathrm{total}}",
+      "calculator": "peak_separation >= 1.5 * W_total",
+      "asset": "res://assets/equations/resolution.png"
+    },
+    "rate": {
+      "latex": "r=\\frac{N}{T}",
+      "calculator": "count_rate = counts / exposure",
+      "asset": "res://assets/equations/rate.png"
+    },
+    "coverage": {
+      "latex": "f=\\frac{A_{\\mathrm{covered}}}{A_{\\mathrm{total}}}",
+      "calculator": "f = sum_of_covered_areas / sum_of_all_areas",
+      "asset": "res://assets/equations/coverage.png"
+    },
+    "counts": {
+      "latex": "S=r_{\\mathrm{s}}T,\\qquad B=r_{\\mathrm{b}}T",
+      "calculator": "S = signal_rate * dwell; B = background_rate * dwell",
+      "asset": "res://assets/equations/counts.png"
+    },
+    "snr": {
+      "latex": "\\mathrm{SNR}=\\frac{S}{\\sqrt{S+B}}",
+      "calculator": "SNR = S / sqrt(S + B)",
+      "asset": "res://assets/equations/snr.png"
+    },
+    "dwell": {
+      "latex": "T=\\frac{\\mathrm{SNR}_{\\mathrm{target}}^2(r_{\\mathrm{s}}+r_{\\mathrm{b}})}{r_{\\mathrm{s}}^2}",
+      "calculator": "dwell = target_SNR^2 * (signal_rate + background_rate) / signal_rate^2",
+      "asset": "res://assets/equations/dwell.png"
+    },
+    "snr_est": {
+      "latex": "\\mathrm{SNR}=\\frac{r_{\\mathrm{s}}\\sqrt{T}}{\\sqrt{r_{\\mathrm{s}}+2r_{\\mathrm{b}}}}",
+      "calculator": "SNR = signal_rate * sqrt(dwell) / sqrt(signal_rate + 2 * background_rate)",
+      "asset": "res://assets/equations/snr_est.png"
+    },
+    "dwell_est": {
+      "latex": "T=\\frac{\\mathrm{SNR}_{\\mathrm{target}}^2(r_{\\mathrm{s}}+2r_{\\mathrm{b}})}{r_{\\mathrm{s}}^2}",
+      "calculator": "dwell_per_scan = target_SNR^2 * (signal_rate + 2 * background_rate) / signal_rate^2",
+      "asset": "res://assets/equations/dwell_est.png"
+    },
+    "uniform": {
+      "latex": "R_{\\mathrm{uniform}}=\\exp\\!\\left(-\\frac{d}{\\Lambda\\cos\\theta}\\right)",
+      "calculator": "R_uniform = exp(-d / (EAL * cos(theta)))",
+      "asset": "res://assets/equations/uniform.png"
+    },
+    "patchy": {
+      "latex": "R_{\\mathrm{patchy}}=(1-f)+f\\exp\\!\\left(-\\frac{t}{\\Lambda\\cos\\theta}\\right)",
+      "calculator": "R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))",
+      "asset": "res://assets/equations/patchy.png"
+    },
+    "uniform_d": {
+      "latex": "d=-\\Lambda\\cos\\theta\\,\\ln R",
+      "calculator": "d = -EAL * cos(theta) * ln(R)",
+      "asset": "res://assets/equations/uniform_d.png"
+    },
+    "gap": {
+      "latex": "G=100\\left(R_{\\mathrm{observed}}-R_{\\mathrm{uniform}}\\right)",
+      "calculator": "gap_pp = 100 * (observed_ratio - uniform_prediction)",
+      "asset": "res://assets/equations/gap.png"
+    },
+    "carbon": {
+      "latex": "I_{\\mathrm{C}}=f\\left[1-\\exp\\!\\left(-\\frac{t}{1.20\\,\\mathrm{nm}}\\right)\\right]",
+      "calculator": "I_C = f * (1 - exp(-t_nm / 1.20))",
+      "asset": "res://assets/equations/carbon.png"
+    },
+    "difference": {
+      "latex": "\\Delta=x_{\\mathrm{suspect}}-x_{\\mathrm{reference}}",
+      "calculator": "difference = suspect_response - reference_response",
+      "asset": "res://assets/equations/difference.png"
+    },
+    "uncertainty": {
+      "latex": "u_{\\Delta}=\\sqrt{u_1^2+u_2^2}",
+      "calculator": "u_difference = sqrt(u1^2 + u2^2)",
+      "asset": "res://assets/equations/uncertainty.png"
+    },
+    "decision": {
+      "latex": "|\\Delta|>3u_{\\Delta}",
+      "calculator": "abs(difference) > 3 * combined_standard_uncertainty",
+      "asset": "res://assets/equations/decision.png"
+    },
+    "resistance": {
+      "latex": "\\Delta R_{\\mathrm{adj}}=\\Delta R_{\\mathrm{treated}}-\\Delta R_{\\mathrm{control}}",
+      "calculator": "adjusted_change = (treated_after - treated_before) - (control_after - control_before)",
+      "asset": "res://assets/equations/resistance.png"
+    },
+    "percent": {
+      "latex": "I_{\\mathrm{Cu}}(\\%)=100\\,R_{\\mathrm{patchy}}",
+      "calculator": "Cu_percent = 100 * patchy_ratio",
+      "asset": "res://assets/equations/percent.png"
+    },
+    "change": {
+      "latex": "\\Delta I_{\\mathrm{Cu}}(\\mathrm{pp})=100(R_{\\mathrm{post}}-R_{\\mathrm{pre}})",
+      "calculator": "change_pp = 100 * (post_ratio - pre_ratio)",
+      "asset": "res://assets/equations/change.png"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+VIVIAN HALL AFTER HOURS — GITHUB PROJECT PACKAGE
+
+Repository suggestion: vivian-hall-aes
+Game version: 4.8.1
+
+For the complete Windows upload instructions, open docs/GITHUB_SETUP.md.
+The suggested workflow creates a new repository in GitHub Desktop, copies this
+folder's contents into it, commits the files and publishes the repository.
+
+To play, import this folder's project.godot in Godot and press F5.
+Keep project.godot beside scripts, scenes, data and assets.
+The package includes scripts/diagnosis_rules.gd.
+
+The repository README explains the game and its controls.

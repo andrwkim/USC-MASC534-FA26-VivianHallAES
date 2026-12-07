@@ -1,0 +1,350 @@
+{
+  "7": [
+    {
+      "number": 1,
+      "title": "Auger mechanism and transition",
+      "fields": [
+        "process",
+        "transition"
+      ],
+      "clue": "Use the Annotated AES handbook and the KLL sketch in the Bound lab notebook. Name the initial vacancy first, then the filling shell, then the shell that loses the emitted electron. Explain which relaxation transfers energy to that last electron."
+    },
+    {
+      "number": 2,
+      "title": "Electron energy and ionization threshold",
+      "fields": [
+        "kinetic",
+        "threshold"
+      ],
+      "clue": "The Sample traveler attachment lists whole-state energies on one reference. Subtract the final two-hole-state energy from the initial core-hole-state energy. The threshold to create the first vacancy is a separate supplied value. F2 has the Whole-state Auger energy tool."
+    },
+    {
+      "number": 3,
+      "title": "Auger branching probability",
+      "fields": [
+        "yield"
+      ],
+      "clue": "The handbook's simplified model allows only two decay channels. Their probabilities add to 1. Subtract the radiative probability from 1 and enter an Auger fraction between 0 and 1."
+    },
+    {
+      "number": 4,
+      "title": "Changing the primary beam energy",
+      "fields": [
+        "beam_change"
+      ],
+      "clue": "Return to the same initial and final states in the transition sketch. Ask whether raising an already sufficient incident energy changes the energy difference between those states."
+    },
+    {
+      "number": 5,
+      "title": "Compare with direct XPS photoemission",
+      "fields": [
+        "scope_event"
+      ],
+      "clue": "Identify the first interaction in XPS. A photon can eject an electron directly. Then ask what the resulting vacancy can do during relaxation. The original emitted photoelectron and a later Auger electron are separate events."
+    }
+  ],
+  "6": [
+    {
+      "number": 1,
+      "title": "Escape probability at two angles",
+      "fields": [
+        "p_normal",
+        "p_60"
+      ],
+      "clue": "The Geometry whiteboard measures theta from the surface normal. Use P=exp(-z/(lambda*cos(theta))) with the complete denominator in parentheses. At 60 degrees the cosine is 0.5. Enter fractions. F2's no-inelastic-loss tool uses degrees."
+    },
+    {
+      "number": 2,
+      "title": "The 95% information depth",
+      "fields": [
+        "d95_normal",
+        "d95_60"
+      ],
+      "clue": "The Derivation notebook adds the detected contributions from all depths. Set the fraction remaining below D to 0.05, giving D95=-lambda*cos(theta)*ln(0.05). Use the natural logarithm and report nanometers."
+    },
+    {
+      "number": 3,
+      "title": "Surface sensitivity",
+      "fields": [
+        "sensitivity"
+      ],
+      "clue": "Sketch the paths from one fixed depth at 0 and 60 degrees. The longer path suffers more inelastic losses. Decide which setting therefore suppresses the deeper material more strongly."
+    },
+    {
+      "number": 4,
+      "title": "Interpret the information depth",
+      "fields": [
+        "scope_depth"
+      ],
+      "clue": "A 95% contribution depth leaves a small contribution from deeper material. Read the Derivation notebook's distinction between a cumulative signal contribution and the escape probability for one chosen depth."
+    },
+    {
+      "number": 5,
+      "title": "Transport assumptions and roughness",
+      "fields": [
+        "lengths",
+        "scope_roughness"
+      ],
+      "clue": "The Transport paper & memo distinguishes inelastic-event spacing (IMFP) from an attenuation length used in a particular analysis (EAL). The Geometry whiteboard assumes one local surface normal. Consider how facets on a rough surface change that geometry."
+    }
+  ],
+  "5": [
+    {
+      "number": 1,
+      "title": "Calibration and independent check",
+      "fields": [
+        "gain",
+        "offset",
+        "scope_holdout",
+        "scope_calibration"
+      ],
+      "clue": "Use the Calibration binder. Fit displayed=g*true+b, so g=(display2-display1)/(true2-true1) and b=display1-g*true1. Keep full precision. Predict the unused standard's display, subtract prediction from its measured display, and compare the residual magnitude with 0.5 eV."
+    },
+    {
+      "number": 2,
+      "title": "Element assignments and companion features",
+      "fields": [
+        "el_C",
+        "el_O",
+        "el_Cu",
+        "el_Ni",
+        "el_Fe",
+        "el_Si",
+        "comp1",
+        "comp2"
+      ],
+      "clue": "Correct each measured energy with true=(displayed-b)/g, using unrounded calibration coefficients. Compare the stationary feature groups in Run log & spectra with the supplied elemental reference list. Support the strongest metal feature with two distinct companion lines. A reference outside the survey cannot establish that element's absence."
+    },
+    {
+      "number": 3,
+      "title": "The feature that follows the beam",
+      "fields": [
+        "moving",
+        "loss",
+        "slope"
+      ],
+      "clue": "Compare the calibrated feature at the two primary energies in Run log & spectra. Calculate beam energy minus feature energy for each run. Then divide the feature's energy shift by the primary beam's shift. Decide whether the feature follows the beam or remains at a characteristic transition energy."
+    },
+    {
+      "number": 4,
+      "title": "Sensitivity-corrected response ratio",
+      "fields": [
+        "response"
+      ],
+      "clue": "The Run log gives amplitudes and response factors. Calculate Q=amplitude/factor for each requested feature, then divide Q272 by Q920. Use the same convention for both features."
+    },
+    {
+      "number": 5,
+      "title": "Energy resolution",
+      "fields": [
+        "observed_width",
+        "resolved"
+      ],
+      "clue": "The Resolution printout assumes independent Gaussian broadening. Calculate Wtotal=sqrt(Wintrinsic^2+Winstrument^2). Compare the supplied 6 eV separation with 1.5*Wtotal using the unrounded width. Apply this exercise's declared criterion."
+    }
+  ],
+  "4": [
+    {
+      "number": 1,
+      "title": "Acquire a usable map",
+      "fields": [],
+      "clue": "Read the Probe-check clipboard. Preview each probe's response to the 50 nm stripe and choose one with at least 90% center response. Acquire the map after selecting a passing probe. A smaller probe averages less surrounding material into the stripe."
+    },
+    {
+      "number": 2,
+      "title": "Classify mapped tiles",
+      "fields": [
+        "cell_0",
+        "cell_1",
+        "cell_2",
+        "cell_3",
+        "cell_4",
+        "cell_5",
+        "cell_6",
+        "cell_7",
+        "cell_8",
+        "cell_9"
+      ],
+      "clue": "Use Map printout & index. Divide each tile's Cu and C counts by its own exposure time. Divide its Cu rate by the 1000 counts/s reference. Mark a tile only when normalized Cu is below 0.40 AND its C rate exceeds 25 counts/s."
+    },
+    {
+      "number": 3,
+      "title": "Area-weighted coverage",
+      "fields": [
+        "covered_area",
+        "total_area",
+        "fraction",
+        "meaning"
+      ],
+      "clue": "Keep tile IDs and areas together in Map printout & index. Add the areas of the covered tiles, add all sampled areas, then divide. Unequal tiles require area weighting. Interpret the result as a geometric surface-area fraction."
+    },
+    {
+      "number": 4,
+      "title": "Counting precision and acquisition time",
+      "fields": [
+        "snr",
+        "dwell",
+        "scope_background_dwell"
+      ],
+      "clue": "Use the Counting notebook. For known background, SNR=S/sqrt(S+B). For rates, target dwell is target_SNR^2*(rs+rb)/rs^2. An independent equal-dwell background adds a second rb variance term. The second protocol asks for time in EACH scan."
+    },
+    {
+      "number": 5,
+      "title": "Practical limits and detection claims",
+      "fields": [
+        "dose_limit",
+        "scope_detection"
+      ],
+      "clue": "The Counting notebook separates statistical precision from material-specific detectability. Increasing exposure may increase beam damage, drift and acquisition time. Decide what the supplied Poisson/background calculation alone establishes."
+    }
+  ],
+  "3": [
+    {
+      "number": 1,
+      "title": "Plan and acquire two follow-ups",
+      "fields": [],
+      "clue": "Read the Follow-up request form. Acquire two independent settings using both supplied EALs, with at least one angle of 45 degrees or more. Avoid the baseline setting. Compare predictions to choose settings that separate the patchy and baseline-fitted uniform models."
+    },
+    {
+      "number": 2,
+      "title": "Reconstruct the pre-treatment surface",
+      "fields": [
+        "model",
+        "f",
+        "t"
+      ],
+      "clue": "The Film-model notebook links the map to the baseline. Use mapped coverage f and R=(1-f)+f*exp(-t/(Lambda*cos(theta))). Rearrange to t=-Lambda*cos(theta)*ln((R-(1-f))/f). Check the same f,t against every acquired reading."
+    },
+    {
+      "number": 3,
+      "title": "Audit the uniform competitor",
+      "fields": [
+        "uniform",
+        "gap"
+      ],
+      "clue": "The Group-meeting markup fits the uniform competitor to the same baseline: d=-Lambda*ln(Rbaseline) at normal emission. Keep d unrounded, predict the LAST follow-up, and calculate 100*(observed ratio-uniform ratio). That last answer is in percentage points and depends on your scan order."
+    },
+    {
+      "number": 4,
+      "title": "Test limiting cases",
+      "fields": [
+        "limit_uncovered",
+        "limit_zero",
+        "limit_uniform"
+      ],
+      "clue": "Use R=(1-f)+f*exp(-t/(Lambda*cos(theta))). Substitute the requested limit before calculating. At zero coverage the bare contribution remains. At zero thickness there is no overlayer attenuation. Full coverage removes the bare contribution."
+    },
+    {
+      "number": 5,
+      "title": "State what the model establishes",
+      "fields": [
+        "scope_identifiability"
+      ],
+      "clue": "The Group-meeting markup asks you to compare the tested models fairly. A fit supported by several settings still relies on assumed transport lengths and geometry. Consider whether it uniquely determines every patch shape or a molecular identity."
+    }
+  ],
+  "2": [
+    {
+      "number": 1,
+      "title": "Post-treatment reconstruction and prediction",
+      "fields": [
+        "f",
+        "t",
+        "cu",
+        "carbon"
+      ],
+      "clue": "Use the Matched-film control traveler with F2's two-angle patchy fit. Both angles share the same EAL. Fit f,t to those measurements, then use them unchanged for the withheld Cu setting and carbon prediction. Cu is requested as percent; carbon is a fraction."
+    },
+    {
+      "number": 2,
+      "title": "Carbon excess and uncertainty",
+      "fields": [
+        "workup_excess",
+        "scope_excess_u"
+      ],
+      "clue": "In the Contamination evidence workbook, subtract the low-carbon reference from the FIRST low-dose suspect C reading. Combine independent standard uncertainties as sqrt(u1^2+u2^2). Keep the unrounded uncertainty when making the 3u comparison."
+    },
+    {
+      "number": 3,
+      "title": "Dose-series and oxygen interpretation",
+      "fields": [
+        "scope_dose_check",
+        "workup_oxygen"
+      ],
+      "clue": "Use the Dose-series prediction folder and the workbook. Compare the repeat-minus-first C change with its 3u threshold. Separately compare suspect-minus-reference O with its threshold. A small difference can be unresolved while the element is detected in both samples."
+    },
+    {
+      "number": 4,
+      "title": "Control-adjusted resistance change",
+      "fields": [
+        "electrical"
+      ],
+      "clue": "The Matched-film control traveler provides both pads' before and after readings. Calculate (treated after-treated before)-(control after-control before). Preserve the sign and report ohms."
+    },
+    {
+      "number": 5,
+      "title": "Validate the interpretation",
+      "fields": [
+        "interpretation",
+        "control",
+        "validation_kind"
+      ],
+      "clue": "Read the evidence workbook's distinction between checking a mathematical implementation and testing a physical explanation. Consider whether surface improvement and electrical improvement alone establish a unique cause. Choose follow-ups that compare treatment with sham controls across replicated specimens."
+    }
+  ],
+  "1": [
+    {
+      "number": 1,
+      "title": "Audit the report's claims",
+      "fields": [
+        "claim0",
+        "claim1",
+        "claim2",
+        "claim3",
+        "claim4",
+        "claim5"
+      ],
+      "clue": "Review the Contamination diagnosis draft. Trace each claim to calibration, mapping, angular measurements or controls. Distinguish surface area from atomic fraction, elemental detection from a unique compound, and correlated changes from a proven sole cause."
+    },
+    {
+      "number": 2,
+      "title": "Predict at a common new setting",
+      "fields": [
+        "pre",
+        "change"
+      ],
+      "clue": "Use the accepted PRE and POST f,t values in the same patchy equation at Lambda=1.00 nm and 45 degrees. Multiply each ratio by 100. Enter PRE, then POST minus PRE in percentage points. Keep intermediate values unrounded."
+    },
+    {
+      "number": 3,
+      "title": "Select complementary methods",
+      "fields": [
+        "tool_map",
+        "tool_states",
+        "tool_micro",
+        "claim_scope",
+        "scope_structure",
+        "scope_preparation"
+      ],
+      "clue": "The Follow-up analysis board lists capabilities for the supplied tasks. Match lateral scale, bonding-state information, larger-particle morphology, and buried local crystallinity to the method. A cross-section requires preparation and samples a limited region."
+    },
+    {
+      "number": 4,
+      "title": "Identify contamination class and location",
+      "fields": [
+        "diagnosis_class",
+        "diagnosis_location"
+      ],
+      "clue": "Combine the unexpected carbon excess, carbon-positive/copper-attenuated map regions and angular reconstruction. Ask which contamination class and position explain all three. Use the evidence's demonstrated level of specificity."
+    },
+    {
+      "number": 5,
+      "title": "Bound the diagnosis and plan confirmation",
+      "fields": [
+        "diagnosis_confidence",
+        "diagnosis_next"
+      ],
+      "clue": "The final handoff record separates supported class/distribution from exact molecule and process source. Choose reference-supported chemical tests and process/electrical controls to address those remaining questions."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+test,independent,expected,absolute_error,tolerance,unit
+Equal-dwell estimated-background SNR at 1s,1.490711984999856,1.4907119849998598,3.774758283725532e-15,1e-07,dimensionless
+Dwell in each acquisition for SNR5,11.250000000000053,11.25,5.3290705182007514e-14,1e-07,s
+Uniform same-EAL 60-degree prediction,0.25000000000000056,0.25,5.551115123125783e-16,1e-07,ratio
+Independent calibration holdout display residual,0.39999999999997726,0.4,2.275957200481571e-14,1e-07,eV
+Uniform-model residual in declared standard-u units,9.999999999999941,10,5.861977570020827e-14,1e-07,dimensionless

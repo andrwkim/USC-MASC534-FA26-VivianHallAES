@@ -1,0 +1,500 @@
+[gd_scene load_steps=34 format=3]
+
+[ext_resource type="Script" path="res://scripts/elevator.gd" id="Controller"]
+
+[sub_resource type="StandardMaterial3D" id="Lift1"]
+albedo_color = Color(0.72, 0.77, 0.79, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift2"]
+size = Vector3(3.2, 0.16, 3.8)
+material = SubResource("Lift1")
+
+[sub_resource type="BoxShape3D" id="Lift3"]
+size = Vector3(3.2, 0.16, 3.8)
+
+[sub_resource type="StandardMaterial3D" id="Lift4"]
+albedo_color = Color(0.98, 0.97, 0.89, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift5"]
+size = Vector3(3.2, 0.12, 3.8)
+material = SubResource("Lift4")
+
+[sub_resource type="BoxShape3D" id="Lift6"]
+size = Vector3(3.2, 0.12, 3.8)
+
+[sub_resource type="StandardMaterial3D" id="Lift7"]
+albedo_color = Color(0.91, 0.94, 0.92, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift8"]
+size = Vector3(0.16, 3.3, 3.8)
+material = SubResource("Lift7")
+
+[sub_resource type="BoxShape3D" id="Lift9"]
+size = Vector3(0.16, 3.3, 3.8)
+
+[sub_resource type="StandardMaterial3D" id="Lift10"]
+albedo_color = Color(0.58, 0.76, 0.78, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift11"]
+size = Vector3(3.2, 3.3, 0.16)
+material = SubResource("Lift10")
+
+[sub_resource type="BoxShape3D" id="Lift12"]
+size = Vector3(3.2, 3.3, 0.16)
+
+[sub_resource type="StandardMaterial3D" id="Lift13"]
+albedo_color = Color(0.32, 0.42, 0.46, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift14"]
+size = Vector3(2.7, 0.07, 0.09)
+material = SubResource("Lift13")
+
+[sub_resource type="BoxMesh" id="Lift15"]
+size = Vector3(0.07, 0.07, 2.8)
+material = SubResource("Lift13")
+
+[sub_resource type="StandardMaterial3D" id="Lift16"]
+albedo_color = Color(0.34, 0.46, 0.50, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift17"]
+size = Vector3(2.12, 0.6, 0.22)
+material = SubResource("Lift16")
+
+[sub_resource type="BoxShape3D" id="Lift18"]
+size = Vector3(2.12, 0.6, 0.22)
+
+[sub_resource type="BoxMesh" id="Lift19"]
+size = Vector3(0.12, 2.8, 0.24)
+material = SubResource("Lift16")
+
+[sub_resource type="BoxShape3D" id="Lift20"]
+size = Vector3(0.12, 2.8, 0.24)
+
+[sub_resource type="StandardMaterial3D" id="Lift21"]
+albedo_color = Color(0.95, 0.76, 0.27, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift22"]
+size = Vector3(2.0, 0.01, 0.36)
+material = SubResource("Lift21")
+
+[sub_resource type="StandardMaterial3D" id="Lift23"]
+albedo_color = Color(0.61, 0.68, 0.71, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift24"]
+size = Vector3(1.025, 2.72, 0.09)
+material = SubResource("Lift23")
+
+[sub_resource type="BoxShape3D" id="Lift25"]
+size = Vector3(1.025, 2.72, 0.09)
+
+[sub_resource type="StandardMaterial3D" id="Lift26"]
+albedo_color = Color(0.85, 0.91, 0.92, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift27"]
+size = Vector3(0.06, 2.55, 0.015)
+material = SubResource("Lift26")
+
+[sub_resource type="StandardMaterial3D" id="Lift28"]
+albedo_color = Color(0.21, 0.31, 0.35, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift29"]
+size = Vector3(0.06, 2.2, 1.25)
+material = SubResource("Lift28")
+
+[sub_resource type="StandardMaterial3D" id="Lift30"]
+albedo_color = Color(0.55, 0.61, 0.63, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="Lift31"]
+size = Vector3(0.08, 0.25, 0.29)
+material = SubResource("Lift30")
+
+[sub_resource type="BoxShape3D" id="Lift32"]
+size = Vector3(0.14, 0.29, 0.34)
+
+[node name="Elevator" type="Node3D"]
+script = ExtResource("Controller")
+
+[node name="CabinFloor" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.08, 1.8)
+mesh = SubResource("Lift2")
+
+[node name="CabinFloorBody" type="StaticBody3D" parent="."]
+position = Vector3(0, -0.08, 1.8)
+
+[node name="Collision" type="CollisionShape3D" parent="CabinFloorBody"]
+shape = SubResource("Lift3")
+
+[node name="CabinCeiling" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3.35, 1.8)
+mesh = SubResource("Lift5")
+
+[node name="CabinCeilingBody" type="StaticBody3D" parent="."]
+position = Vector3(0, 3.35, 1.8)
+
+[node name="Collision" type="CollisionShape3D" parent="CabinCeilingBody"]
+shape = SubResource("Lift6")
+
+[node name="WestWall" type="MeshInstance3D" parent="."]
+position = Vector3(-1.6, 1.65, 1.8)
+mesh = SubResource("Lift8")
+
+[node name="WestWallBody" type="StaticBody3D" parent="."]
+position = Vector3(-1.6, 1.65, 1.8)
+
+[node name="Collision" type="CollisionShape3D" parent="WestWallBody"]
+shape = SubResource("Lift9")
+
+[node name="EastWall" type="MeshInstance3D" parent="."]
+position = Vector3(1.6, 1.65, 1.8)
+mesh = SubResource("Lift8")
+
+[node name="EastWallBody" type="StaticBody3D" parent="."]
+position = Vector3(1.6, 1.65, 1.8)
+
+[node name="Collision" type="CollisionShape3D" parent="EastWallBody"]
+shape = SubResource("Lift9")
+
+[node name="BackWall" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.65, 3.65)
+mesh = SubResource("Lift11")
+
+[node name="BackWallBody" type="StaticBody3D" parent="."]
+position = Vector3(0, 1.65, 3.65)
+
+[node name="Collision" type="CollisionShape3D" parent="BackWallBody"]
+shape = SubResource("Lift12")
+
+[node name="BackRail" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.95, 3.5)
+mesh = SubResource("Lift14")
+
+[node name="WestRail" type="MeshInstance3D" parent="."]
+position = Vector3(-1.45, 0.95, 1.9)
+mesh = SubResource("Lift15")
+
+[node name="DoorHeader" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3.05, 0.01)
+mesh = SubResource("Lift17")
+
+[node name="DoorHeaderBody" type="StaticBody3D" parent="."]
+position = Vector3(0, 3.05, 0.01)
+
+[node name="Collision" type="CollisionShape3D" parent="DoorHeaderBody"]
+shape = SubResource("Lift18")
+
+[node name="LeftJamb" type="MeshInstance3D" parent="."]
+position = Vector3(-1.06, 1.4, 0.02)
+mesh = SubResource("Lift19")
+
+[node name="LeftJambBody" type="StaticBody3D" parent="."]
+position = Vector3(-1.06, 1.4, 0.02)
+
+[node name="Collision" type="CollisionShape3D" parent="LeftJambBody"]
+shape = SubResource("Lift20")
+
+[node name="RightJamb" type="MeshInstance3D" parent="."]
+position = Vector3(1.06, 1.4, 0.02)
+mesh = SubResource("Lift19")
+
+[node name="RightJambBody" type="StaticBody3D" parent="."]
+position = Vector3(1.06, 1.4, 0.02)
+
+[node name="Collision" type="CollisionShape3D" parent="RightJambBody"]
+shape = SubResource("Lift20")
+
+[node name="Threshold" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.005, 0.02)
+mesh = SubResource("Lift22")
+
+[node name="DoorLeft" type="Node3D" parent="."]
+position = Vector3(-0.515, 0, 0)
+
+[node name="Panel" type="MeshInstance3D" parent="DoorLeft"]
+position = Vector3(0, 1.36, 0)
+mesh = SubResource("Lift24")
+
+[node name="PanelBody" type="StaticBody3D" parent="DoorLeft"]
+position = Vector3(0, 1.36, 0)
+
+[node name="Collision" type="CollisionShape3D" parent="DoorLeft/PanelBody"]
+shape = SubResource("Lift25")
+
+[node name="Stripe" type="MeshInstance3D" parent="DoorLeft"]
+position = Vector3(0, 1.36, -0.055)
+mesh = SubResource("Lift27")
+
+[node name="DoorRight" type="Node3D" parent="."]
+position = Vector3(0.515, 0, 0)
+
+[node name="Panel" type="MeshInstance3D" parent="DoorRight"]
+position = Vector3(0, 1.36, 0)
+mesh = SubResource("Lift24")
+
+[node name="PanelBody" type="StaticBody3D" parent="DoorRight"]
+position = Vector3(0, 1.36, 0)
+
+[node name="Collision" type="CollisionShape3D" parent="DoorRight/PanelBody"]
+shape = SubResource("Lift25")
+
+[node name="Stripe" type="MeshInstance3D" parent="DoorRight"]
+position = Vector3(0, 1.36, -0.055)
+mesh = SubResource("Lift27")
+
+[node name="EntranceSign" type="Label3D" parent="."]
+position = Vector3(0, 2.99, -0.13)
+rotation_degrees = Vector3(0, 180, 0)
+text = "ELEVATOR"
+font_size = 55
+pixel_size = 0.0018
+modulate = Color(0.98, 0.93, 0.71, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="FloorIndicator" type="Label3D" parent="."]
+position = Vector3(0, 2.82, 0.16)
+rotation_degrees = Vector3(0, 0, 0)
+text = "7"
+font_size = 68
+pixel_size = 0.0014
+modulate = Color(0.98, 0.95, 0.80, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="BackSign" type="Label3D" parent="."]
+position = Vector3(0, 2.35, 3.55)
+rotation_degrees = Vector3(0, 180, 0)
+text = "VIVIAN HALL\nRESEARCH FLOORS"
+font_size = 44
+pixel_size = 0.0014
+modulate = Color(0.08, 0.20, 0.26, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="ControlPlate" type="MeshInstance3D" parent="."]
+position = Vector3(1.49, 1.35, 1.85)
+mesh = SubResource("Lift29")
+
+[node name="PanelHeading" type="Label3D" parent="."]
+position = Vector3(1.445, 2.3, 1.85)
+rotation_degrees = Vector3(0, -90, 0)
+text = "FLOORS"
+font_size = 40
+pixel_size = 0.001
+modulate = Color(0.98, 0.95, 0.80, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="PanelInstructions" type="Label3D" parent="."]
+position = Vector3(1.44, 0.4, 1.85)
+rotation_degrees = Vector3(0, -90, 0)
+text = "Aim at a floor\nE or left click\nGreen: available"
+font_size = 27
+pixel_size = 0.0009
+modulate = Color(0.92, 0.96, 0.95, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="FloorButton7" type="Node3D" parent="."]
+position = Vector3(1.42, 1.98, 1.52)
+metadata/floor = 7
+
+[node name="Face" type="MeshInstance3D" parent="FloorButton7"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("Lift31")
+
+[node name="Number" type="Label3D" parent="FloorButton7"]
+position = Vector3(-0.048, 0, 0)
+rotation_degrees = Vector3(0, -90, 0)
+text = "7"
+font_size = 54
+pixel_size = 0.0013
+modulate = Color(0.03, 0.10, 0.13, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="Hitbox" type="StaticBody3D" parent="FloorButton7"]
+collision_layer = 4
+collision_mask = 0
+metadata/elevator_floor = 7
+
+[node name="Collision" type="CollisionShape3D" parent="FloorButton7/Hitbox"]
+shape = SubResource("Lift32")
+
+[node name="FloorButton6" type="Node3D" parent="."]
+position = Vector3(1.42, 1.98, 2.14)
+metadata/floor = 6
+
+[node name="Face" type="MeshInstance3D" parent="FloorButton6"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("Lift31")
+
+[node name="Number" type="Label3D" parent="FloorButton6"]
+position = Vector3(-0.048, 0, 0)
+rotation_degrees = Vector3(0, -90, 0)
+text = "6"
+font_size = 54
+pixel_size = 0.0013
+modulate = Color(0.03, 0.10, 0.13, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="Hitbox" type="StaticBody3D" parent="FloorButton6"]
+collision_layer = 4
+collision_mask = 0
+metadata/elevator_floor = 6
+
+[node name="Collision" type="CollisionShape3D" parent="FloorButton6/Hitbox"]
+shape = SubResource("Lift32")
+
+[node name="FloorButton5" type="Node3D" parent="."]
+position = Vector3(1.42, 1.63, 1.52)
+metadata/floor = 5
+
+[node name="Face" type="MeshInstance3D" parent="FloorButton5"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("Lift31")
+
+[node name="Number" type="Label3D" parent="FloorButton5"]
+position = Vector3(-0.048, 0, 0)
+rotation_degrees = Vector3(0, -90, 0)
+text = "5"
+font_size = 54
+pixel_size = 0.0013
+modulate = Color(0.03, 0.10, 0.13, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="Hitbox" type="StaticBody3D" parent="FloorButton5"]
+collision_layer = 4
+collision_mask = 0
+metadata/elevator_floor = 5
+
+[node name="Collision" type="CollisionShape3D" parent="FloorButton5/Hitbox"]
+shape = SubResource("Lift32")
+
+[node name="FloorButton4" type="Node3D" parent="."]
+position = Vector3(1.42, 1.63, 2.14)
+metadata/floor = 4
+
+[node name="Face" type="MeshInstance3D" parent="FloorButton4"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("Lift31")
+
+[node name="Number" type="Label3D" parent="FloorButton4"]
+position = Vector3(-0.048, 0, 0)
+rotation_degrees = Vector3(0, -90, 0)
+text = "4"
+font_size = 54
+pixel_size = 0.0013
+modulate = Color(0.03, 0.10, 0.13, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="Hitbox" type="StaticBody3D" parent="FloorButton4"]
+collision_layer = 4
+collision_mask = 0
+metadata/elevator_floor = 4
+
+[node name="Collision" type="CollisionShape3D" parent="FloorButton4/Hitbox"]
+shape = SubResource("Lift32")
+
+[node name="FloorButton3" type="Node3D" parent="."]
+position = Vector3(1.42, 1.28, 1.52)
+metadata/floor = 3
+
+[node name="Face" type="MeshInstance3D" parent="FloorButton3"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("Lift31")
+
+[node name="Number" type="Label3D" parent="FloorButton3"]
+position = Vector3(-0.048, 0, 0)
+rotation_degrees = Vector3(0, -90, 0)
+text = "3"
+font_size = 54
+pixel_size = 0.0013
+modulate = Color(0.03, 0.10, 0.13, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="Hitbox" type="StaticBody3D" parent="FloorButton3"]
+collision_layer = 4
+collision_mask = 0
+metadata/elevator_floor = 3
+
+[node name="Collision" type="CollisionShape3D" parent="FloorButton3/Hitbox"]
+shape = SubResource("Lift32")
+
+[node name="FloorButton2" type="Node3D" parent="."]
+position = Vector3(1.42, 1.28, 2.14)
+metadata/floor = 2
+
+[node name="Face" type="MeshInstance3D" parent="FloorButton2"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("Lift31")
+
+[node name="Number" type="Label3D" parent="FloorButton2"]
+position = Vector3(-0.048, 0, 0)
+rotation_degrees = Vector3(0, -90, 0)
+text = "2"
+font_size = 54
+pixel_size = 0.0013
+modulate = Color(0.03, 0.10, 0.13, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="Hitbox" type="StaticBody3D" parent="FloorButton2"]
+collision_layer = 4
+collision_mask = 0
+metadata/elevator_floor = 2
+
+[node name="Collision" type="CollisionShape3D" parent="FloorButton2/Hitbox"]
+shape = SubResource("Lift32")
+
+[node name="FloorButton1" type="Node3D" parent="."]
+position = Vector3(1.42, 0.9300000000000002, 1.52)
+metadata/floor = 1
+
+[node name="Face" type="MeshInstance3D" parent="FloorButton1"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("Lift31")
+
+[node name="Number" type="Label3D" parent="FloorButton1"]
+position = Vector3(-0.048, 0, 0)
+rotation_degrees = Vector3(0, -90, 0)
+text = "1"
+font_size = 54
+pixel_size = 0.0013
+modulate = Color(0.03, 0.10, 0.13, 1)
+outline_size = 0
+shaded = false
+double_sided = false
+
+[node name="Hitbox" type="StaticBody3D" parent="FloorButton1"]
+collision_layer = 4
+collision_mask = 0
+metadata/elevator_floor = 1
+
+[node name="Collision" type="CollisionShape3D" parent="FloorButton1/Hitbox"]
+shape = SubResource("Lift32")

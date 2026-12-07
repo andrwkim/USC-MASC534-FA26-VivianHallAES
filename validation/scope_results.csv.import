@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cqfk2wxqubvjm"
+
+[deps]
+
+files=["res://validation/scope_results.independent.translation", "res://validation/scope_results.expected.translation", "res://validation/scope_results.absolute.translation", "res://validation/scope_results.tolerance.translation", "res://validation/scope_results.unit.translation"]
+
+source_file="res://validation/scope_results.csv"
+dest_files=["res://validation/scope_results.independent.translation", "res://validation/scope_results.expected.translation", "res://validation/scope_results.absolute.translation", "res://validation/scope_results.tolerance.translation", "res://validation/scope_results.unit.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

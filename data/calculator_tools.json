@@ -1,0 +1,714 @@
+[
+  {
+    "id": "emission",
+    "floor": 7,
+    "title": "Auger energy and branching",
+    "equations": [
+      "emission",
+      "branch"
+    ],
+    "guide": "Subtract the supplied whole-state energies. They must share an energy reference. The branching expression assumes radiative and Auger decay are the only channels; it is not detector efficiency.",
+    "fields": [
+      {
+        "key": "ei",
+        "label": "Initial-state energy Ei (eV)",
+        "default": ""
+      },
+      {
+        "key": "ef",
+        "label": "Final-state energy Ef (eV)",
+        "default": ""
+      },
+      {
+        "key": "radiative",
+        "label": "Radiative probability (0–1)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "escape",
+    "floor": 6,
+    "title": "Escape probability and information depth",
+    "equations": [
+      "survival",
+      "depth95"
+    ],
+    "guide": "Angles are FROM THE NORMAL and always in DEGREES in guided tools. IMFP and depth use nm. Flat surface, straight paths and uniform generation are the exercise assumptions. D95 is cumulative, not an escape cutoff.",
+    "fields": [
+      {
+        "key": "z",
+        "label": "Depth z (nm)",
+        "default": ""
+      },
+      {
+        "key": "length",
+        "label": "IMFP lambda (nm)",
+        "default": ""
+      },
+      {
+        "key": "angle",
+        "label": "Angle from normal (degrees)",
+        "default": "0"
+      },
+      {
+        "key": "fraction",
+        "label": "Cumulative contribution target (0–1)",
+        "default": "0.95"
+      }
+    ]
+  },
+  {
+    "id": "calibration",
+    "floor": 5,
+    "title": "Fit two calibration standards",
+    "equations": [
+      "gain",
+      "offset"
+    ],
+    "guide": "Use true/displayed pairs from two different standards. Keep the full-precision gain for correcting energies; a rounded gain can produce a large error at high energy.",
+    "fields": [
+      {
+        "key": "true1",
+        "label": "Standard 1: true energy (eV)",
+        "default": ""
+      },
+      {
+        "key": "display1",
+        "label": "Standard 1: displayed energy (eV)",
+        "default": ""
+      },
+      {
+        "key": "true2",
+        "label": "Standard 2: true energy (eV)",
+        "default": ""
+      },
+      {
+        "key": "display2",
+        "label": "Standard 2: displayed energy (eV)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "correct",
+    "floor": 5,
+    "title": "Correct an energy / calculate energy loss",
+    "equations": [
+      "inverse",
+      "loss"
+    ],
+    "guide": "Correct the displayed feature with the unrounded gain and offset first. Subtract that corrected energy from the beam energy for an energy-loss feature. This is not the formula for a characteristic Auger transition.",
+    "fields": [
+      {
+        "key": "display",
+        "label": "Displayed feature energy (eV)",
+        "default": ""
+      },
+      {
+        "key": "gain",
+        "label": "Calibration gain g (dimensionless)",
+        "default": ""
+      },
+      {
+        "key": "offset",
+        "label": "Calibration offset b (eV)",
+        "default": ""
+      },
+      {
+        "key": "beam",
+        "label": "Primary-beam energy (eV)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "holdout",
+    "floor": 5,
+    "title": "Check an unused calibration standard",
+    "equations": [
+      "calibrate"
+    ],
+    "guide": "Predict displayed energy with the training fit, then compute measured minus predicted. Keep this point out of the fit if using it as an independent check. The tolerance is the stated exercise threshold.",
+    "fields": [
+      {
+        "key": "true",
+        "label": "Unused standard: true energy (eV)",
+        "default": ""
+      },
+      {
+        "key": "display",
+        "label": "Unused standard: displayed energy (eV)",
+        "default": ""
+      },
+      {
+        "key": "gain",
+        "label": "Unrounded training gain g",
+        "default": ""
+      },
+      {
+        "key": "offset",
+        "label": "Training offset b (eV)",
+        "default": ""
+      },
+      {
+        "key": "tolerance",
+        "label": "Allowed absolute residual (eV)",
+        "default": "0.5"
+      }
+    ]
+  },
+  {
+    "id": "shift",
+    "floor": 5,
+    "title": "Compare feature and beam shifts",
+    "equations": [
+      "loss"
+    ],
+    "guide": "Enter CORRECTED feature energies at two beams. A characteristic Auger feature is approximately stationary above threshold; a constant-loss feature tracks the beam. Compare groups and physical context as well as this ratio.",
+    "fields": [
+      {
+        "key": "feature1",
+        "label": "Corrected feature at beam 1 (eV)",
+        "default": ""
+      },
+      {
+        "key": "feature2",
+        "label": "Corrected feature at beam 2 (eV)",
+        "default": ""
+      },
+      {
+        "key": "beam1",
+        "label": "Beam 1 energy (eV)",
+        "default": ""
+      },
+      {
+        "key": "beam2",
+        "label": "Beam 2 energy (eV)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "response",
+    "floor": 5,
+    "title": "Sensitivity-corrected response ratio",
+    "equations": [
+      "response"
+    ],
+    "guide": "Enter amplitudes using the same derivative peak-to-peak convention and corresponding sensitivity factors. Corrected response ratios are not automatically atomic fractions.",
+    "fields": [
+      {
+        "key": "i1",
+        "label": "First line: peak-to-peak amplitude",
+        "default": ""
+      },
+      {
+        "key": "s1",
+        "label": "First line: sensitivity factor",
+        "default": ""
+      },
+      {
+        "key": "i2",
+        "label": "Reference line: peak-to-peak amplitude",
+        "default": ""
+      },
+      {
+        "key": "s2",
+        "label": "Reference line: sensitivity factor",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "resolution",
+    "floor": 5,
+    "title": "Combine Gaussian widths / separation",
+    "equations": [
+      "width",
+      "resolution"
+    ],
+    "guide": "Widths must describe independent Gaussian broadening. The supplied separation multiplier is an exercise rule, not a universal AES resolution standard.",
+    "fields": [
+      {
+        "key": "intrinsic",
+        "label": "Intrinsic FWHM (eV)",
+        "default": ""
+      },
+      {
+        "key": "instrument",
+        "label": "Instrument FWHM (eV)",
+        "default": ""
+      },
+      {
+        "key": "separation",
+        "label": "Peak separation (eV)",
+        "default": ""
+      },
+      {
+        "key": "factor",
+        "label": "Required separation / total width",
+        "default": "1.5"
+      }
+    ]
+  },
+  {
+    "id": "tile",
+    "floor": 4,
+    "title": "Normalize and classify one map tile",
+    "equations": [
+      "rate"
+    ],
+    "guide": "Exposure is the supplied current/dwell normalization. A tile passes only if the normalized Cu ratio is BELOW its limit AND the C rate is ABOVE its limit. Apply to every tile before adding areas.",
+    "fields": [
+      {
+        "key": "cu",
+        "label": "Cu counts",
+        "default": ""
+      },
+      {
+        "key": "carbon",
+        "label": "Carbon counts",
+        "default": ""
+      },
+      {
+        "key": "exposure",
+        "label": "Normalized exposure",
+        "default": ""
+      },
+      {
+        "key": "reference",
+        "label": "Clean Cu reference rate",
+        "default": "1000"
+      },
+      {
+        "key": "cu_limit",
+        "label": "Cu ratio must be below",
+        "default": "0.4"
+      },
+      {
+        "key": "c_limit",
+        "label": "Carbon rate must be above",
+        "default": "25"
+      }
+    ]
+  },
+  {
+    "id": "coverage",
+    "floor": 4,
+    "title": "Calculate area-weighted coverage",
+    "equations": [
+      "coverage"
+    ],
+    "guide": "Add the AREAS of covered tiles and ALL tiles. You can type an expression such as 2+3+1 directly into a field. Coverage is a geometric fraction, not carbon atomic fraction.",
+    "fields": [
+      {
+        "key": "covered",
+        "label": "Sum of covered tile areas (square micrometers)",
+        "default": ""
+      },
+      {
+        "key": "total",
+        "label": "Sum of ALL tile areas (square micrometers)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "count_known",
+    "floor": 4,
+    "title": "Counting: known expected background",
+    "equations": [
+      "counts",
+      "snr",
+      "dwell"
+    ],
+    "guide": "Use NET signal rate. Known expected background gives variance S+B. A separate equal-dwell background estimate adds its own variance, giving S+2B. Dwell is per acquisition; two sequential measured-background scans require twice that time. This is conditional counting precision, not a concentration detection limit.",
+    "fields": [
+      {
+        "key": "signal",
+        "label": "Net signal rate (counts/s)",
+        "default": ""
+      },
+      {
+        "key": "background",
+        "label": "Background rate (counts/s)",
+        "default": ""
+      },
+      {
+        "key": "time",
+        "label": "Dwell used for the SNR calculation (s)",
+        "default": "1"
+      },
+      {
+        "key": "target",
+        "label": "Target signal-to-noise ratio",
+        "default": "5"
+      }
+    ]
+  },
+  {
+    "id": "count_measured",
+    "floor": 4,
+    "title": "Counting: independent measured background",
+    "equations": [
+      "counts",
+      "snr_est",
+      "dwell_est"
+    ],
+    "guide": "Use NET signal rate. Known expected background gives variance S+B. A separate equal-dwell background estimate adds its own variance, giving S+2B. Dwell is per acquisition; two sequential measured-background scans require twice that time. This is conditional counting precision, not a concentration detection limit.",
+    "fields": [
+      {
+        "key": "signal",
+        "label": "Net signal rate (counts/s)",
+        "default": ""
+      },
+      {
+        "key": "background",
+        "label": "Background rate (counts/s)",
+        "default": ""
+      },
+      {
+        "key": "time",
+        "label": "Dwell used for the SNR calculation (s)",
+        "default": "1"
+      },
+      {
+        "key": "target",
+        "label": "Target signal-to-noise ratio",
+        "default": "5"
+      }
+    ]
+  },
+  {
+    "id": "uniform_inverse",
+    "floor": 3,
+    "title": "Uniform layer: infer thickness",
+    "equations": [
+      "uniform_d"
+    ],
+    "guide": "R is substrate signal divided by its matched clean reference. Use a supplied EAL for this model. A single uniform-film thickness need not describe a patchy surface.",
+    "fields": [
+      {
+        "key": "ratio",
+        "label": "Normalized substrate ratio R (0–1)",
+        "default": ""
+      },
+      {
+        "key": "length",
+        "label": "EAL (nm)",
+        "default": ""
+      },
+      {
+        "key": "angle",
+        "label": "Angle from normal (degrees)",
+        "default": "0"
+      }
+    ]
+  },
+  {
+    "id": "uniform_forward",
+    "floor": 3,
+    "title": "Uniform layer: predict attenuation",
+    "equations": [
+      "uniform"
+    ],
+    "guide": "Use the SAME baseline-fitted uniform thickness at every follow-up. Changing EAL or angle tests its predictions; do not refit a separate thickness to each new reading.",
+    "fields": [
+      {
+        "key": "thickness",
+        "label": "Uniform-layer thickness d (nm)",
+        "default": ""
+      },
+      {
+        "key": "length",
+        "label": "EAL (nm)",
+        "default": ""
+      },
+      {
+        "key": "angle",
+        "label": "Angle from normal (degrees)",
+        "default": "0"
+      }
+    ]
+  },
+  {
+    "id": "patchy_forward",
+    "floor": 3,
+    "title": "Patchy layer: predict substrate signal",
+    "equations": [
+      "patchy",
+      "percent"
+    ],
+    "guide": "Uncovered area contributes 1-f; covered area contributes attenuated Cu. Thickness is on the covered patches, not the copper film. Use the same f,t across all observations with appropriate channel/geometry normalization.",
+    "fields": [
+      {
+        "key": "coverage",
+        "label": "Covered area fraction f (0–1)",
+        "default": ""
+      },
+      {
+        "key": "thickness",
+        "label": "Thickness on covered patches t (nm)",
+        "default": ""
+      },
+      {
+        "key": "length",
+        "label": "EAL (nm)",
+        "default": ""
+      },
+      {
+        "key": "angle",
+        "label": "Angle from normal (degrees)",
+        "default": "0"
+      }
+    ]
+  },
+  {
+    "id": "patchy_inverse",
+    "floor": 3,
+    "title": "Patchy layer: thickness from known coverage",
+    "equations": [
+      "patchy"
+    ],
+    "guide": "Use mapped area coverage f and one normalized Cu ratio. Rearrangement: u = (R - 1 + f)/f; thickness = -EAL*cos(theta)*ln(u). f must be positive. One reading with assumed coverage does not validate the fit: check the other scans with the forward tool.",
+    "fields": [
+      {
+        "key": "ratio",
+        "label": "Normalized Cu ratio R (0–1)",
+        "default": ""
+      },
+      {
+        "key": "coverage",
+        "label": "Known mapped coverage f (0–1)",
+        "default": ""
+      },
+      {
+        "key": "length",
+        "label": "EAL (nm)",
+        "default": ""
+      },
+      {
+        "key": "angle",
+        "label": "Angle from normal (degrees)",
+        "default": "0"
+      }
+    ]
+  },
+  {
+    "id": "gap",
+    "floor": 3,
+    "title": "Observed minus uniform prediction",
+    "equations": [
+      "gap"
+    ],
+    "guide": "Use the actual LAST follow-up setting. Subtract ratios first, then multiply by 100. This is a signed difference in percentage points, not a relative percentage change.",
+    "fields": [
+      {
+        "key": "observed",
+        "label": "Observed normalized ratio (0–1)",
+        "default": ""
+      },
+      {
+        "key": "predicted",
+        "label": "Uniform-model predicted ratio (0–1)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "two_angle",
+    "floor": 2,
+    "title": "Patchy fit from normal and 60-degree ratios",
+    "equations": [
+      "patchy"
+    ],
+    "guide": "ONLY for two readings at 0 and 60 degrees using the SAME supplied EAL. Let u=exp(-t/EAL). Then R0=1-f+f*u and R60=1-f+f*u^2. Solve u=(R0-R60)/(1-R0), f=(1-R0)/(1-u), t=-EAL*ln(u). Enter the measurements with all supplied digits. Bare/no-layer data cannot uniquely identify f,t.",
+    "fields": [
+      {
+        "key": "normal",
+        "label": "Normalized Cu ratio at 0 degrees",
+        "default": ""
+      },
+      {
+        "key": "grazing",
+        "label": "Normalized Cu ratio at 60 degrees",
+        "default": ""
+      },
+      {
+        "key": "length",
+        "label": "Same EAL for BOTH readings (nm)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "carbon",
+    "floor": 2,
+    "title": "Predict normal-emission carbon response",
+    "equations": [
+      "carbon"
+    ],
+    "guide": "This simplified NORMAL-emission model predicts the TOTAL normalized carbon response. Do not subtract the low-carbon reference again. The response length is a supplied model parameter; the result is not an atomic fraction.",
+    "fields": [
+      {
+        "key": "coverage",
+        "label": "Covered fraction f (0–1)",
+        "default": ""
+      },
+      {
+        "key": "thickness",
+        "label": "Overlayer thickness t (nm)",
+        "default": ""
+      },
+      {
+        "key": "length",
+        "label": "Supplied carbon-response length (nm)",
+        "default": "1.2"
+      }
+    ]
+  },
+  {
+    "id": "difference",
+    "floor": 2,
+    "title": "Difference, uncertainty and threshold",
+    "equations": [
+      "difference",
+      "uncertainty",
+      "decision"
+    ],
+    "guide": "Subtract matched readings and combine independent STANDARD uncertainties in quadrature. Shared systematic errors would need covariance. A below-threshold difference does not prove equality or identify a unique chemical state. Keep unrounded uncertainty for the threshold.",
+    "fields": [
+      {
+        "key": "suspect",
+        "label": "Suspect / later response",
+        "default": ""
+      },
+      {
+        "key": "reference",
+        "label": "Reference / earlier response",
+        "default": ""
+      },
+      {
+        "key": "u1",
+        "label": "Suspect / later standard uncertainty",
+        "default": ""
+      },
+      {
+        "key": "u2",
+        "label": "Reference / earlier standard uncertainty",
+        "default": ""
+      },
+      {
+        "key": "k",
+        "label": "Declared threshold multiplier",
+        "default": "3"
+      }
+    ]
+  },
+  {
+    "id": "resistance",
+    "floor": 2,
+    "title": "Control-adjusted resistance change",
+    "equations": [
+      "resistance"
+    ],
+    "guide": "Calculate each after-minus-before change, then subtract the untreated-control change. The separate clean reference is NOT this untreated control. Association does not prove sole causation or complete repair.",
+    "fields": [
+      {
+        "key": "before",
+        "label": "Treated: before (ohms)",
+        "default": ""
+      },
+      {
+        "key": "after",
+        "label": "Treated: after (ohms)",
+        "default": ""
+      },
+      {
+        "key": "control_before",
+        "label": "Untreated control: before (ohms)",
+        "default": ""
+      },
+      {
+        "key": "control_after",
+        "label": "Untreated control: after (ohms)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "uniform_uncertainty",
+    "floor": 2,
+    "title": "Optional: uniform thickness uncertainty",
+    "equations": [
+      "uniform_d"
+    ],
+    "guide": "Separate NORMAL-emission uniform benchmark, not a replacement for the case patchy model. First-order independent-input propagation: u(d)=sqrt((ln(R)*u(EAL))^2 + (EAL*u(R)/R)^2). This is standard uncertainty and omits morphology/model error.",
+    "fields": [
+      {
+        "key": "ratio",
+        "label": "Uniform benchmark R (0–1)",
+        "default": ""
+      },
+      {
+        "key": "length",
+        "label": "Benchmark EAL (nm)",
+        "default": ""
+      },
+      {
+        "key": "u_ratio",
+        "label": "Standard uncertainty in R",
+        "default": ""
+      },
+      {
+        "key": "u_length",
+        "label": "Standard uncertainty in EAL (nm)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "id": "transfer",
+    "floor": 1,
+    "title": "Transfer pre/post models to a new setting",
+    "equations": [
+      "patchy",
+      "percent",
+      "change"
+    ],
+    "guide": "Apply the SAME new EAL and angle to both accepted patchy fits. Enter final PRE in percent and POST-PRE in percentage points. Predicted thicknesses describe residue patches above copper; use each model’s own coverage and thickness.",
+    "fields": [
+      {
+        "key": "pre_f",
+        "label": "PRE coverage f (0–1)",
+        "default": ""
+      },
+      {
+        "key": "pre_t",
+        "label": "PRE patch thickness (nm)",
+        "default": ""
+      },
+      {
+        "key": "post_f",
+        "label": "POST coverage f (0–1)",
+        "default": ""
+      },
+      {
+        "key": "post_t",
+        "label": "POST patch thickness (nm)",
+        "default": ""
+      },
+      {
+        "key": "length",
+        "label": "New common EAL (nm)",
+        "default": ""
+      },
+      {
+        "key": "angle",
+        "label": "New common angle from normal (degrees)",
+        "default": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,167 @@
+{
+  "emission": {
+    "latex": "E_{\\mathrm{K}}=E_{\\mathrm{i}}-E_{\\mathrm{f}}",
+    "calculator": "EK = Ei - Ef",
+    "asset": "res://assets/equations/emission.png"
+  },
+  "branch": {
+    "latex": "P_{\\mathrm{Auger}}=1-P_{\\mathrm{radiative}}",
+    "calculator": "P_Auger = 1 - P_radiative",
+    "asset": "res://assets/equations/branch.png"
+  },
+  "path": {
+    "latex": "\\ell=\\frac{z}{\\cos\\theta}",
+    "calculator": "path = z / cos(theta)",
+    "asset": "res://assets/equations/path.png"
+  },
+  "survival": {
+    "latex": "P(z,\\theta)=\\exp\\!\\left(-\\frac{z}{\\lambda\\cos\\theta}\\right)",
+    "calculator": "P = exp(-z / (lambda * cos(theta)))",
+    "asset": "res://assets/equations/survival.png"
+  },
+  "density": {
+    "latex": "p(z)=\\frac{1}{\\lambda\\cos\\theta}\\exp\\!\\left(-\\frac{z}{\\lambda\\cos\\theta}\\right)",
+    "calculator": "p(z) = exp(-z / (lambda * cos(theta))) / (lambda * cos(theta))",
+    "asset": "res://assets/equations/density.png"
+  },
+  "cumulative": {
+    "latex": "F(D)=1-\\exp\\!\\left(-\\frac{D}{\\lambda\\cos\\theta}\\right)",
+    "calculator": "F(D) = 1 - exp(-D / (lambda * cos(theta)))",
+    "asset": "res://assets/equations/cumulative.png"
+  },
+  "depth95": {
+    "latex": "D_{95}=-\\lambda\\cos\\theta\\,\\ln(0.05)",
+    "calculator": "D95 = -lambda * cos(theta) * ln(0.05)",
+    "asset": "res://assets/equations/depth95.png"
+  },
+  "calibrate": {
+    "latex": "E_{\\mathrm{display}}=gE_{\\mathrm{true}}+b",
+    "calculator": "E_display = g * E_true + b",
+    "asset": "res://assets/equations/calibrate.png"
+  },
+  "gain": {
+    "latex": "g=\\frac{E_{\\mathrm{display,2}}-E_{\\mathrm{display,1}}}{E_{\\mathrm{true,2}}-E_{\\mathrm{true,1}}}",
+    "calculator": "g = (display2 - display1) / (true2 - true1)",
+    "asset": "res://assets/equations/gain.png"
+  },
+  "offset": {
+    "latex": "b=E_{\\mathrm{display,1}}-gE_{\\mathrm{true,1}}",
+    "calculator": "b = display1 - g * true1",
+    "asset": "res://assets/equations/offset.png"
+  },
+  "inverse": {
+    "latex": "E_{\\mathrm{true}}=\\frac{E_{\\mathrm{display}}-b}{g}",
+    "calculator": "E_true = (E_display - b) / g",
+    "asset": "res://assets/equations/inverse.png"
+  },
+  "response": {
+    "latex": "Q_j=\\frac{I_{\\mathrm{pp},j}}{S_j}",
+    "calculator": "Q = peak_to_peak_amplitude / sensitivity_factor",
+    "asset": "res://assets/equations/response.png"
+  },
+  "loss": {
+    "latex": "E_{\\mathrm{loss}}=E_{\\mathrm{beam}}-E_{\\mathrm{feature}}",
+    "calculator": "loss = beam_energy - corrected_feature_energy",
+    "asset": "res://assets/equations/loss.png"
+  },
+  "width": {
+    "latex": "W_{\\mathrm{total}}=\\sqrt{W_{\\mathrm{intrinsic}}^2+W_{\\mathrm{instrument}}^2}",
+    "calculator": "W_total = sqrt(W_intrinsic^2 + W_instrument^2)",
+    "asset": "res://assets/equations/width.png"
+  },
+  "resolution": {
+    "latex": "\\Delta E_{\\mathrm{peaks}}\\geq 1.5\\,W_{\\mathrm{total}}",
+    "calculator": "peak_separation >= 1.5 * W_total",
+    "asset": "res://assets/equations/resolution.png"
+  },
+  "rate": {
+    "latex": "r=\\frac{N}{T}",
+    "calculator": "count_rate = counts / exposure",
+    "asset": "res://assets/equations/rate.png"
+  },
+  "coverage": {
+    "latex": "f=\\frac{A_{\\mathrm{covered}}}{A_{\\mathrm{total}}}",
+    "calculator": "f = sum_of_covered_areas / sum_of_all_areas",
+    "asset": "res://assets/equations/coverage.png"
+  },
+  "counts": {
+    "latex": "S=r_{\\mathrm{s}}T,\\qquad B=r_{\\mathrm{b}}T",
+    "calculator": "S = signal_rate * dwell; B = background_rate * dwell",
+    "asset": "res://assets/equations/counts.png"
+  },
+  "snr": {
+    "latex": "\\mathrm{SNR}=\\frac{S}{\\sqrt{S+B}}",
+    "calculator": "SNR = S / sqrt(S + B)",
+    "asset": "res://assets/equations/snr.png"
+  },
+  "dwell": {
+    "latex": "T=\\frac{\\mathrm{SNR}_{\\mathrm{target}}^2(r_{\\mathrm{s}}+r_{\\mathrm{b}})}{r_{\\mathrm{s}}^2}",
+    "calculator": "dwell = target_SNR^2 * (signal_rate + background_rate) / signal_rate^2",
+    "asset": "res://assets/equations/dwell.png"
+  },
+  "snr_est": {
+    "latex": "\\mathrm{SNR}=\\frac{r_{\\mathrm{s}}\\sqrt{T}}{\\sqrt{r_{\\mathrm{s}}+2r_{\\mathrm{b}}}}",
+    "calculator": "SNR = signal_rate * sqrt(dwell) / sqrt(signal_rate + 2 * background_rate)",
+    "asset": "res://assets/equations/snr_est.png"
+  },
+  "dwell_est": {
+    "latex": "T=\\frac{\\mathrm{SNR}_{\\mathrm{target}}^2(r_{\\mathrm{s}}+2r_{\\mathrm{b}})}{r_{\\mathrm{s}}^2}",
+    "calculator": "dwell_per_scan = target_SNR^2 * (signal_rate + 2 * background_rate) / signal_rate^2",
+    "asset": "res://assets/equations/dwell_est.png"
+  },
+  "uniform": {
+    "latex": "R_{\\mathrm{uniform}}=\\exp\\!\\left(-\\frac{d}{\\Lambda\\cos\\theta}\\right)",
+    "calculator": "R_uniform = exp(-d / (EAL * cos(theta)))",
+    "asset": "res://assets/equations/uniform.png"
+  },
+  "patchy": {
+    "latex": "R_{\\mathrm{patchy}}=(1-f)+f\\exp\\!\\left(-\\frac{t}{\\Lambda\\cos\\theta}\\right)",
+    "calculator": "R_patchy = (1 - f) + f * exp(-t / (EAL * cos(theta)))",
+    "asset": "res://assets/equations/patchy.png"
+  },
+  "uniform_d": {
+    "latex": "d=-\\Lambda\\cos\\theta\\,\\ln R",
+    "calculator": "d = -EAL * cos(theta) * ln(R)",
+    "asset": "res://assets/equations/uniform_d.png"
+  },
+  "gap": {
+    "latex": "G=100\\left(R_{\\mathrm{observed}}-R_{\\mathrm{uniform}}\\right)",
+    "calculator": "gap_pp = 100 * (observed_ratio - uniform_prediction)",
+    "asset": "res://assets/equations/gap.png"
+  },
+  "carbon": {
+    "latex": "I_{\\mathrm{C}}=f\\left[1-\\exp\\!\\left(-\\frac{t}{1.20\\,\\mathrm{nm}}\\right)\\right]",
+    "calculator": "I_C = f * (1 - exp(-t_nm / 1.20))",
+    "asset": "res://assets/equations/carbon.png"
+  },
+  "difference": {
+    "latex": "\\Delta=x_{\\mathrm{suspect}}-x_{\\mathrm{reference}}",
+    "calculator": "difference = suspect_response - reference_response",
+    "asset": "res://assets/equations/difference.png"
+  },
+  "uncertainty": {
+    "latex": "u_{\\Delta}=\\sqrt{u_1^2+u_2^2}",
+    "calculator": "u_difference = sqrt(u1^2 + u2^2)",
+    "asset": "res://assets/equations/uncertainty.png"
+  },
+  "decision": {
+    "latex": "|\\Delta|>3u_{\\Delta}",
+    "calculator": "abs(difference) > 3 * combined_standard_uncertainty",
+    "asset": "res://assets/equations/decision.png"
+  },
+  "resistance": {
+    "latex": "\\Delta R_{\\mathrm{adj}}=\\Delta R_{\\mathrm{treated}}-\\Delta R_{\\mathrm{control}}",
+    "calculator": "adjusted_change = (treated_after - treated_before) - (control_after - control_before)",
+    "asset": "res://assets/equations/resistance.png"
+  },
+  "percent": {
+    "latex": "I_{\\mathrm{Cu}}(\\%)=100\\,R_{\\mathrm{patchy}}",
+    "calculator": "Cu_percent = 100 * patchy_ratio",
+    "asset": "res://assets/equations/percent.png"
+  },
+  "change": {
+    "latex": "\\Delta I_{\\mathrm{Cu}}(\\mathrm{pp})=100(R_{\\mathrm{post}}-R_{\\mathrm{pre}})",
+    "calculator": "change_pp = 100 * (post_ratio - pre_ratio)",
+    "asset": "res://assets/equations/change.png"
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "test": "Unexpected carbon line-response excess",
+    "independent": 0.5652999999999999,
+    "expected": 0.5653,
+    "absolute_error": 1.1102230246251565e-16,
+    "unit": "normalized response",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Independent standard u of C excess",
+    "independent": 0.014142135623730963,
+    "expected": 0.014142135623730952,
+    "absolute_error": 1.0408340855860843e-17,
+    "unit": "normalized response",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "C excess in combined standard-u units",
+    "independent": 39.97274634047549,
+    "expected": 39.97274634047553,
+    "absolute_error": 4.263256414560601e-14,
+    "unit": "dimensionless",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Short-repeat change in standard-u units",
+    "independent": 0.4737615433949892,
+    "expected": 0.4737615433949868,
+    "absolute_error": 2.4424906541753444e-15,
+    "unit": "dimensionless",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "O difference in standard-u units",
+    "independent": 0.3535533905932737,
+    "expected": 0.35355339059327373,
+    "absolute_error": 5.551115123125783e-17,
+    "unit": "dimensionless",
+    "tolerance": 1e-07
+  },
+  {
+    "test": "Pre-treatment C model versus rounded review value",
+    "independent": 0.6052653017343711,
+    "expected": 0.6053,
+    "absolute_error": 3.469826562885192e-05,
+    "unit": "normalized response",
+    "tolerance": 5e-05
+  },
+  {
+    "test": "Post-treatment C model versus rounded review value",
+    "independent": 0.12642411176571153,
+    "expected": 0.1264,
+    "absolute_error": 2.41117657115153e-05,
+    "unit": "normalized response",
+    "tolerance": 5e-05
+  }
+]

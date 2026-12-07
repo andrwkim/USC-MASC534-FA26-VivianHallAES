@@ -1,0 +1,12 @@
+# Godot's generated editor and import cache
+.godot/
+
+# Local export output folders
+/builds/
+/exports/
+
+# Operating-system and editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

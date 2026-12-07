@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bdta1cnsa05di"
+
+[deps]
+
+files=["res://validation/diagnostic_results.independent.translation", "res://validation/diagnostic_results.expected.translation", "res://validation/diagnostic_results.absolute.translation", "res://validation/diagnostic_results.unit.translation", "res://validation/diagnostic_results.tolerance.translation"]
+
+source_file="res://validation/diagnostic_results.csv"
+dest_files=["res://validation/diagnostic_results.independent.translation", "res://validation/diagnostic_results.expected.translation", "res://validation/diagnostic_results.absolute.translation", "res://validation/diagnostic_results.unit.translation", "res://validation/diagnostic_results.tolerance.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
