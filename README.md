@@ -34,6 +34,10 @@ completing any floor.
 
 ## I. Abstract / overview
 
+Auger electron spectroscopy (AES) is a powerful surface analysis technique used to elementally characterize the surface of thin films. It relies on high-energy primary electrons that irradiate the core electron of a sample, releasing a transition energy that ejects a second bound electron, known as an Auger electron. Each Auger electron has a characteristic kinetic energy that can be used for identification of elements present near the film surface.
+
+AES is sensitive to the top few nanometers of sample because electrons located deeper in a material are more likely to lose energy before being measured. This attenuation limits how deeply AES can probe, but it also provides a way to estimate the thickness of a thin surface layer. To better understand the capabilities and limitations of AES, [GAME NAME] explores the following scientific problem: how does electron escape depth, emission angle, and spectral resolution affect the reliability of elemental identification and thin-film thickness estimates? In the escape room, users will choose measurement conditions, interpret simulated Auger spectra, and use changes in peak intensity to diagnose surface contamination and estimate its thickness.
+
 Auger electron spectroscopy associates characteristic electron energies with
 elements in a near-surface region. This educational application uses one
 surface-contamination investigation to connect signal generation, electron
@@ -41,14 +45,6 @@ escape, calibration, spatial response, counting precision, inverse modeling and
 experimental controls. Players recover laboratory records and solve quantitative
 questions while descending seven floors. The final task is to diagnose the
 supported contamination class and location.
-
-The central model area-averages bare and overlayer-covered regions to predict a
-substrate signal relative to a matched clean reference. Independent mapping
-constrains coverage, while measurements at different emission angles and
-effective attenuation lengths test a uniform-film competitor. The supplied
-pre-treatment case gives covered fraction 0.70 and patch thickness 2.40 nm.
-Post-treatment example measurements recover approximately 0.20 and 1.20 nm.
-Independent numerical calculations verify 23 mathematical benchmarks.
 
 The specimen data and transport parameters are supplied teaching inputs.
 Agreement with synthetic observations supports reasoning within the tested model.
