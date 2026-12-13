@@ -2,7 +2,6 @@
 ## Quantitative Auger Electron Spectroscopy for Thin-Film Surface Contamination
 
 **USC MASC 534 – Materials Characterization – Fall 2026**  
-**Project version 4.10.0**
 
 | Project information | Entry |
 |---|---|
