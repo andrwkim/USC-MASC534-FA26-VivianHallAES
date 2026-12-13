@@ -197,8 +197,8 @@ the stripe. With probe FWHM $W$, set $\sigma=W/[2\sqrt{2\ln 2}]$. The response i
 
 ```math
 C(x) = \frac{1}{2}\left[
-\operatorname{erf}\left(\frac{x+25\,\mathrm{nm}}{\sqrt{2}\sigma}\right)
-- \operatorname{erf}\left(\frac{x-25\,\mathrm{nm}}{\sqrt{2}\sigma}\right)
+\mathrm{erf}\left(\frac{x+25\,\mathrm{nm}}{\sqrt{2}\sigma}\right)
+- \mathrm{erf}\left(\frac{x-25\,\mathrm{nm}}{\sqrt{2}\sigma}\right)
 \right]
 ```
 
