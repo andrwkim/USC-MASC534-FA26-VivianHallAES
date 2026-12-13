@@ -507,15 +507,8 @@ Applications of Auger Electron Spectroscopy,” Physical Electronics, June 18,
 |---|---|---|
 | Andrew Kim | @andrwkim | Author to complete |
 
-The author will complete the team roster and individual contribution statements.
-The walkthrough recording and its link will also be added by the author.
-[Ten-minute video script](docs/VIDEO_WALKTHROUGH.md)
-
 OpenAI ChatGPT/Codex assisted with ideation, coding, debugging, numerical
 exploration, documentation and source discovery. The submitting team is
 responsible for critically checking the physical reasoning, equations, units,
 references and interpretation. The automated results document numerical checks.
 Human scientific review and contribution declarations remain author actions.
-
-Before submission, follow the requirement map and final checklist.
-[Course alignment and submission checklist](docs/COURSE_ALIGNMENT.md)
