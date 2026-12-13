@@ -1,4 +1,4 @@
-# Vivian Hall After Hours !!will be updated later!!!
+# Vivian Hall After Hours
 ## Quantitative Auger Electron Spectroscopy for Thin-Film Surface Contamination
 
 **USC MASC 534 – Materials Characterization – Fall 2026**  
@@ -6,7 +6,7 @@
 
 | Project information | Entry |
 |---|---|
-| Identified team member | Andrew Kim (@andrwkim), Alysa Phattanaphibul (@alysaphtt23) |
+| Identified team member | Andrew Kim, @andrwkim |
 | Individual contributions | Author to complete before submission |
 | Walkthrough video | Author to record and add a link before submission |
 | Repository | https://github.com/andrwkim/USC-MASC534-FA26-VivianHallAES |
@@ -34,10 +34,6 @@ completing any floor.
 
 ## I. Abstract / overview
 
-Auger electron spectroscopy (AES) is a powerful surface analysis technique used to elementally characterize the surface of thin films. It relies on high-energy primary electrons that irradiate the core electron of a sample, releasing a transition energy that ejects a second bound electron, known as an Auger electron. Each Auger electron has a characteristic kinetic energy that can be used for identification of elements present near the film surface.
-
-AES is sensitive to the top few nanometers of sample because electrons located deeper in a material are more likely to lose energy before being measured. This attenuation limits how deeply AES can probe, but it also provides a way to estimate the thickness of a thin surface layer. To better understand the capabilities and limitations of AES, [GAME NAME] explores the following scientific problem: how does electron escape depth, emission angle, and spectral resolution affect the reliability of elemental identification and thin-film thickness estimates? In the escape room, users will choose measurement conditions, interpret simulated Auger spectra, and use changes in peak intensity to diagnose surface contamination and estimate its thickness.
-
 Auger electron spectroscopy associates characteristic electron energies with
 elements in a near-surface region. This educational application uses one
 surface-contamination investigation to connect signal generation, electron
@@ -45,6 +41,14 @@ escape, calibration, spatial response, counting precision, inverse modeling and
 experimental controls. Players recover laboratory records and solve quantitative
 questions while descending seven floors. The final task is to diagnose the
 supported contamination class and location.
+
+The central model area-averages bare and overlayer-covered regions to predict a
+substrate signal relative to a matched clean reference. Independent mapping
+constrains coverage, while measurements at different emission angles and
+effective attenuation lengths test a uniform-film competitor. The supplied
+pre-treatment case gives covered fraction 0.70 and patch thickness 2.40 nm.
+Post-treatment example measurements recover approximately 0.20 and 1.20 nm.
+Independent numerical calculations verify 23 mathematical benchmarks.
 
 The specimen data and transport parameters are supplied teaching inputs.
 Agreement with synthetic observations supports reasoning within the tested model.
@@ -78,9 +82,11 @@ it, and the relaxation can eject another electron. A KLL label identifies a
 K-shell initial vacancy, an L-shell filling electron and an emitted L-shell
 electron [R1]. For the toy-state exercise, energy conservation gives
 
-$$
-E_{\mathrm K}=E_i-E_f. \tag{1}
-$$
+**Equation (1)**
+
+```math
+E_{\mathrm{K}} = E_i - E_f
+```
 
 Both state energies use the same reference, including the final free electron.
 The illustrative values 1000 and 80 eV give 920 eV. They describe a toy atom.
@@ -89,26 +95,32 @@ treatment. The separate spectral case uses supplied synthetic reference markers.
 
 ### C. Escape probability and information depth
 
-Let the survival probability obey \(dP/ds=-P/\lambda\), with \(P(0)=1\).
-Integration gives \(P=\exp(-s/\lambda)\). For an origin depth \(z\) and emission
-angle \(\theta\) from the surface normal, the straight-line path is
-\(s=z/\cos\theta\). Therefore,
+Let the survival probability obey $dP/ds=-P/\lambda$, with $P(0)=1$.
+Integration gives $P=\exp(-s/\lambda)$. For an origin depth $z$ and emission
+angle $\theta$ from the surface normal, the straight-line path is
+$s=z/\cos\theta$. Therefore,
 
-$$
-P(z,\theta)=\exp\left[-\frac{z}{\lambda\cos\theta}\right]. \tag{2}
-$$
+**Equation (2)**
 
-Here \(\lambda\) is the IMFP. For uniform generation per unit normal depth,
+```math
+P(z,\theta) = \exp\left[-\frac{z}{\lambda\cos\theta}\right]
+```
+
+Here $\lambda$ is the IMFP. For uniform generation per unit normal depth,
 normalizing and integrating this exponential gives the contribution from depths
-shallower than \(D\),
+shallower than $D$,
 
-$$
-F(D)=1-\exp\left[-\frac{D}{\lambda\cos\theta}\right],
-\qquad D_{95}=-\lambda\cos\theta\ln(0.05). \tag{3}
-$$
+**Equation (3)**
 
-At \(z=3.20\) nm and \(\lambda=1.60\) nm, the probabilities at 0 and 60 degrees are
-0.13534 and 0.01832. The corresponding \(D_{95}\) values are 4.79317 and 2.39659 nm.
+```math
+\begin{aligned}
+F(D) &= 1 - \exp\left[-\frac{D}{\lambda\cos\theta}\right] \\
+D_{95} &= -\lambda\cos\theta\ln(0.05)
+\end{aligned}
+```
+
+At $z=3.20$ nm and $\lambda=1.60$ nm, the probabilities at 0 and 60 degrees are
+0.13534 and 0.01832. The corresponding $D_{95}$ values are 4.79317 and 2.39659 nm.
 A larger emission angle weights the signal toward shallower depths.
 
 The straight-line probability omits elastic scattering. An application-specific
@@ -117,80 +129,96 @@ can differ numerically from the IMFP [R2,R3].
 
 ### D. Substrate attenuation and patchy coverage
 
-For a planar uniform overlayer of thickness \(d\), the matched-reference substrate
+For a planar uniform overlayer of thickness $d$, the matched-reference substrate
 ratio under the exponential EAL approximation is
 
-$$
-R_{\mathrm{uniform}}
-=\exp\left[-\frac{d}{\Lambda\cos\theta}\right]. \tag{4}
-$$
+**Equation (4)**
 
-The model for a surface with covered fraction \(f\) assigns full normalized
-substrate response to the bare fraction \(1-f\). The covered fraction has
-overlayer thickness \(t\). Area-averaging gives
+```math
+R_{\mathrm{uniform}} = \exp\left[-\frac{d}{\Lambda\cos\theta}\right]
+```
 
-$$
-R_{\mathrm{patchy}}=(1-f)+f\exp\left[-\frac{t}{\Lambda\cos\theta}\right]. \tag{5}
-$$
+The model for a surface with covered fraction $f$ assigns full normalized
+substrate response to the bare fraction $1-f$. The covered fraction has
+overlayer thickness $t$. Area-averaging gives
+
+**Equation (5)**
+
+```math
+R_{\mathrm{patchy}} = (1-f) + f\exp\left[-\frac{t}{\Lambda\cos\theta}\right]
+```
 
 Coverage and thickness describe different properties. One ratio can match several
 pairs of values or an alternative uniform film. The map supplies an additional
 coverage constraint. Follow-up angles and EAL channels test the predictions.
 
-For the same EAL at 0 and 60 degrees, define \(x=\exp(-t/\Lambda)\).
+For the same EAL at 0 and 60 degrees, define $x=\exp(-t/\Lambda)$.
 The path at 60 degrees doubles, so
 
-$$
-x=\frac{1-R_{60}}{1-R_0}-1,\qquad
-f=\frac{1-R_0}{1-x},\qquad t=-\Lambda\ln x. \tag{6}
-$$
+**Equation (6)**
 
-This inversion requires physically admissible ratios and \(0<x<1\).
+```math
+\begin{aligned}
+x &= \frac{1-R_{60}}{1-R_0} - 1 \\
+f &= \frac{1-R_0}{1-x} \\
+t &= -\Lambda\ln x
+\end{aligned}
+```
+
+This inversion requires physically admissible ratios and $0<x<1$.
 Degenerate bare, zero-thickness and saturated cases can prevent a unique fit.
 
 ### E. Calibration, broadening, spatial response and counting precision
 
 An affine energy correction uses
 
-$$
-E_{\mathrm{display}}=gE_{\mathrm{true}}+b,\qquad
-E_{\mathrm{true}}=(E_{\mathrm{display}}-b)/g. \tag{7}
-$$
+**Equation (7)**
 
-Two training standards determine \(g,b\), and an excluded third standard checks
+```math
+\begin{aligned}
+E_{\mathrm{display}} &= gE_{\mathrm{true}} + b \\
+E_{\mathrm{true}} &= \frac{E_{\mathrm{display}}-b}{g}
+\end{aligned}
+```
+
+Two training standards determine $g,b$, and an excluded third standard checks
 the correction. The independent Gaussian broadening exercise gives
 
-$$
-W_{\mathrm{total}}=\sqrt{W_{\mathrm{intrinsic}}^2+W_{\mathrm{instrument}}^2}.
-\tag{8}
-$$
+**Equation (8)**
+
+```math
+W_{\mathrm{total}} = \sqrt{W_{\mathrm{intrinsic}}^2 + W_{\mathrm{instrument}}^2}
+```
 
 The 50 nm stripe exercise integrates a normalized Gaussian probe response over
-the stripe. With probe FWHM \(W\), set \(\sigma=W/[2\sqrt{2\ln 2}]\). The response is
+the stripe. With probe FWHM $W$, set $\sigma=W/[2\sqrt{2\ln 2}]$. The response is
 
-$$
-C(x)=\frac12\left[
-\operatorname{erf}\left(\frac{x+25\ \mathrm{nm}}{\sqrt{2}\sigma}\right)
--\operatorname{erf}\left(\frac{x-25\ \mathrm{nm}}{\sqrt{2}\sigma}\right)
-\right]. \tag{9}
-$$
+**Equation (9)**
+
+```math
+C(x) = \frac{1}{2}\left[
+\operatorname{erf}\left(\frac{x+25\,\mathrm{nm}}{\sqrt{2}\sigma}\right)
+- \operatorname{erf}\left(\frac{x-25\,\mathrm{nm}}{\sqrt{2}\sigma}\right)
+\right]
+```
 
 The case requires at least 90% stripe-center response before acquiring a map.
 Classification uses counts divided by each tile's dwell time in seconds at
 constant beam current, giving counts/s. Coverage is the sum of classified tile
 areas divided by the total sampled area.
 
-For independent Poisson counting, the on-feature count variance is \(S+B\).
-Subtracting an independently measured equal-dwell background adds another \(B\).
-Writing \(S=r_s\tau\) and \(B=r_b\tau\) gives
+For independent Poisson counting, the on-feature count variance is $S+B$.
+Subtracting an independently measured equal-dwell background adds another $B$.
+Writing $S=r_s\tau$ and $B=r_b\tau$ gives
 
-$$
-\mathrm{SNR}_{\mathrm{known}}=
-\frac{r_s\sqrt{\tau}}{\sqrt{r_s+r_b}},
-\qquad
-\mathrm{SNR}_{\mathrm{measured}}=
-\frac{r_s\sqrt{\tau}}{\sqrt{r_s+2r_b}}. \tag{10}
-$$
+**Equation (10)**
+
+```math
+\begin{aligned}
+\mathrm{SNR}_{\mathrm{known}} &= \frac{r_s\sqrt{\tau}}{\sqrt{r_s+r_b}} \\
+\mathrm{SNR}_{\mathrm{measured}} &= \frac{r_s\sqrt{\tau}}{\sqrt{r_s+2r_b}}
+\end{aligned}
+```
 
 A target SNR sets a counting-time requirement under the supplied background
 model. Converting it into an elemental concentration detection limit requires
@@ -198,26 +226,28 @@ additional sensitivity, background and decision-rule information.
 
 For independent standard uncertainties, a difference has
 
-$$
-u(A-B)=\sqrt{u(A)^2+u(B)^2}. \tag{11}
-$$
+**Equation (11)**
 
-The case compares differences with a declared \(3u\) threshold. Shared calibration
+```math
+u(A-B) = \sqrt{u(A)^2 + u(B)^2}
+```
+
+The case compares differences with a declared $3u$ threshold. Shared calibration
 or normalization can introduce covariance that this exercise neglects [R4].
 
 **Table I. Symbols and units used in the principal models.**
 
 | Symbol | Meaning | Unit or allowed convention |
 |---|---|---|
-| \(E_i,E_f,E_{\mathrm K},b\) | State/electron energies and energy offset | eV |
-| \(g\) | Energy-scale gain | Dimensionless |
-| \(z,D,d,t,\lambda,\Lambda\) | Depth, thickness and transport lengths | nm |
-| \(\theta\) | Emission angle from the surface normal | Degrees in the interface |
-| \(f\) | Covered surface-area fraction | 0–1 |
-| \(R\) | Substrate signal / matched clean-reference signal | Dimensionless |
-| \(W,\sigma,x\) in Eq. (9) | Probe FWHM, Gaussian width and lateral position | nm |
-| \(r_s,r_b,\tau\) | Net signal rate, background rate and dwell | counts/s, counts/s, s |
-| \(u\) | Standard uncertainty | Unit of the quantity being described |
+| $E_i,E_f,E_{\mathrm K},b$ | State/electron energies and energy offset | eV |
+| $g$ | Energy-scale gain | Dimensionless |
+| $z,D,d,t,\lambda,\Lambda$ | Depth, thickness and transport lengths | nm |
+| $\theta$ | Emission angle from the surface normal | Degrees in the interface |
+| $f$ | Covered surface-area fraction | 0–1 |
+| $R$ | Substrate signal / matched clean-reference signal | Dimensionless |
+| $W,\sigma,x$ in Eq. (9) | Probe FWHM, Gaussian width and lateral position | nm |
+| $r_s,r_b,\tau$ | Net signal rate, background rate and dwell | counts/s, counts/s, s |
+| $u$ | Standard uncertainty | Unit of the quantity being described |
 
 ## III. Methods / product and instructions
 
@@ -277,9 +307,9 @@ support examination and reproduction alongside those controls.
 
 | Input | Setting |
 |---|---|
-| Pre-treatment coverage \(f\) | 0.70 |
-| Patch thickness \(t\) | 2.40 nm |
-| EAL \(\Lambda\) | 1.60 nm |
+| Pre-treatment coverage $f$ | 0.70 |
+| Patch thickness $t$ | 2.40 nm |
+| EAL $\Lambda$ | 1.60 nm |
 | Angles | 0 and 60 degrees from normal |
 | Uniform competitor | Fitted to the same normal-emission ratio |
 
@@ -314,19 +344,19 @@ Further commands and dependency details are in the reproducibility guide.
 ### A. Surface reconstruction
 
 Equation (5) gives a normal-emission substrate ratio of 0.456191 for the
-pre-treatment model. A uniform layer with \(d=-1.60\ln(0.456191)=1.25575\) nm fits
+pre-treatment model. A uniform layer with $d=-1.60\ln(0.456191)=1.25575$ nm fits
 that same reading. At 60 degrees the patchy prediction is 0.334851, while the
 uniform prediction is 0.208110. Their difference is about 12.67 percentage points.
 
 The angular comparison and independent map support the patchy interpretation
 over this uniform competitor within the assumed model. The post-treatment pair
-\(R_0=0.8944733\), \(R_{60}=0.8446260\) recovers approximately \(f=0.20\),
-\(t=1.20\) nm through Eq. (6).
+$R_0=0.8944733$, $R_{60}=0.8446260$ recovers approximately $f=0.20$,
+$t=1.20$ nm through Eq. (6).
 
 ![Angular discrimination between patchy and uniform models](docs/figures/figure3_models.svg)
 
 **Figure 1.** Original model predictions at EAL 1.60 nm. The patchy case has
-\(f=0.70\) and \(t=2.40\) nm. The uniform competitor fits the same 0-degree ratio.
+$f=0.70$ and $t=2.40$ nm. The uniform competitor fits the same 0-degree ratio.
 The increasing discrepancy motivates the angular follow-up. Curves are
 calculations from Eqs. (4) and (5).
 
@@ -336,17 +366,17 @@ calculations from Eqs. (4) and (5).
 
 | Check | Input or condition | Result |
 |---|---|---|
-| Loss-free survival | \(z=3.20\) nm, \(\lambda=1.60\) nm, 0 degrees | 0.135335 |
+| Loss-free survival | $z=3.20$ nm, $\lambda=1.60$ nm, 0 degrees | 0.135335 |
 | 95% information depth | Same IMFP, 0 degrees | 4.79317 nm |
 | Gaussian broadening | Intrinsic 3 eV, instrument 2 eV FWHM | 3.60555 eV |
 | Probe stripe-center response | 50 nm stripe, 35 nm probe FWHM | 0.907434 |
-| Known-background dwell for SNR 5 | \(r_s=20\), \(r_b=80\) counts/s | 6.25 s |
+| Known-background dwell for SNR 5 | $r_s=20$, $r_b=80$ counts/s | 6.25 s |
 | Independently measured-background dwell | Same rates and target | 11.25 s in each scan |
-| Matched carbon excess | \(0.6053-0.0400\) | 0.5653 |
-| Standard uncertainty of carbon excess | Independent inputs, each \(u=0.0100\) | 0.0141421 |
-| Control-adjusted resistance change | \((80-250)-(242-245)\) | −167 ohms |
+| Matched carbon excess | $0.6053-0.0400$ | 0.5653 |
+| Standard uncertainty of carbon excess | Independent inputs, each $u=0.0100$ | 0.0141421 |
+| Control-adjusted resistance change | $(80-250)-(242-245)$ | −167 ohms |
 
-The carbon excess exceeds the stated \(3u\) criterion. The repeat-series carbon
+The carbon excess exceeds the stated $3u$ criterion. The repeat-series carbon
 change and the oxygen difference remain below their respective thresholds.
 These comparisons limit claims about dose-induced growth and oxygen excess.
 The supported final diagnosis is carbon-rich surface residue distributed in
@@ -356,7 +386,7 @@ causal mechanism remain open.
 ![Counting precision versus dwell](docs/figures/figure4_counting.svg)
 
 **Figure 2.** Original Poisson-model prediction for known expected background,
-\(r_s=20\) and \(r_b=80\) counts/s. The 5-SNR target occurs at 6.25 s.
+$r_s=20$ and $r_b=80$ counts/s. The 5-SNR target occurs at 6.25 s.
 An independently measured background requires the second denominator in Eq. (10).
 
 ### C. What the validation establishes
