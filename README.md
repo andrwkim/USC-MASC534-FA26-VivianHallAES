@@ -1,7 +1,7 @@
 # Escape from Vivian Hall
 ## Quantitative Auger Electron Spectroscopy for Thin-Film Surface Contamination
 
-**USC MASC 534 – Materials Characterization – Fall 2026**  
+**USC MASC 534 | Materials Characterization | Fall 2026**  
 
 **Research question**  
 How can calibrated AES signals and angle-dependent attenuation identify
