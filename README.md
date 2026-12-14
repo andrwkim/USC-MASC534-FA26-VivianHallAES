@@ -2,6 +2,11 @@
 
 Team Members: Alysa Phattanaphibul, Andrew Kim, Chloe Isabella Tsang, Bing-Hung (Eric) Chung
 
+## Installation and gameplay instructions
+
+See [How to install and run the game](RUNNING_THE_GAME.md)
+for setup, controls, and troubleshooting.
+
 ## I. OVERVIEW (ALYSA)
 
 Auger electron spectroscopy (AES) is a powerful surface analysis technique used to elementally characterize thin films. It relies on high-energy primary electrons that irradiate the core electron of a sample, releasing a transition energy that ejects a second bound electron, known as an Auger electron. Each Auger electron has a characteristic kinetic energy that can be used for identification of elements present near the film surface.
