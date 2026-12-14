@@ -247,3 +247,8 @@ Incorporating these improvements would extend the application beyond an educatio
 | Chloe Isabella Tang | Results section of documentation |
 | Bing-Hung Chung | Discussion section of documentation |
 
+## Additional Files
+
+[LaTeX report source](docs/report/)
+
+[Download the final report](docs/report/MASC534_FinalProject.pdf)
