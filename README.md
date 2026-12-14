@@ -238,7 +238,7 @@ Incorporating these improvements would extend the application beyond an educatio
 
 **[14]** C. R. Thurber, “Exploring the differences in spatial resolution between Auger and EDS elemental mapping,” *Microsc. Microanal.* **24** (Suppl. 1), 1068–1069 (2018). https://doi.org/10.1017/S1431927618005822.
 
-## Author contributions
+## Author Contributions
 
 | Member | Contribution |
 |---|---|
