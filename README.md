@@ -503,9 +503,12 @@ Applications of Auger Electron Spectroscopy,” Physical Electronics, June 18,
 
 ## Author contributions and AI acknowledgment
 
-| Member | GitHub username | Contribution statement |
-|---|---|---|
-| Andrew Kim | @andrwkim | Author to complete |
+| Member | Contribution |
+|---|---|
+| Andrew Kim | App development and coding, methods section of documentation |
+| Alysa Phattanaphibul | App development, video editing, overview and introduction of documentation |
+| Chloe Isabella Tang | Results section of documentation |
+| Bing-Hung Chung | Discussion section of documentation |
 
 OpenAI ChatGPT/Codex assisted with ideation, coding, debugging, numerical
 exploration, documentation and source discovery. The submitting team is
