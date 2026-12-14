@@ -11,27 +11,20 @@ limits confidence in that interpretation?
 The floor questions follow the supplied Worked Answers.pdf. The complete question list and worked solutions are linked below.
 [Floor questions](docs/QUESTION_SET.md) · [Worked answers](docs/ANSWER_KEY.md)
 
-The game connects seven floors of a fictional Vivian Hall research building to
+The game connects seven floors of the Vivian Hall building to
 one synthetic copper-contact case, VH–Cu–17. The scientific workspace is available
 immediately through **Scope & science**, including parameter labs for floors 7–2
 and **Quantitative checks & worked example**. Users can explore the models before
 completing any floor.
 
-| Required deliverable | Included work | Remaining author action |
-|---|---|---|
-| Functional product | Godot source, interactive plots, calculator, synthetic case and sample inputs | Test on the presentation computer |
-| Scientific README / documentation | Sections I–VI below, detailed report and reproducible verification | Team scientific review |
-| Ten-minute walkthrough | Timed demonstration and narration script | Record, upload and add the video link |
-| Team and submission information | Known name, username and repository URL | Complete contributions, access and final submission |
-
 ## I. Abstract / overview
 
 Auger electron spectroscopy associates characteristic electron energies with
-elements in a near-surface region. This educational application uses one
+elements in a near-surface region. This application uses a
 surface-contamination investigation to connect signal generation, electron
 escape, calibration, spatial response, counting precision, inverse modeling and
-experimental controls. Players recover laboratory records and solve quantitative
-questions while descending seven floors. The final task is to diagnose the
+experimental controls. Players use laboratory records and solve quantitative
+questions while descending through the seven floors. The final task is to diagnose the
 supported contamination class and location.
 
 The central model area-averages bare and overlayer-covered regions to predict a
@@ -494,7 +487,7 @@ Applications of Auger Electron Spectroscopy,” Physical Electronics, June 18,
 2025, primary author application account.
 [Author account](https://www.phi.com/news-and-articles/aes-nanoscale-spotlight.html)
 
-## Author contributions and AI acknowledgment
+## Author contributions
 
 | Member | Contribution |
 |---|---|
@@ -503,8 +496,3 @@ Applications of Auger Electron Spectroscopy,” Physical Electronics, June 18,
 | Chloe Isabella Tang | Results section of documentation |
 | Bing-Hung Chung | Discussion section of documentation |
 
-OpenAI ChatGPT/Codex assisted with ideation, coding, debugging, numerical
-exploration, documentation and source discovery. The submitting team is
-responsible for critically checking the physical reasoning, equations, units,
-references and interpretation. The automated results document numerical checks.
-Human scientific review and contribution declarations remain author actions.
