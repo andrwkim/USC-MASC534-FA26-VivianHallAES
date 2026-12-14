@@ -20,7 +20,7 @@ Primary electrons can strike a core electron, ejecting it from the atom to creat
 
 ![Diagram of the Auger transition](fig2.webp)
 
-*Figure 2: Diagram of $KL_1L_{2,3}$ Auger transition [3].*
+*Figure 2: Diagram of KL₁L₂,₃ Auger transition [3].*
 
 The kinetic energy of an Auger electron follows conservation of energy principles. Filling the K-shell vacancy releases approximately $E_K-E_{L_1}$ of energy, and removing the $L_{2,3}$-shell electron requires energy $E_{L_{2,3}}$. Using a simplified orbital-energy model, Equation (1) demonstrates that the remaining energy is available as kinetic energy expressed through the Auger electron:
 
