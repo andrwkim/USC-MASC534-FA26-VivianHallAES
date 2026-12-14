@@ -3,13 +3,6 @@
 
 **USC MASC 534 – Materials Characterization – Fall 2026**  
 
-| Project information | Entry |
-|---|---|
-| Identified team member | Andrew Kim, @andrwkim |
-| Individual contributions | Author to complete before submission |
-| Walkthrough video | Author to record and add a link before submission |
-| Repository | https://github.com/andrwkim/USC-MASC534-FA26-VivianHallAES |
-
 **Research question**  
 How can calibrated AES signals and angle-dependent attenuation identify
 carbon-rich surface patches and estimate their coverage and thickness, and what
