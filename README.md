@@ -501,7 +501,7 @@ Applications of Auger Electron Spectroscopy,” Physical Electronics, June 18,
 2025, primary author application account.
 [Author account](https://www.phi.com/news-and-articles/aes-nanoscale-spotlight.html)
 
-## Team contributions and AI acknowledgment
+## Author contributions and AI acknowledgment
 
 | Member | GitHub username | Contribution statement |
 |---|---|---|
